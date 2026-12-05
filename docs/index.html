@@ -4,191 +4,651 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Unchained Blades Exxiv (PSP) — English Fan Translation v1.0.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0f1117;
-      --surface: #181c26;
-      --surface-2: #202636;
-      --border: #2d3548;
-      --gold: #e5b85c;
-      --gold-soft: #f5d794;
-      --text: #e8ecf4;
-      --muted: #9aa5be;
-      --accent: #4c8bf5;
-      --ok: #46c98b;
+      --bg: #0c0f1a;
+      --surface: #141a2b;
+      --surface-2: #1b233a;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-gold: rgba(245, 189, 77, 0.36);
+      --gold: #f5bd4d;
+      --gold-bright: #ffe199;
+      --crimson: #ff5b73;
+      --cobalt: #4da3ff;
+      --violet: #a875ff;
+      --emerald: #3ee09c;
+      --text: #eef2fb;
+      --muted: #a6b2cc;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at top, #1b2133 0%, var(--bg) 55%);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: var(--text);
       line-height: 1.65;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(255, 91, 115, 0.22), transparent 65%),
+        radial-gradient(ellipse 70% 45% at 88% 4%, rgba(77, 163, 255, 0.24), transparent 65%),
+        radial-gradient(ellipse 60% 40% at 50% 38%, rgba(168, 117, 255, 0.12), transparent 70%),
+        radial-gradient(ellipse 80% 50% at 50% 100%, rgba(245, 189, 77, 0.12), transparent 70%);
+      min-height: 100vh;
     }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 72px; }
-    header {
-      text-align: center;
-      padding: 44px 24px;
-      background: linear-gradient(180deg, rgba(229,184,92,0.10), rgba(24,28,38,0.85));
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 76px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 18px;
+      margin-bottom: 22px;
+      border-radius: 14px;
+      background: rgba(20, 26, 43, 0.78);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      margin-bottom: 32px;
     }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--gold-bright);
+      text-decoration: none;
+    }
+
+    .brand-gem {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      transform: rotate(45deg);
+      background: linear-gradient(135deg, var(--crimson), var(--gold), var(--cobalt));
+      box-shadow: 0 0 14px rgba(245, 189, 77, 0.7);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover { color: var(--gold-bright); }
+
+    header.hero {
+      position: relative;
+      overflow: hidden;
+      padding: 46px 32px 38px;
+      border-radius: 22px;
+      background:
+        linear-gradient(135deg, rgba(255, 91, 115, 0.18), rgba(20, 26, 43, 0.92) 42%, rgba(77, 163, 255, 0.20));
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 26px;
+      text-align: center;
+    }
+
+    header.hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--crimson), var(--gold), var(--emerald), var(--cobalt), var(--violet));
+    }
+
     .badge {
-      display: inline-block;
-      padding: 4px 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
       border-radius: 999px;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #111;
-      background: var(--gold);
-      margin-bottom: 14px;
+      color: #14110b;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(245, 189, 77, 0.32);
     }
+
     h1 {
-      font-size: clamp(1.8rem, 4vw, 2.7rem);
-      color: var(--gold-soft);
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: clamp(2rem, 4.4vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+      background: linear-gradient(180deg, #fff8e2 0%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
     }
-    header p { color: var(--muted); max-width: 680px; margin: 0 auto 24px; font-size: 1.03rem; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-    .btn {
-      display: inline-block;
-      padding: 12px 22px;
-      border-radius: 10px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease;
+
+    .hero-sub {
+      color: #d6def2;
+      max-width: 720px;
+      margin: 0 auto 24px;
+      font-size: 1.04rem;
     }
-    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
-    .btn-primary { background: var(--gold); color: #12141a; }
-    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
-    section {
-      background: var(--surface);
+
+    .anima-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .orb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: rgba(12, 15, 26, 0.65);
       border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .dot { width: 9px; height: 9px; border-radius: 50%; }
+    .dot-fire { background: #ff5b5b; box-shadow: 0 0 8px #ff5b5b; }
+    .dot-ice { background: #56ccf2; box-shadow: 0 0 8px #56ccf2; }
+    .dot-thunder { background: #ffd154; box-shadow: 0 0 8px #ffd154; }
+    .dot-earth { background: #52d68a; box-shadow: 0 0 8px #52d68a; }
+    .dot-dark { background: #b57bff; box-shadow: 0 0 8px #b57bff; }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+
+    .btn-primary {
+      color: #161108;
+      background: linear-gradient(135deg, #ffcf66, #f29f38);
+      box-shadow: 0 10px 28px rgba(242, 159, 56, 0.35);
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background: rgba(27, 35, 58, 0.92);
+      border: 1px solid rgba(166, 178, 204, 0.26);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+      text-align: left;
+    }
+
+    .stat {
+      padding: 14px 16px;
       border-radius: 14px;
-      padding: 26px 28px;
+      background: rgba(12, 15, 26, 0.62);
+      border: 1px solid var(--border);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.4rem;
+      line-height: 1.2;
+      color: var(--gold-bright);
+    }
+
+    .stat span { font-size: 0.82rem; color: var(--muted); }
+
+    section {
+      background: rgba(20, 26, 43, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
       margin-bottom: 24px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
     }
-    h2 {
-      font-size: 1.3rem;
-      color: var(--gold-soft);
-      margin-bottom: 14px;
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 8px;
     }
-    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.95rem; }
-    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
-    th { color: var(--muted); font-weight: 600; }
-    .pct { color: var(--ok); font-weight: 700; text-align: right; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+
+    h2 {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.38rem;
+      color: var(--gold-bright);
+      letter-spacing: 0.02em;
+    }
+
+    .section-hint { font-size: 0.88rem; color: var(--muted); }
+
+    .gallery-hero {
+      margin-bottom: 14px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .shot {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #090c14;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .shot:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-gold);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .shot img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .shot figcaption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: linear-gradient(180deg, #13192b, #0f1422);
+    }
+
+    .shot figcaption span:first-child { color: var(--text); font-weight: 600; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
     .card {
+      position: relative;
+      overflow: hidden;
       background: var(--surface-2);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
+      border-radius: 14px;
+      padding: 18px;
     }
-    .card h3 { font-size: 1rem; color: var(--gold); margin-bottom: 6px; }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: var(--card-accent, var(--gold));
+    }
+
+    .card.c-blue { --card-accent: linear-gradient(90deg, var(--cobalt), #74d4ff); }
+    .card.c-red { --card-accent: linear-gradient(90deg, var(--crimson), #ff9c66); }
+    .card.c-violet { --card-accent: linear-gradient(90deg, var(--violet), #f07bff); }
+    .card.c-green { --card-accent: linear-gradient(90deg, var(--emerald), #80f5c5); }
+
+    .card h3 {
+      font-size: 1.02rem;
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+
     .card p { font-size: 0.92rem; color: var(--muted); }
-    ol, ul { padding-left: 20px; color: var(--text); }
-    li { margin-bottom: 8px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th { color: var(--muted); font-weight: 700; }
+
+    .pct {
+      color: var(--emerald);
+      font-weight: 800;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    ol { padding-left: 20px; }
+    li { margin-bottom: 10px; }
+
     code {
-      background: #10131b;
+      background: #0c101b;
       border: 1px solid var(--border);
       padding: 2px 6px;
-      border-radius: 5px;
-      font-size: 0.88em;
-      color: var(--gold-soft);
-    }
-    .note {
-      background: rgba(76,139,245,0.10);
-      border-left: 3px solid var(--accent);
-      padding: 12px 16px;
       border-radius: 6px;
-      color: var(--text);
-      font-size: 0.94rem;
-      margin-top: 12px;
+      font-size: 0.87em;
+      color: var(--gold-bright);
     }
-    footer { text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 32px; }
-    a { color: var(--gold-soft); }
+
+    .note-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .note {
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+    }
+
+    .note-blue {
+      background: rgba(77, 163, 255, 0.12);
+      border-left: 4px solid var(--cobalt);
+    }
+
+    .note-amber {
+      background: rgba(245, 189, 77, 0.12);
+      border-left: 4px solid var(--gold);
+    }
+
+    a { color: var(--gold-bright); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(5, 7, 13, 0.90);
+      backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: 1040px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 14px;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.7);
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+      color: var(--text);
+      font-size: 0.92rem;
+    }
+
+    .lb-controls { display: flex; gap: 8px; }
+
+    .lb-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover { border-color: var(--gold); color: var(--gold-bright); }
+
+    @media (max-width: 640px) {
+      header.hero { padding: 34px 18px 28px; }
+      section { padding: 20px 16px; }
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
+    <nav class="topbar" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Unchained Blades Exxiv EN</span>
+      </a>
+      <div class="nav-links">
+        <a href="#screenshots">Screenshots</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#completion">Completion</a>
+        <a href="#apply">How to Patch</a>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
       <div class="badge">PSP • NPJH-50648 • Release v1.0.0</div>
-      <h1>Unchained Blades Exxiv — English Patch</h1>
-      <p>
-        Complete Japanese-to-English fan localization and engine patch for FuRyu's PSP dungeon RPG,
-        featuring VWF proportional text, 138 localized textures, symbol-based Anima orbs, and full PPSSPP Vulkan compatibility.
+      <h1>Unchained Blades Exxiv</h1>
+      <p class="hero-sub">
+        Complete Japanese-to-English fan translation and engine patch aligned with XSEED Games' official
+        <em>Unchained Blades</em> glossary—with VWF spacing, 138 localized textures, symbol Anima orbs,
+        and default PPSSPP Vulkan support.
       </p>
+
+      <div class="anima-bar" aria-label="Elemental Anima palette">
+        <span class="orb-pill"><span class="dot dot-fire"></span>Fire</span>
+        <span class="orb-pill"><span class="dot dot-ice"></span>Ice</span>
+        <span class="orb-pill"><span class="dot dot-thunder"></span>Thunder</span>
+        <span class="orb-pill"><span class="dot dot-earth"></span>Earth</span>
+        <span class="orb-pill"><span class="dot dot-dark"></span>Dark</span>
+      </div>
+
       <div class="cta-row">
-        <a class="btn btn-primary" href="../releases">Download v1.0.0 (.xdelta)</a>
-        <a class="btn btn-secondary" href="../blob/main/CHANGELOG.md">View Changelog</a>
-        <a class="btn btn-secondary" href="../issues">Report a Bug</a>
+        <a class="btn btn-primary" href="https://github.com/diazifara/unchained-blades-exxiv-en/releases">Download v1.0.0 (.xdelta)</a>
+        <a class="btn btn-secondary" href="https://github.com/diazifara/unchained-blades-exxiv-en">Source Code</a>
+        <a class="btn btn-secondary" href="https://github.com/diazifara/unchained-blades-exxiv-en/blob/main/CHANGELOG.md">Changelog</a>
+        <a class="btn btn-secondary" href="https://github.com/diazifara/unchained-blades-exxiv-en/issues">Report a Bug</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>1,409</strong><span>Localized .kbd script files</span></div>
+        <div class="stat"><strong>138</strong><span>UI, HUD &amp; battle textures</span></div>
+        <div class="stat"><strong>70 / 70</strong><span>Tutorial screens translated</span></div>
+        <div class="stat"><strong>5</strong><span>Subtitled FMV cutscenes</span></div>
       </div>
     </header>
 
-    <section>
-      <h2>Localization Progress</h2>
+    <section id="screenshots">
+      <div class="section-head">
+        <h2>Screenshots</h2>
+        <span class="section-hint">Captured on PPSSPP (default Vulkan) • Click any image to zoom</span>
+      </div>
+
+      <figure class="shot gallery-hero" data-index="0">
+        <img src="https://github.com/user-attachments/assets/7adae883-da58-4766-988a-f79d7f2f060f" alt="Unchained Blades Exxiv English patch screenshot 1" />
+        <figcaption><span>In-game preview 01</span><span>Expand</span></figcaption>
+      </figure>
+
+      <div class="gallery-grid">
+        <figure class="shot" data-index="1">
+          <img src="https://github.com/user-attachments/assets/7aeb3e35-12db-4e8c-a2bf-a8cb2ad578ed" alt="Unchained Blades Exxiv English patch screenshot 2" loading="lazy" />
+          <figcaption><span>In-game preview 02</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="2">
+          <img src="https://github.com/user-attachments/assets/fac0ffed-38f2-4c4e-8820-190a247a9819" alt="Unchained Blades Exxiv English patch screenshot 3" loading="lazy" />
+          <figcaption><span>In-game preview 03</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="3">
+          <img src="https://github.com/user-attachments/assets/0c5ec77d-b77f-42fa-8d5f-075eaf75135b" alt="Unchained Blades Exxiv English patch screenshot 4" loading="lazy" />
+          <figcaption><span>In-game preview 04</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="4">
+          <img src="https://github.com/user-attachments/assets/4074227d-e3a8-419c-b16e-d94ec405f3fb" alt="Unchained Blades Exxiv English patch screenshot 5" loading="lazy" />
+          <figcaption><span>In-game preview 05</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="5">
+          <img src="https://github.com/user-attachments/assets/17a37f78-51f9-4fa6-9a56-13b6d8443244" alt="Unchained Blades Exxiv English patch screenshot 6" loading="lazy" />
+          <figcaption><span>In-game preview 06</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="6">
+          <img src="https://github.com/user-attachments/assets/a9975513-bbfa-48d0-af28-fc900a764dc2" alt="Unchained Blades Exxiv English patch screenshot 7" loading="lazy" />
+          <figcaption><span>In-game preview 07</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="7">
+          <img src="https://github.com/user-attachments/assets/2976dc16-7114-42ca-be67-37740e8b6661" alt="Unchained Blades Exxiv English patch screenshot 8" loading="lazy" />
+          <figcaption><span>In-game preview 08</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="8">
+          <img src="https://github.com/user-attachments/assets/36a49371-efb3-4455-97c9-50ea68b76673" alt="Unchained Blades Exxiv English patch screenshot 9" loading="lazy" />
+          <figcaption><span>In-game preview 09</span><span>Expand</span></figcaption>
+        </figure>
+        <figure class="shot" data-index="9">
+          <img src="https://github.com/user-attachments/assets/6a44f6e4-7752-4a10-89db-f83633cd97b8" alt="Unchained Blades Exxiv English patch screenshot 10" loading="lazy" />
+          <figcaption><span>In-game preview 10</span><span>Expand</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <div class="section-head">
+        <h2>Engine &amp; UI Highlights</h2>
+        <span class="section-hint">Patched in EBOOT.BIN with zero PRX relocation conflicts</span>
+      </div>
+      <div class="cards">
+        <div class="card c-blue">
+          <h3>Default Vulkan Ready</h3>
+          <p>Rotates transparent <code>clut[0]</code> inside <code>0x03A6DC</code> so Link Talk choices, personality boxes, and banners render cleanly on Vulkan, OpenGL, and D3D11.</p>
+        </div>
+        <div class="card c-red">
+          <h3>Dynamic Battle Log Bars</h3>
+          <p>Expands blue combat log boxes (<code>0x0E6BBC</code>) to fit English attack, hit, damage, target-select, and victory lines.</p>
+        </div>
+        <div class="card c-violet">
+          <h3>37 Symbol Anima Orbs</h3>
+          <p>Replaces all 37 Kanji Anima orbs in <code>icon_item.gim</code> with graphic symbols, reusing Game 1 orbs for Fire, Ice, Thunder, Earth, and Dark.</p>
+        </div>
+        <div class="card c-green">
+          <h3>English Rename Keyboard</h3>
+          <p>Sets PSP OSK (<code>0x047238</code>) to English Latin (<code>0x000F</code>) instead of Japanese when naming characters.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="completion">
+      <div class="section-head">
+        <h2>Completion Summary</h2>
+        <span class="section-hint">Release v1.0.0 scope</span>
+      </div>
       <table>
         <thead>
-          <tr><th>Component</th><th>Details</th><th style="text-align:right">Status</th></tr>
+          <tr><th>Category</th><th>Scope</th><th style="text-align:right">Completion</th></tr>
         </thead>
         <tbody>
-          <tr><td>Story, Event &amp; Camp Scripts</td><td>674 <code>.kbd</code> files (11,562 strings)</td><td class="pct">100%</td></tr>
-          <tr><td>Link Talk (Followers)</td><td>735 <code>.kbd</code> files (1,125 strings)</td><td class="pct">100%</td></tr>
-          <tr><td>Database &amp; System Text</td><td>6,104 <code>data_msg_txt.dat</code> + 506 <code>message.csv</code></td><td class="pct">100%</td></tr>
-          <tr><td>Tutorial Screens</td><td>70 / 70 screens (<code>EVE_BG150</code>–<code>219</code>)</td><td class="pct">100%</td></tr>
-          <tr><td>UI, HUD, Battle &amp; Anima Textures</td><td>138 localized textures incl. 37 symbol Anima orbs</td><td class="pct">100%</td></tr>
-          <tr><td>Engine Patches (<code>EBOOT.BIN</code>)</td><td>VWF, Vulkan fix, dynamic battle log, centering, English OSK</td><td class="pct">100%</td></tr>
+          <tr><td>Main Story, Events, Camp &amp; Dungeon Scripts</td><td>674 <code>.kbd</code> files (11,562 strings)</td><td class="pct">100%</td></tr>
+          <tr><td>Link Talk (Follower Conversations)</td><td>735 <code>.kbd</code> files (1,125 strings)</td><td class="pct">100%</td></tr>
+          <tr><td>Game Database (<code>data_msg_txt.dat</code>)</td><td>6,104 lines</td><td class="pct">100%</td></tr>
+          <tr><td>System, Combat &amp; Map Messages (<code>message.csv</code>)</td><td>506 lines</td><td class="pct">100%</td></tr>
+          <tr><td>Tutorial Screens (<code>EVE_BG150</code>–<code>EVE_BG219</code>)</td><td>70 / 70 screens</td><td class="pct">100%</td></tr>
+          <tr><td>UI, HUD, Battle, Map &amp; Menu Textures</td><td>138 localized textures (<code>.tpk</code> / <code>.gim</code>)</td><td class="pct">100%</td></tr>
+          <tr><td>FMV Cutscene Subtitles</td><td>5 <code>.srt</code> files (<code>title</code>, <code>ending_1</code>–<code>ending_4</code>)</td><td class="pct">100%</td></tr>
+          <tr><td>Executable &amp; Engine Patches (<code>EBOOT.BIN</code>)</td><td>VWF, Vulkan fix, battle log, centering, English OSK</td><td class="pct">100%</td></tr>
         </tbody>
       </table>
     </section>
 
-    <section>
-      <h2>Highlights</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Default Vulkan Ready</h3>
-          <p>Central CLUT cache-key rotation fixes missing Link Talk choices &amp; banners on PPSSPP Vulkan, OpenGL, and D3D11 with zero settings tweaks.</p>
-        </div>
-        <div class="card">
-          <h3>Dynamic Battle Log Bars</h3>
-          <p>Blue combat log boxes automatically stretch to fit English attack, hit, damage, and target text cleanly—just like the first <em>Unchained Blades</em>.</p>
-        </div>
-        <div class="card">
-          <h3>37 Symbol Anima Orbs</h3>
-          <p>All 37 Kanji Anima icons replaced with crisp pixel-art symbols, using official Game 1 elemental orbs for Fire, Ice, Thunder, Earth, and Dark.</p>
-        </div>
-        <div class="card">
-          <h3>English Rename Keyboard</h3>
-          <p>The PSP On-Screen Keyboard opens directly in English Latin input mode when naming characters.</p>
-        </div>
+    <section id="apply">
+      <div class="section-head">
+        <h2>How to Patch Your ISO</h2>
+        <span class="section-hint">Requires your own legal NPJH-50648 dump</span>
       </div>
-    </section>
-
-    <section>
-      <h2>How to Patch Your ISO</h2>
       <ol>
-        <li>Dump your own legal Japanese UMD of <strong>Unchained Blades Exxiv (<code>NPJH-50648</code>)</strong> to an <code>.iso</code> file.</li>
-        <li>Download the latest <code>v1.0.0</code> <code>.xdelta</code> patch from the <a href="../releases">GitHub Releases</a> page.</li>
-        <li>Apply the <code>.xdelta</code> patch using <strong>Delta Patcher</strong>, <strong>xdelta UI</strong>, or <code>APPLY_XDELTA_PATCH.bat</code>.</li>
-        <li>Play in <strong>PPSSPP v1.20.4+</strong> with default Vulkan settings!</li>
+        <li>Dump your own legal Japanese UMD of <strong>Unchained Blades Exxiv (<code>NPJH-50648</code>)</strong> to an <code>.iso</code>.</li>
+        <li>Download <code>UnchainedBladesExxiv_EN_v1.0.0.xdelta</code> from <a href="https://github.com/diazifara/unchained-blades-exxiv-en/releases">GitHub Releases</a>.</li>
+        <li>Open <strong>Delta Patcher</strong> (Apply patch mode) or <strong>xdelta UI</strong>, select your Japanese <code>.iso</code> as original and the <code>.xdelta</code> as patch, then apply.</li>
+        <li>Play on <strong>PPSSPP v1.20.4+</strong> with default Vulkan settings.</li>
       </ol>
-      <div class="note">
-        <strong>General Notes:</strong> Original Japanese credits and song title in the opening movie remain untranslated.<br /><br />
-        <strong>Testing Status:</strong> Verified through the first dungeon (<em>Goddess's Sanctuary</em>) on <strong>PPSSPP v1.20.4 (Windows)</strong>. Not yet tested on original PSP hardware—feedback on real PSP / Vita Adrenaline is welcome!
+
+      <div class="note-grid">
+        <div class="note note-amber">
+          <strong>Opening Movie Note:</strong> The original Japanese title and credits for the opening theme song remain in Japanese as in the original video.
+        </div>
+        <div class="note note-blue">
+          <strong>Testing Status:</strong> Verified through the first dungeon (<em>Goddess's Sanctuary</em>) on PPSSPP v1.20.4 (Windows, default Vulkan). Reports from original PSP or PS Vita Adrenaline are welcome via <a href="https://github.com/diazifara/unchained-blades-exxiv-en/issues">Issues</a>.
+        </div>
       </div>
     </section>
 
     <section>
-      <h2>Legal &amp; Open-Source Notice</h2>
+      <div class="section-head">
+        <h2>Legal &amp; Open-Source Notice</h2>
+        <span class="section-hint">MIT-licensed patcher tools &amp; text</span>
+      </div>
       <p>
-        This repository contains <strong>only</strong> open-source patching scripts, documentation, and subtitle text under the MIT License.
-        No copyrighted ROMs, ISOs, <code>EBOOT.BIN</code>, <code>all.cpk</code>, or original game assets are hosted here.
-        If you need the localized game files for modding, apply the <code>.xdelta</code> patch to your own Japanese ISO and extract them from the patched ISO.
+        This repository hosts only open-source patching scripts, documentation, and translation data—no copyrighted ROMs, ISOs,
+        <code>EBOOT.BIN</code>, <code>all.cpk</code>, or original game assets. If you want individual patched files for modding, apply
+        <code>.xdelta</code> to your own Japanese ISO and extract them with UMDGen or <code>UNPACK_CPK.bat</code>.
       </p>
     </section>
 
@@ -196,5 +656,51 @@
       Unchained Blades Exxiv Fan Translation Project • MIT Licensed Tools • Game © FuRyu Corporation
     </footer>
   </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lightbox-inner">
+      <img id="lb-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <span id="lb-caption"></span>
+        <div class="lb-controls">
+          <button type="button" class="lb-btn" id="lb-prev">Prev</button>
+          <button type="button" class="lb-btn" id="lb-next">Next</button>
+          <button type="button" class="lb-btn" id="lb-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const shots = Array.from(document.querySelectorAll(".shot"));
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbCap = document.getElementById("lb-caption");
+    let current = 0;
+
+    function showShot(idx) {
+      current = (idx + shots.length) % shots.length;
+      const img = shots[current].querySelector("img");
+      const label = shots[current].querySelector("figcaption span").textContent;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = label + " (" + (current + 1) + " / " + shots.length + ")";
+      lb.classList.add("open");
+    }
+
+    function closeLb() { lb.classList.remove("open"); }
+
+    shots.forEach((el, i) => el.addEventListener("click", () => showShot(i)));
+    document.getElementById("lb-prev").addEventListener("click", () => showShot(current - 1));
+    document.getElementById("lb-next").addEventListener("click", () => showShot(current + 1));
+    document.getElementById("lb-close").addEventListener("click", closeLb);
+    lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") closeLb();
+      if (e.key === "ArrowLeft") showShot(current - 1);
+      if (e.key === "ArrowRight") showShot(current + 1);
+    });
+  </script>
 </body>
 </html>
