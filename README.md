@@ -1,5 +1,3 @@
-&lt;div align=&quot;center&quot;&gt;
-
 # Unchained Blades Exxiv — English Fan Translation
 
 *UnchainBlades EXXiV • PSP (`NPJH-50648`) • Aligned with XSEED's Unchained Blades glossary*
@@ -11,43 +9,25 @@
 
 [Download Patch (.xdelta)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdiazifara%2Funchained-blades-exxiv-en%2Freleases) · [Project Website](https://www.google.com/search?q=https%3A%2F%2Fdiazifara.github.io%2Funchained-blades-exxiv-en%2F) · [Changelog](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdiazifara%2Funchained-blades-exxiv-en%2Fblob%2Fmain%2FCHANGELOG.md) · [Report a Bug](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdiazifara%2Funchained-blades-exxiv-en%2Fissues)
 
-&lt;br /&gt;
 
-&lt;img src=&quot;https://github.com/user-attachments/assets/7adae883-da58-4766-988a-f79d7f2f060f&quot; alt=&quot;Unchained Blades Exxiv English patch preview&quot; width=&quot;820&quot; /&gt;
-
-&lt;/div&gt;
 
 Complete Japanese-to-English fan localization and engine patch for FuRyu's PSP dungeon RPG **Unchained Blades Exxiv**, keeping names and terminology consistent with XSEED Games' official localization of the first *Unchained Blades*.
 
 ## Screenshots
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/7aeb3e35-12db-4e8c-a2bf-a8cb2ad578ed&quot; alt=&quot;In-game preview 02&quot; /&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/fac0ffed-38f2-4c4e-8820-190a247a9819&quot; alt=&quot;In-game preview 03&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/0c5ec77d-b77f-42fa-8d5f-075eaf75135b&quot; alt=&quot;In-game preview 04&quot; /&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/4074227d-e3a8-419c-b16e-d94ec405f3fb&quot; alt=&quot;In-game preview 05&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+<img width="829" height="468" alt="Screenshot 2026-12-05 183558" src="https://github.com/user-attachments/assets/7adae883-da58-4766-988a-f79d7f2f060f" />
+<img width="829" height="467" alt="Screenshot 2026-12-05 134015" src="https://github.com/user-attachments/assets/7aeb3e35-12db-4e8c-a2bf-a8cb2ad578ed" />
+<img width="816" height="467" alt="Screenshot 2026-12-05 133903" src="https://github.com/user-attachments/assets/fac0ffed-38f2-4c4e-8820-190a247a9819" />
+<img width="835" height="470" alt="Screenshot 2026-12-05 133740" src="https://github.com/user-attachments/assets/0c5ec77d-b77f-42fa-8d5f-075eaf75135b" />
+<img width="826" height="469" alt="Screenshot 2026-12-05 090212" src="https://github.com/user-attachments/assets/4074227d-e3a8-419c-b16e-d94ec405f3fb" />
+<img width="959" height="539" alt="Screenshot 2026-12-02 225850" src="https://github.com/user-attachments/assets/17a37f78-51f9-4fa6-9a56-13b6d8443244" />
+<img width="959" height="539" alt="Screenshot 2026-12-02 225807" src="https://github.com/user-attachments/assets/a9975513-bbfa-48d0-af28-fc900a764dc2" />
+<img width="959" height="539" alt="Screenshot 2026-12-02 225755" src="https://github.com/user-attachments/assets/2976dc16-7114-42ca-be67-37740e8b6661" />
+<img width="959" height="539" alt="Screenshot 2026-12-02 225704" src="https://github.com/user-attachments/assets/36a49371-efb3-4455-97c9-50ea68b76673" />
+<img width="959" height="539" alt="Screenshot 2026-12-02 225450" src="https://github.com/user-attachments/assets/6a44f6e4-7752-4a10-89db-f83633cd97b8" />
 
-&lt;details&gt;
-&lt;summary&gt;More screenshots&lt;/summary&gt;
-&lt;br /&gt;
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/17a37f78-51f9-4fa6-9a56-13b6d8443244&quot; alt=&quot;In-game preview 06&quot; /&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/a9975513-bbfa-48d0-af28-fc900a764dc2&quot; alt=&quot;In-game preview 07&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/2976dc16-7114-42ca-be67-37740e8b6661&quot; alt=&quot;In-game preview 08&quot; /&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/36a49371-efb3-4455-97c9-50ea68b76673&quot; alt=&quot;In-game preview 09&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/6a44f6e4-7752-4a10-89db-f83633cd97b8&quot; alt=&quot;In-game preview 10&quot; width=&quot;460&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+
+
 &lt;/details&gt;
 
 ## Translation Progress (`v1.0.0`)
