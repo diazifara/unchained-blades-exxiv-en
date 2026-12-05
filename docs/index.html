@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unchained Blades Exxiv (PSP) — English Fan Translation v1.0.0</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c26;
+      --surface-2: #202636;
+      --border: #2d3548;
+      --gold: #e5b85c;
+      --gold-soft: #f5d794;
+      --text: #e8ecf4;
+      --muted: #9aa5be;
+      --accent: #4c8bf5;
+      --ok: #46c98b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #1b2133 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 72px; }
+    header {
+      text-align: center;
+      padding: 44px 24px;
+      background: linear-gradient(180deg, rgba(229,184,92,0.10), rgba(24,28,38,0.85));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #111;
+      background: var(--gold);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      color: var(--gold-soft);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    header p { color: var(--muted); max-width: 680px; margin: 0 auto 24px; font-size: 1.03rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-primary { background: var(--gold); color: #12141a; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .pct { color: var(--ok); font-weight: 700; text-align: right; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .card h3 { font-size: 1rem; color: var(--gold); margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    ol, ul { padding-left: 20px; color: var(--text); }
+    li { margin-bottom: 8px; }
+    code {
+      background: #10131b;
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      color: var(--gold-soft);
+    }
+    .note {
+      background: rgba(76,139,245,0.10);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 6px;
+      color: var(--text);
+      font-size: 0.94rem;
+      margin-top: 12px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 32px; }
+    a { color: var(--gold-soft); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">PSP • NPJH-50648 • Release v1.0.0</div>
+      <h1>Unchained Blades Exxiv — English Patch</h1>
+      <p>
+        Complete Japanese-to-English fan localization and engine patch for FuRyu's PSP dungeon RPG,
+        featuring VWF proportional text, 138 localized textures, symbol-based Anima orbs, and full PPSSPP Vulkan compatibility.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="../releases">Download v1.0.0 (.xdelta)</a>
+        <a class="btn btn-secondary" href="../blob/main/CHANGELOG.md">View Changelog</a>
+        <a class="btn btn-secondary" href="../issues">Report a Bug</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Localization Progress</h2>
+      <table>
+        <thead>
+          <tr><th>Component</th><th>Details</th><th style="text-align:right">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Story, Event &amp; Camp Scripts</td><td>674 <code>.kbd</code> files (11,562 strings)</td><td class="pct">100%</td></tr>
+          <tr><td>Link Talk (Followers)</td><td>735 <code>.kbd</code> files (1,125 strings)</td><td class="pct">100%</td></tr>
+          <tr><td>Database &amp; System Text</td><td>6,104 <code>data_msg_txt.dat</code> + 506 <code>message.csv</code></td><td class="pct">100%</td></tr>
+          <tr><td>Tutorial Screens</td><td>70 / 70 screens (<code>EVE_BG150</code>–<code>219</code>)</td><td class="pct">100%</td></tr>
+          <tr><td>UI, HUD, Battle &amp; Anima Textures</td><td>138 localized textures incl. 37 symbol Anima orbs</td><td class="pct">100%</td></tr>
+          <tr><td>Engine Patches (<code>EBOOT.BIN</code>)</td><td>VWF, Vulkan fix, dynamic battle log, centering, English OSK</td><td class="pct">100%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Default Vulkan Ready</h3>
+          <p>Central CLUT cache-key rotation fixes missing Link Talk choices &amp; banners on PPSSPP Vulkan, OpenGL, and D3D11 with zero settings tweaks.</p>
+        </div>
+        <div class="card">
+          <h3>Dynamic Battle Log Bars</h3>
+          <p>Blue combat log boxes automatically stretch to fit English attack, hit, damage, and target text cleanly—just like the first <em>Unchained Blades</em>.</p>
+        </div>
+        <div class="card">
+          <h3>37 Symbol Anima Orbs</h3>
+          <p>All 37 Kanji Anima icons replaced with crisp pixel-art symbols, using official Game 1 elemental orbs for Fire, Ice, Thunder, Earth, and Dark.</p>
+        </div>
+        <div class="card">
+          <h3>English Rename Keyboard</h3>
+          <p>The PSP On-Screen Keyboard opens directly in English Latin input mode when naming characters.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to Patch Your ISO</h2>
+      <ol>
+        <li>Dump your own legal Japanese UMD of <strong>Unchained Blades Exxiv (<code>NPJH-50648</code>)</strong> to an <code>.iso</code> file.</li>
+        <li>Download the latest <code>v1.0.0</code> <code>.xdelta</code> patch from the <a href="../releases">GitHub Releases</a> page.</li>
+        <li>Apply the <code>.xdelta</code> patch using <strong>Delta Patcher</strong>, <strong>xdelta UI</strong>, or <code>APPLY_XDELTA_PATCH.bat</code>.</li>
+        <li>Play in <strong>PPSSPP v1.20.4+</strong> with default Vulkan settings!</li>
+      </ol>
+      <div class="note">
+        <strong>General Notes:</strong> Original Japanese credits and song title in the opening movie remain untranslated.<br /><br />
+        <strong>Testing Status:</strong> Verified through the first dungeon (<em>Goddess's Sanctuary</em>) on <strong>PPSSPP v1.20.4 (Windows)</strong>. Not yet tested on original PSP hardware—feedback on real PSP / Vita Adrenaline is welcome!
+      </div>
+    </section>
+
+    <section>
+      <h2>Legal &amp; Open-Source Notice</h2>
+      <p>
+        This repository contains <strong>only</strong> open-source patching scripts, documentation, and subtitle text under the MIT License.
+        No copyrighted ROMs, ISOs, <code>EBOOT.BIN</code>, <code>all.cpk</code>, or original game assets are hosted here.
+        If you need the localized game files for modding, apply the <code>.xdelta</code> patch to your own Japanese ISO and extract them from the patched ISO.
+      </p>
+    </section>
+
+    <footer>
+      Unchained Blades Exxiv Fan Translation Project • MIT Licensed Tools • Game © FuRyu Corporation
+    </footer>
+  </div>
+</body>
+</html>

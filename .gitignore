@@ -1,0 +1,31 @@
+# Copyrighted game files & build outputs (NEVER commit to GitHub!)
+input_iso/*
+!input_iso/.gitkeep
+output_iso/*
+!output_iso/.gitkeep
+unpacked_cpk/
+_work_unpacked_cpk/
+*.iso
+*.cso
+*.xdelta
+*.cpk
+
+# Proprietary/compiled binary patch assets (distribute only as .xdelta in GitHub Releases)
+patch_data/*.BIN
+patch_data/*.SFO
+patch_data/*.PNG
+patch_data/*.png
+patch_data/*.dat
+patch_data/*.zip
+patch_data/chapter_movies/
+patch_data/prebuilt_movies/
+
+# Third-party Windows binaries (downloaded via DOWNLOAD_TOOLS.bat)
+tools/*.exe
+tools/*.dll
+
+# Python caches & OS junk
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

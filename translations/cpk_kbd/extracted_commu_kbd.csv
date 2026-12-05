@@ -1,0 +1,1260 @@
+﻿file,str_idx,offset_hex,word_len,jp_text,en_text
+commu/talk/commu_AnswerList_0.kbd,0,0x0,14,ああ。いいだろう。,"Yeah, sure. Go ahead."
+commu/talk/commu_AnswerList_0.kbd,1,0x20,14,待て、落ちつけよ。,"Hold on, calm down."
+commu/talk/commu_AnswerList_0.kbd,2,0x40,8,なんだと？,What did you say?
+commu/talk/commu_AnswerList_0.kbd,3,0x54,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,4,0x6E,8,いいわよ。,"Sure, go for it."
+commu/talk/commu_AnswerList_0.kbd,5,0x82,10,落ちついて。,Just calm down.
+commu/talk/commu_AnswerList_0.kbd,6,0x9A,8,ええっ！？,Wh-What?!
+commu/talk/commu_AnswerList_0.kbd,7,0xAE,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,8,0xC8,13,ええ、いいわよ。,"Yes, that's fine."
+commu/talk/commu_AnswerList_0.kbd,9,0xE6,13,落ちつきなさい。,Please calm down.
+commu/talk/commu_AnswerList_0.kbd,10,0x104,7,ダメ！？,No way?!
+commu/talk/commu_AnswerList_0.kbd,11,0x116,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,12,0x130,11,ああ、いいぞ。,"Yeah, sounds good."
+commu/talk/commu_AnswerList_0.kbd,13,0x14A,13,待て、落ちつけ！,"Hey, calm down!"
+commu/talk/commu_AnswerList_0.kbd,14,0x168,8,なんだと？,What did you say?
+commu/talk/commu_AnswerList_0.kbd,15,0x17C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,16,0x196,14,ああ、いいだろう。,"Very well, go ahead."
+commu/talk/commu_AnswerList_0.kbd,17,0x1B6,11,落ちつくのだ！,Calm yourself!
+commu/talk/commu_AnswerList_0.kbd,18,0x1D0,8,なんだと？,What did you say?
+commu/talk/commu_AnswerList_0.kbd,19,0x1E4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,20,0x1FE,11,うん、いいよ。,"Yep, sounds good!"
+commu/talk/commu_AnswerList_0.kbd,21,0x218,10,落ちついて！,Calm down!
+commu/talk/commu_AnswerList_0.kbd,22,0x230,10,え、なんで？,"Huh, why?"
+commu/talk/commu_AnswerList_0.kbd,23,0x248,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,24,0x262,11,うん、いいよ。,"Yep, sounds good!"
+commu/talk/commu_AnswerList_0.kbd,25,0x27C,10,落ちついて！,Calm down!
+commu/talk/commu_AnswerList_0.kbd,26,0x294,10,なんだって？,Say what?!
+commu/talk/commu_AnswerList_0.kbd,27,0x2AC,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,28,0x2C6,14,ああ。いいだろう。,"Yeah, sure. Go ahead."
+commu/talk/commu_AnswerList_0.kbd,29,0x2E6,16,待て、落ちつくのだ。,"Wait, calm yourself."
+commu/talk/commu_AnswerList_0.kbd,30,0x30A,8,なんだと？,What did you say?
+commu/talk/commu_AnswerList_0.kbd,31,0x31E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_0.kbd,32,0x338,8,いいわよ。,"Sure, go for it."
+commu/talk/commu_AnswerList_0.kbd,33,0x34C,10,落ちついて。,Just calm down.
+commu/talk/commu_AnswerList_0.kbd,34,0x364,7,ええっ。,Huh...?
+commu/talk/commu_AnswerList_0.kbd,35,0x376,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,0,0x0,10,その通りだ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,1,0x18,14,それはどうかな…？,I wonder about that...?
+commu/talk/commu_AnswerList_1.kbd,2,0x38,11,それは違うぞ！,That's not true!
+commu/talk/commu_AnswerList_1.kbd,3,0x52,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,4,0x6C,10,その通りよ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,5,0x84,14,それはどうかしら？,Is that really true?
+commu/talk/commu_AnswerList_1.kbd,6,0xA4,11,それは違うわ！,That's not right!
+commu/talk/commu_AnswerList_1.kbd,7,0xBE,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,8,0xD8,10,その通りよ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,9,0xF0,14,それはどうかしら？,Is that really true?
+commu/talk/commu_AnswerList_1.kbd,10,0x110,11,それは違うわ！,That's not right!
+commu/talk/commu_AnswerList_1.kbd,11,0x12A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,12,0x144,10,その通りだ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,13,0x15C,13,それはどうかな？,You think so?
+commu/talk/commu_AnswerList_1.kbd,14,0x17A,10,それは違う！,That's wrong!
+commu/talk/commu_AnswerList_1.kbd,15,0x192,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,16,0x1AC,10,その通りだ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,17,0x1C4,13,それはどうかな？,You think so?
+commu/talk/commu_AnswerList_1.kbd,18,0x1E2,10,それは違う！,That's wrong!
+commu/talk/commu_AnswerList_1.kbd,19,0x1FA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,20,0x214,10,その通りよ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,21,0x22C,14,それはどうかしら？,Is that really true?
+commu/talk/commu_AnswerList_1.kbd,22,0x24C,11,それは違うわ！,That's not right!
+commu/talk/commu_AnswerList_1.kbd,23,0x266,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,24,0x280,8,その通り！,You bet!
+commu/talk/commu_AnswerList_1.kbd,25,0x294,13,それはどうかな？,You think so?
+commu/talk/commu_AnswerList_1.kbd,26,0x2B2,11,それは違うよ！,"No, that's not it!"
+commu/talk/commu_AnswerList_1.kbd,27,0x2CC,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,28,0x2E6,10,その通りだ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,29,0x2FE,14,それはどうかな…？,I wonder about that...?
+commu/talk/commu_AnswerList_1.kbd,30,0x31E,11,それは違うぞ！,That's not true!
+commu/talk/commu_AnswerList_1.kbd,31,0x338,11,・・・・・・。,......
+commu/talk/commu_AnswerList_1.kbd,32,0x352,10,その通りよ。,That's right.
+commu/talk/commu_AnswerList_1.kbd,33,0x36A,14,それはどうかしら？,Is that really true?
+commu/talk/commu_AnswerList_1.kbd,34,0x38A,11,それは違うわ！,That's not right!
+commu/talk/commu_AnswerList_1.kbd,35,0x3A4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,0,0x0,11,バカなことを！,Don't be ridiculous!
+commu/talk/commu_AnswerList_10.kbd,1,0x1A,10,そうなのか？,Is that so?
+commu/talk/commu_AnswerList_10.kbd,2,0x32,8,そうだな。,"Yeah, I guess."
+commu/talk/commu_AnswerList_10.kbd,3,0x46,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,4,0x60,11,バカなことを！,Don't be ridiculous!
+commu/talk/commu_AnswerList_10.kbd,5,0x7A,8,そうなの？,"Oh, really?"
+commu/talk/commu_AnswerList_10.kbd,6,0x8E,7,そうね。,I suppose so.
+commu/talk/commu_AnswerList_10.kbd,7,0xA0,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,8,0xBA,11,バカなことを！,Don't be ridiculous!
+commu/talk/commu_AnswerList_10.kbd,9,0xD4,8,そうなの？,"Oh, really?"
+commu/talk/commu_AnswerList_10.kbd,10,0xE8,7,そうね。,I suppose so.
+commu/talk/commu_AnswerList_10.kbd,11,0xFA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,12,0x114,11,バカなことを！,Don't be ridiculous!
+commu/talk/commu_AnswerList_10.kbd,13,0x12E,10,そうなのか？,Is that so?
+commu/talk/commu_AnswerList_10.kbd,14,0x146,8,そうだな。,"Yeah, I guess."
+commu/talk/commu_AnswerList_10.kbd,15,0x15A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,16,0x174,11,バカなことを！,Don't be ridiculous!
+commu/talk/commu_AnswerList_10.kbd,17,0x18E,10,そうなのか？,Is that so?
+commu/talk/commu_AnswerList_10.kbd,18,0x1A6,8,そうだな。,"Yeah, I guess."
+commu/talk/commu_AnswerList_10.kbd,19,0x1BA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,20,0x1D4,10,バカみたい！,That's silly!
+commu/talk/commu_AnswerList_10.kbd,21,0x1EC,8,そうなの？,"Oh, really?"
+commu/talk/commu_AnswerList_10.kbd,22,0x200,8,そうよね。,Right?
+commu/talk/commu_AnswerList_10.kbd,23,0x214,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,24,0x22E,10,バカみたい！,That's silly!
+commu/talk/commu_AnswerList_10.kbd,25,0x246,8,そうかな？,"Really, though?"
+commu/talk/commu_AnswerList_10.kbd,26,0x25A,8,そうだね。,"Yeah, totally!"
+commu/talk/commu_AnswerList_10.kbd,27,0x26E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,28,0x288,11,バカなことを！,Don't be ridiculous!
+commu/talk/commu_AnswerList_10.kbd,29,0x2A2,10,そうなのか？,Is that so?
+commu/talk/commu_AnswerList_10.kbd,30,0x2BA,8,そうだな。,"Yeah, I guess."
+commu/talk/commu_AnswerList_10.kbd,31,0x2CE,11,・・・・・・。,......
+commu/talk/commu_AnswerList_10.kbd,32,0x2E8,11,バカなことを。,Don't say silly things.
+commu/talk/commu_AnswerList_10.kbd,33,0x302,8,そうなの？,"Oh, really?"
+commu/talk/commu_AnswerList_10.kbd,34,0x316,7,そうね。,I suppose so.
+commu/talk/commu_AnswerList_10.kbd,35,0x328,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,0,0x0,13,ぜひ教えてくれ。,"Sure, tell me."
+commu/talk/commu_AnswerList_11.kbd,1,0x1E,16,うーん、やめておく。,"Hmm, maybe not."
+commu/talk/commu_AnswerList_11.kbd,2,0x42,13,知りたくはない。,Don't wanna know.
+commu/talk/commu_AnswerList_11.kbd,3,0x60,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,4,0x7A,10,ぜひ教えて。,"Please, tell me!"
+commu/talk/commu_AnswerList_11.kbd,5,0x92,11,やめておくわ。,I'll pass.
+commu/talk/commu_AnswerList_11.kbd,6,0xAC,13,知りたくないわ。,I'd rather not know.
+commu/talk/commu_AnswerList_11.kbd,7,0xCA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,8,0xE4,10,ぜひ教えて。,"Please, tell me!"
+commu/talk/commu_AnswerList_11.kbd,9,0xFC,11,やめておくわ。,I'll pass.
+commu/talk/commu_AnswerList_11.kbd,10,0x116,13,知りたくないわ。,I'd rather not know.
+commu/talk/commu_AnswerList_11.kbd,11,0x134,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,12,0x14E,13,ぜひ教えてくれ。,"Sure, tell me."
+commu/talk/commu_AnswerList_11.kbd,13,0x16C,16,うーん、やめておく。,"Hmm, maybe not."
+commu/talk/commu_AnswerList_11.kbd,14,0x190,13,知りたくはない。,Don't wanna know.
+commu/talk/commu_AnswerList_11.kbd,15,0x1AE,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,16,0x1C8,13,ぜひ教えてくれ。,"Sure, tell me."
+commu/talk/commu_AnswerList_11.kbd,17,0x1E6,16,うーん、やめておく。,"Hmm, maybe not."
+commu/talk/commu_AnswerList_11.kbd,18,0x20A,13,知りたくはない。,Don't wanna know.
+commu/talk/commu_AnswerList_11.kbd,19,0x228,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,20,0x242,10,ぜひ教えて。,"Please, tell me!"
+commu/talk/commu_AnswerList_11.kbd,21,0x25A,11,やめておくね。,Maybe next time.
+commu/talk/commu_AnswerList_11.kbd,22,0x274,13,知りたくないわ。,I'd rather not know.
+commu/talk/commu_AnswerList_11.kbd,23,0x292,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,24,0x2AC,10,ぜひ教えて。,"Please, tell me!"
+commu/talk/commu_AnswerList_11.kbd,25,0x2C4,11,やめておくよ。,"I'll pass, thanks."
+commu/talk/commu_AnswerList_11.kbd,26,0x2DE,11,知りたくない。,Don't wanna hear it.
+commu/talk/commu_AnswerList_11.kbd,27,0x2F8,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,28,0x312,13,ぜひ教えてくれ。,"Sure, tell me."
+commu/talk/commu_AnswerList_11.kbd,29,0x330,16,うーん、やめておく。,"Hmm, maybe not."
+commu/talk/commu_AnswerList_11.kbd,30,0x354,13,知りたくはない。,Don't wanna know.
+commu/talk/commu_AnswerList_11.kbd,31,0x372,11,・・・・・・。,......
+commu/talk/commu_AnswerList_11.kbd,32,0x38C,10,ぜひ教えて。,"Please, tell me!"
+commu/talk/commu_AnswerList_11.kbd,33,0x3A4,11,やめておくわ。,I'll pass.
+commu/talk/commu_AnswerList_11.kbd,34,0x3BE,13,知りたくないわ。,I'd rather not know.
+commu/talk/commu_AnswerList_11.kbd,35,0x3DC,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,0,0x0,13,はっきり言えよ。,Just spit it out.
+commu/talk/commu_AnswerList_12.kbd,1,0x1E,8,どうした？,What's up?
+commu/talk/commu_AnswerList_12.kbd,2,0x32,16,ゆっくり話せばいい。,Take your time.
+commu/talk/commu_AnswerList_12.kbd,3,0x56,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,4,0x70,13,はっきり言って。,Just tell me.
+commu/talk/commu_AnswerList_12.kbd,5,0x8E,10,どうしたの？,What's wrong?
+commu/talk/commu_AnswerList_12.kbd,6,0xA6,13,ゆっくり話して。,Talk at your own pace.
+commu/talk/commu_AnswerList_12.kbd,7,0xC4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,8,0xDE,13,はっきり言って。,Just tell me.
+commu/talk/commu_AnswerList_12.kbd,9,0xFC,10,どうしたの？,What's wrong?
+commu/talk/commu_AnswerList_12.kbd,10,0x114,13,ゆっくり話して。,Talk at your own pace.
+commu/talk/commu_AnswerList_12.kbd,11,0x132,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,12,0x14C,11,はっきり言え。,Spit it out.
+commu/talk/commu_AnswerList_12.kbd,13,0x166,8,どうした？,What's up?
+commu/talk/commu_AnswerList_12.kbd,14,0x17A,16,ゆっくり話せばいい。,Take your time.
+commu/talk/commu_AnswerList_12.kbd,15,0x19E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,16,0x1B8,11,はっきり言え。,Spit it out.
+commu/talk/commu_AnswerList_12.kbd,17,0x1D2,8,どうした？,What's up?
+commu/talk/commu_AnswerList_12.kbd,18,0x1E6,16,ゆっくり話せばいい。,Take your time.
+commu/talk/commu_AnswerList_12.kbd,19,0x20A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,20,0x224,13,はっきり言って。,Just tell me.
+commu/talk/commu_AnswerList_12.kbd,21,0x242,10,どうしたの？,What's wrong?
+commu/talk/commu_AnswerList_12.kbd,22,0x25A,13,ゆっくり話して。,Talk at your own pace.
+commu/talk/commu_AnswerList_12.kbd,23,0x278,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,24,0x292,13,はっきり言って。,Just tell me.
+commu/talk/commu_AnswerList_12.kbd,25,0x2B0,10,どうしたの？,What's wrong?
+commu/talk/commu_AnswerList_12.kbd,26,0x2C8,13,ゆっくり話して。,Talk at your own pace.
+commu/talk/commu_AnswerList_12.kbd,27,0x2E6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,28,0x300,11,はっきり言え。,Spit it out.
+commu/talk/commu_AnswerList_12.kbd,29,0x31A,7,なんだ？,What?
+commu/talk/commu_AnswerList_12.kbd,30,0x32C,16,ゆっくり話せばいい。,Take your time.
+commu/talk/commu_AnswerList_12.kbd,31,0x350,11,・・・・・・。,......
+commu/talk/commu_AnswerList_12.kbd,32,0x36A,13,はっきり言って。,Just tell me.
+commu/talk/commu_AnswerList_12.kbd,33,0x388,10,どうしたの？,What's wrong?
+commu/talk/commu_AnswerList_12.kbd,34,0x3A0,13,ゆっくり話して。,Talk at your own pace.
+commu/talk/commu_AnswerList_12.kbd,35,0x3BE,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,0,0x0,13,ああ、そうだな。,"Yeah, you're right."
+commu/talk/commu_AnswerList_13.kbd,1,0x1E,13,まあまあ…かな。,So-so... I guess.
+commu/talk/commu_AnswerList_13.kbd,2,0x3C,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_13.kbd,3,0x5C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,4,0x76,11,ええ、そうね。,"Yes, I agree."
+commu/talk/commu_AnswerList_13.kbd,5,0x90,11,まあまあ…ね。,So-so... maybe.
+commu/talk/commu_AnswerList_13.kbd,6,0xAA,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_13.kbd,7,0xCA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,8,0xE4,11,ええ、そうね。,"Yes, I agree."
+commu/talk/commu_AnswerList_13.kbd,9,0xFE,11,まあまあ…ね。,So-so... maybe.
+commu/talk/commu_AnswerList_13.kbd,10,0x118,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_13.kbd,11,0x138,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,12,0x152,13,ああ、そうだな。,"Yeah, you're right."
+commu/talk/commu_AnswerList_13.kbd,13,0x170,11,まあまあ…か。,"So-so, huh."
+commu/talk/commu_AnswerList_13.kbd,14,0x18A,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_13.kbd,15,0x1AA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,16,0x1C4,13,ああ、そうだな。,"Yeah, you're right."
+commu/talk/commu_AnswerList_13.kbd,17,0x1E2,11,まあまあ…か。,"So-so, huh."
+commu/talk/commu_AnswerList_13.kbd,18,0x1FC,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_13.kbd,19,0x21C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,20,0x236,11,ええ、そうね。,"Yes, I agree."
+commu/talk/commu_AnswerList_13.kbd,21,0x250,11,まあまあ…ね。,So-so... maybe.
+commu/talk/commu_AnswerList_13.kbd,22,0x26A,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_13.kbd,23,0x28A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,24,0x2A4,13,うん、そうだね。,"Yep, you're right."
+commu/talk/commu_AnswerList_13.kbd,25,0x2C2,13,まあまあ…だね。,Kinda so-so.
+commu/talk/commu_AnswerList_13.kbd,26,0x2E0,14,そんなことない…。,Not really...
+commu/talk/commu_AnswerList_13.kbd,27,0x300,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,28,0x31A,13,ああ、そうだな。,"Yeah, you're right."
+commu/talk/commu_AnswerList_13.kbd,29,0x338,11,まあまあ…か。,"So-so, huh."
+commu/talk/commu_AnswerList_13.kbd,30,0x352,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_13.kbd,31,0x372,11,・・・・・・。,......
+commu/talk/commu_AnswerList_13.kbd,32,0x38C,11,ええ、そうね。,"Yes, I agree."
+commu/talk/commu_AnswerList_13.kbd,33,0x3A6,11,まあまあ…ね。,So-so... maybe.
+commu/talk/commu_AnswerList_13.kbd,34,0x3C0,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_13.kbd,35,0x3E0,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,0,0x0,13,ハハハ、ごめん。,"Hahaha, my bad."
+commu/talk/commu_AnswerList_14.kbd,1,0x1E,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_14.kbd,2,0x3E,10,ふざけるな！,Cut the crap!
+commu/talk/commu_AnswerList_14.kbd,3,0x56,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,4,0x70,11,ごめんなさい。,I'm sorry.
+commu/talk/commu_AnswerList_14.kbd,5,0x8A,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_14.kbd,6,0xAA,11,ふざけないで！,Stop messing around!
+commu/talk/commu_AnswerList_14.kbd,7,0xC4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,8,0xDE,11,ごめんなさい。,I'm sorry.
+commu/talk/commu_AnswerList_14.kbd,9,0xF8,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_14.kbd,10,0x118,11,ふざけないで！,Stop messing around!
+commu/talk/commu_AnswerList_14.kbd,11,0x132,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,12,0x14C,14,フフフ、すまない。,"Heh, my apologies."
+commu/talk/commu_AnswerList_14.kbd,13,0x16C,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_14.kbd,14,0x18C,10,ふざけるな！,Cut the crap!
+commu/talk/commu_AnswerList_14.kbd,15,0x1A4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,16,0x1BE,14,ハハハ、すまない。,"Haha, sorry about that."
+commu/talk/commu_AnswerList_14.kbd,17,0x1DE,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_14.kbd,18,0x1FE,10,ふざけるな！,Cut the crap!
+commu/talk/commu_AnswerList_14.kbd,19,0x216,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,20,0x230,13,フフフ、ごめん。,"Hehe, sorry."
+commu/talk/commu_AnswerList_14.kbd,21,0x24E,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_14.kbd,22,0x26E,10,ウソでしょ！,No way!
+commu/talk/commu_AnswerList_14.kbd,23,0x286,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,24,0x2A0,13,ハハハ、ごめん。,"Hahaha, my bad."
+commu/talk/commu_AnswerList_14.kbd,25,0x2BE,13,そんなことない。,Not at all.
+commu/talk/commu_AnswerList_14.kbd,26,0x2DC,11,ふざけないで！,Stop messing around!
+commu/talk/commu_AnswerList_14.kbd,27,0x2F6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,28,0x310,14,フフフ、すまない。,"Heh, my apologies."
+commu/talk/commu_AnswerList_14.kbd,29,0x330,14,そんなことはない。,Not at all.
+commu/talk/commu_AnswerList_14.kbd,30,0x350,10,ふざけるな！,Cut the crap!
+commu/talk/commu_AnswerList_14.kbd,31,0x368,11,・・・・・・。,......
+commu/talk/commu_AnswerList_14.kbd,32,0x382,11,ごめんなさい。,I'm sorry.
+commu/talk/commu_AnswerList_14.kbd,33,0x39C,14,そんなことないわ。,That's not true.
+commu/talk/commu_AnswerList_14.kbd,34,0x3BC,11,ふざけないで！,Stop messing around!
+commu/talk/commu_AnswerList_14.kbd,35,0x3D6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,0,0x0,14,ああ。うれしいよ。,"Yeah, I'm glad."
+commu/talk/commu_AnswerList_2.kbd,1,0x20,14,もっとがんばれよ。,Keep pushing harder.
+commu/talk/commu_AnswerList_2.kbd,2,0x40,11,調子にのるな。,Don't get cocky.
+commu/talk/commu_AnswerList_2.kbd,3,0x5A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,4,0x74,14,ええ、うれしいわ。,"Yes, I'm happy to hear it."
+commu/talk/commu_AnswerList_2.kbd,5,0x94,16,もっとがんばってね。,Keep up the good work.
+commu/talk/commu_AnswerList_2.kbd,6,0xB8,7,ダメ…。,No good...
+commu/talk/commu_AnswerList_2.kbd,7,0xCA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,8,0xE4,14,ええ、うれしいわ。,"Yes, I'm happy to hear it."
+commu/talk/commu_AnswerList_2.kbd,9,0x104,14,もっとがんばって。,Keep trying hard.
+commu/talk/commu_AnswerList_2.kbd,10,0x124,7,やめて。,Cut it out.
+commu/talk/commu_AnswerList_2.kbd,11,0x136,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,12,0x150,14,ああ、うれしいぞ。,"Yeah, glad to hear it."
+commu/talk/commu_AnswerList_2.kbd,13,0x170,13,さらにがんばれ。,Push even harder.
+commu/talk/commu_AnswerList_2.kbd,14,0x18E,11,調子にのるな。,Don't get cocky.
+commu/talk/commu_AnswerList_2.kbd,15,0x1A8,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,16,0x1C2,14,ああ、うれしいぞ。,"Yeah, glad to hear it."
+commu/talk/commu_AnswerList_2.kbd,17,0x1E2,13,さらにがんばれ。,Push even harder.
+commu/talk/commu_AnswerList_2.kbd,18,0x200,11,調子にのるな。,Don't get cocky.
+commu/talk/commu_AnswerList_2.kbd,19,0x21A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,20,0x234,14,うん、うれしいわ。,"Yep, makes me happy."
+commu/talk/commu_AnswerList_2.kbd,21,0x254,14,もっとがんばって！,Keep at it!
+commu/talk/commu_AnswerList_2.kbd,22,0x274,14,調子にのらないで。,Don't let it go to your head.
+commu/talk/commu_AnswerList_2.kbd,23,0x294,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,24,0x2AE,14,うん、うれしいな。,"Yeah, I'm happy!"
+commu/talk/commu_AnswerList_2.kbd,25,0x2CE,10,がんばろう。,Let's do our best.
+commu/talk/commu_AnswerList_2.kbd,26,0x2E6,14,調子にのらないで。,Don't let it go to your head.
+commu/talk/commu_AnswerList_2.kbd,27,0x306,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,28,0x320,14,ああ。うれしいよ。,"Yeah, I'm glad."
+commu/talk/commu_AnswerList_2.kbd,29,0x340,14,もっとがんばれよ。,Keep pushing harder.
+commu/talk/commu_AnswerList_2.kbd,30,0x360,11,調子にのるな。,Don't get cocky.
+commu/talk/commu_AnswerList_2.kbd,31,0x37A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_2.kbd,32,0x394,14,ええ、うれしいわ。,"Yes, I'm happy to hear it."
+commu/talk/commu_AnswerList_2.kbd,33,0x3B4,16,もっとがんばってね。,Keep up the good work.
+commu/talk/commu_AnswerList_2.kbd,34,0x3D8,5,ダメ。,Nope.
+commu/talk/commu_AnswerList_2.kbd,35,0x3E6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,0,0x0,13,ああ。残念だな。,"Yeah, that's a shame."
+commu/talk/commu_AnswerList_3.kbd,1,0x1E,13,むずかしいなー。,That's pretty tough...
+commu/talk/commu_AnswerList_3.kbd,2,0x3C,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_3.kbd,3,0x5C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,4,0x76,11,ええ、残念ね。,"Yes, what a shame."
+commu/talk/commu_AnswerList_3.kbd,5,0x90,14,むずかしいですね。,That is quite tough.
+commu/talk/commu_AnswerList_3.kbd,6,0xB0,11,そんなことは！,No it's not!
+commu/talk/commu_AnswerList_3.kbd,7,0xCA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,8,0xE4,11,ええ、残念ね。,"Yes, what a shame."
+commu/talk/commu_AnswerList_3.kbd,9,0xFE,13,むずかしいわね。,"That's tricky, isn't it?"
+commu/talk/commu_AnswerList_3.kbd,10,0x11C,11,そんなことは！,No it's not!
+commu/talk/commu_AnswerList_3.kbd,11,0x136,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,12,0x150,13,ああ。残念だな。,"Yeah, that's a shame."
+commu/talk/commu_AnswerList_3.kbd,13,0x16E,11,むずかしいな。,Tough call.
+commu/talk/commu_AnswerList_3.kbd,14,0x188,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_3.kbd,15,0x1A8,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,16,0x1C2,13,ああ。残念だな。,"Yeah, that's a shame."
+commu/talk/commu_AnswerList_3.kbd,17,0x1E0,11,むずかしいな。,Tough call.
+commu/talk/commu_AnswerList_3.kbd,18,0x1FA,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_3.kbd,19,0x21A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,20,0x234,11,うん、残念ね。,"Yeah, that's too bad."
+commu/talk/commu_AnswerList_3.kbd,21,0x24E,13,むずかしいわね。,"That's tricky, isn't it?"
+commu/talk/commu_AnswerList_3.kbd,22,0x26C,14,そんなことないわ！,"No, that's not true!"
+commu/talk/commu_AnswerList_3.kbd,23,0x28C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,24,0x2A6,13,うん、残念だな。,"Yeah, bummer."
+commu/talk/commu_AnswerList_3.kbd,25,0x2C4,11,むずかしいね。,"Pretty tough, huh?"
+commu/talk/commu_AnswerList_3.kbd,26,0x2DE,11,そんなこと…！,No way...!
+commu/talk/commu_AnswerList_3.kbd,27,0x2F8,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,28,0x312,13,ああ。残念だな。,"Yeah, that's a shame."
+commu/talk/commu_AnswerList_3.kbd,29,0x330,11,むずかしいな。,Tough call.
+commu/talk/commu_AnswerList_3.kbd,30,0x34A,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_3.kbd,31,0x36A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_3.kbd,32,0x384,11,ええ、残念ね。,"Yes, what a shame."
+commu/talk/commu_AnswerList_3.kbd,33,0x39E,14,むずかしいですね。,That is quite tough.
+commu/talk/commu_AnswerList_3.kbd,34,0x3BE,11,そんなことは！,No it's not!
+commu/talk/commu_AnswerList_3.kbd,35,0x3D8,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,0,0x0,10,わかったよ。,Got it.
+commu/talk/commu_AnswerList_4.kbd,1,0x18,11,そうだなぁ…。,Let's see...
+commu/talk/commu_AnswerList_4.kbd,2,0x32,8,甘えるな。,Quit whining.
+commu/talk/commu_AnswerList_4.kbd,3,0x46,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,4,0x60,10,わかったわ。,Understood.
+commu/talk/commu_AnswerList_4.kbd,5,0x78,8,そうね…。,Well...
+commu/talk/commu_AnswerList_4.kbd,6,0x8C,11,甘えないでね。,"Don't get spoiled, okay?"
+commu/talk/commu_AnswerList_4.kbd,7,0xA6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,8,0xC0,10,わかったわ。,Understood.
+commu/talk/commu_AnswerList_4.kbd,9,0xD8,8,そうね…。,Well...
+commu/talk/commu_AnswerList_4.kbd,10,0xEC,10,甘えないで。,Don't push your luck.
+commu/talk/commu_AnswerList_4.kbd,11,0x104,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,12,0x11E,10,わかったぞ。,Gotcha.
+commu/talk/commu_AnswerList_4.kbd,13,0x136,10,そうだな…。,"Hmm, well..."
+commu/talk/commu_AnswerList_4.kbd,14,0x14E,8,甘えるな。,Quit whining.
+commu/talk/commu_AnswerList_4.kbd,15,0x162,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,16,0x17C,10,わかったぞ。,Gotcha.
+commu/talk/commu_AnswerList_4.kbd,17,0x194,10,そうだな…。,"Hmm, well..."
+commu/talk/commu_AnswerList_4.kbd,18,0x1AC,8,甘えるな。,Quit whining.
+commu/talk/commu_AnswerList_4.kbd,19,0x1C0,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,20,0x1DA,10,わかったわ。,Understood.
+commu/talk/commu_AnswerList_4.kbd,21,0x1F2,8,そうね～。,Well~...
+commu/talk/commu_AnswerList_4.kbd,22,0x206,11,ウソでしょ！？,"You're kidding, right?!"
+commu/talk/commu_AnswerList_4.kbd,23,0x220,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,24,0x23A,10,わかったよ。,Got it.
+commu/talk/commu_AnswerList_4.kbd,25,0x252,11,そうだなぁ…。,Let's see...
+commu/talk/commu_AnswerList_4.kbd,26,0x26C,11,甘えないでよ。,Quit being needy.
+commu/talk/commu_AnswerList_4.kbd,27,0x286,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,28,0x2A0,8,わかった。,Okay.
+commu/talk/commu_AnswerList_4.kbd,29,0x2B4,10,そうだな…。,"Hmm, well..."
+commu/talk/commu_AnswerList_4.kbd,30,0x2CC,8,甘えるな。,Quit whining.
+commu/talk/commu_AnswerList_4.kbd,31,0x2E0,11,・・・・・・。,......
+commu/talk/commu_AnswerList_4.kbd,32,0x2FA,10,わかったわ。,Understood.
+commu/talk/commu_AnswerList_4.kbd,33,0x312,8,そうね…。,Well...
+commu/talk/commu_AnswerList_4.kbd,34,0x326,10,甘えないで。,Don't push your luck.
+commu/talk/commu_AnswerList_4.kbd,35,0x33E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,0,0x0,13,ああ、そうだな！,"Yeah, that's right!"
+commu/talk/commu_AnswerList_5.kbd,1,0x1E,11,ほどほどにな。,Don't overdo it.
+commu/talk/commu_AnswerList_5.kbd,2,0x38,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_5.kbd,3,0x56,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,4,0x70,11,ええ、そうね！,"Yeah, totally!"
+commu/talk/commu_AnswerList_5.kbd,5,0x8A,11,ほどほどにね。,"In moderation, okay?"
+commu/talk/commu_AnswerList_5.kbd,6,0xA4,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_5.kbd,7,0xC4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,8,0xDE,11,ええ、そうね！,"Yeah, totally!"
+commu/talk/commu_AnswerList_5.kbd,9,0xF8,11,ほどほどにね。,"In moderation, okay?"
+commu/talk/commu_AnswerList_5.kbd,10,0x112,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_5.kbd,11,0x132,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,12,0x14C,13,ああ、そうだな！,"Yeah, that's right!"
+commu/talk/commu_AnswerList_5.kbd,13,0x16A,11,ほどほどにな。,Don't overdo it.
+commu/talk/commu_AnswerList_5.kbd,14,0x184,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_5.kbd,15,0x1A2,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,16,0x1BC,13,ああ、そうだな！,"Yeah, that's right!"
+commu/talk/commu_AnswerList_5.kbd,17,0x1DA,11,ほどほどにな。,Don't overdo it.
+commu/talk/commu_AnswerList_5.kbd,18,0x1F4,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_5.kbd,19,0x212,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,20,0x22C,11,ええ、そうね！,"Yeah, totally!"
+commu/talk/commu_AnswerList_5.kbd,21,0x246,11,ほどほどにね。,"In moderation, okay?"
+commu/talk/commu_AnswerList_5.kbd,22,0x260,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_5.kbd,23,0x280,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,24,0x29A,13,うん、そうだね！,"Yep, totally!"
+commu/talk/commu_AnswerList_5.kbd,25,0x2B8,11,ほどほどに…。,Take it easy...
+commu/talk/commu_AnswerList_5.kbd,26,0x2D2,10,必要ないよ。,You don't need to.
+commu/talk/commu_AnswerList_5.kbd,27,0x2EA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,28,0x304,13,ああ、そうだな！,"Yeah, that's right!"
+commu/talk/commu_AnswerList_5.kbd,29,0x322,11,ほどほどにな。,Don't overdo it.
+commu/talk/commu_AnswerList_5.kbd,30,0x33C,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_5.kbd,31,0x35A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_5.kbd,32,0x374,11,ええ、そうね。,"Yes, I agree."
+commu/talk/commu_AnswerList_5.kbd,33,0x38E,11,ほどほどにね。,"In moderation, okay?"
+commu/talk/commu_AnswerList_5.kbd,34,0x3A8,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_5.kbd,35,0x3C8,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,0,0x0,16,わかった、そうだな。,"Got it, you're right."
+commu/talk/commu_AnswerList_6.kbd,1,0x24,13,…どうしようか。,...What should we do?
+commu/talk/commu_AnswerList_6.kbd,2,0x42,11,ふざけるなよ。,Don't mess with me.
+commu/talk/commu_AnswerList_6.kbd,3,0x5C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,4,0x76,11,わかりました。,Understood.
+commu/talk/commu_AnswerList_6.kbd,5,0x90,14,…どうしましょう。,...What should I do?
+commu/talk/commu_AnswerList_6.kbd,6,0xB0,11,ふざけないで。,Knock it off.
+commu/talk/commu_AnswerList_6.kbd,7,0xCA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,8,0xE4,11,わかりました。,Understood.
+commu/talk/commu_AnswerList_6.kbd,9,0xFE,11,…どうしよう。,...What to do?
+commu/talk/commu_AnswerList_6.kbd,10,0x118,11,ふざけないで。,Knock it off.
+commu/talk/commu_AnswerList_6.kbd,11,0x132,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,12,0x14C,16,わかった、そうだな。,"Got it, you're right."
+commu/talk/commu_AnswerList_6.kbd,13,0x170,14,…どうしたものか。,"...Hmm, what now?"
+commu/talk/commu_AnswerList_6.kbd,14,0x190,7,本気か？,Are you serious?
+commu/talk/commu_AnswerList_6.kbd,15,0x1A2,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,16,0x1BC,16,わかった、そうだな。,"Got it, you're right."
+commu/talk/commu_AnswerList_6.kbd,17,0x1E0,14,…どうしたものか。,"...Hmm, what now?"
+commu/talk/commu_AnswerList_6.kbd,18,0x200,11,ふざけるなよ。,Don't mess with me.
+commu/talk/commu_AnswerList_6.kbd,19,0x21A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,20,0x234,16,わかった、そうだね。,"Okay, you're right."
+commu/talk/commu_AnswerList_6.kbd,21,0x258,11,…どうしよう。,...What to do?
+commu/talk/commu_AnswerList_6.kbd,22,0x272,11,ウソでしょ！？,"You're kidding, right?!"
+commu/talk/commu_AnswerList_6.kbd,23,0x28C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,24,0x2A6,10,わかったよ。,Got it.
+commu/talk/commu_AnswerList_6.kbd,25,0x2BE,13,…どうしようか。,...What should we do?
+commu/talk/commu_AnswerList_6.kbd,26,0x2DC,8,そんなぁ！,Oh no!
+commu/talk/commu_AnswerList_6.kbd,27,0x2F0,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,28,0x30A,16,わかった、そうだな。,"Got it, you're right."
+commu/talk/commu_AnswerList_6.kbd,29,0x32E,13,…どうしようか。,...What should we do?
+commu/talk/commu_AnswerList_6.kbd,30,0x34C,11,ふざけるなよ。,Don't mess with me.
+commu/talk/commu_AnswerList_6.kbd,31,0x366,11,・・・・・・。,......
+commu/talk/commu_AnswerList_6.kbd,32,0x380,11,わかりました。,Understood.
+commu/talk/commu_AnswerList_6.kbd,33,0x39A,14,…どうしましょう。,...What should I do?
+commu/talk/commu_AnswerList_6.kbd,34,0x3BA,11,ふざけないで。,Knock it off.
+commu/talk/commu_AnswerList_6.kbd,35,0x3D4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,0,0x0,11,おまえは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,1,0x1A,11,まあまあだな。,You're alright.
+commu/talk/commu_AnswerList_7.kbd,2,0x34,11,正直、弱いよ。,"Honestly, you're weak."
+commu/talk/commu_AnswerList_7.kbd,3,0x4E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,4,0x68,11,あなたは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,5,0x82,10,まあまあね。,You're decent.
+commu/talk/commu_AnswerList_7.kbd,6,0x9A,11,正直、弱いわ。,"Honestly, you're weak."
+commu/talk/commu_AnswerList_7.kbd,7,0xB4,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,8,0xCE,11,あなたは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,9,0xE8,10,まあまあね。,You're decent.
+commu/talk/commu_AnswerList_7.kbd,10,0x100,11,正直、弱いわ。,"Honestly, you're weak."
+commu/talk/commu_AnswerList_7.kbd,11,0x11A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,12,0x134,11,おまえは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,13,0x14E,11,まあまあだな。,You're alright.
+commu/talk/commu_AnswerList_7.kbd,14,0x168,11,正直、弱いな。,"Honestly, pretty weak."
+commu/talk/commu_AnswerList_7.kbd,15,0x182,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,16,0x19C,11,おまえは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,17,0x1B6,11,まあまあだな。,You're alright.
+commu/talk/commu_AnswerList_7.kbd,18,0x1D0,11,正直、弱いな。,"Honestly, pretty weak."
+commu/talk/commu_AnswerList_7.kbd,19,0x1EA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,20,0x204,13,あなたは強いわ。,You're quite strong.
+commu/talk/commu_AnswerList_7.kbd,21,0x222,10,まあまあね。,You're decent.
+commu/talk/commu_AnswerList_7.kbd,22,0x23A,11,正直、弱いわ。,"Honestly, you're weak."
+commu/talk/commu_AnswerList_7.kbd,23,0x254,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,24,0x26E,11,キミは強いよ。,You're strong!
+commu/talk/commu_AnswerList_7.kbd,25,0x288,11,まあまあだね。,Not bad at all.
+commu/talk/commu_AnswerList_7.kbd,26,0x2A2,11,正直、弱いよ。,"Honestly, you're weak."
+commu/talk/commu_AnswerList_7.kbd,27,0x2BC,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,28,0x2D6,11,おまえは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,29,0x2F0,11,まあまあだな。,You're alright.
+commu/talk/commu_AnswerList_7.kbd,30,0x30A,11,実際、弱いな。,"Yeah, kinda weak."
+commu/talk/commu_AnswerList_7.kbd,31,0x324,11,・・・・・・。,......
+commu/talk/commu_AnswerList_7.kbd,32,0x33E,11,あなたは強い。,You're strong.
+commu/talk/commu_AnswerList_7.kbd,33,0x358,10,まあまあね。,You're decent.
+commu/talk/commu_AnswerList_7.kbd,34,0x370,11,正直、弱いわ。,"Honestly, you're weak."
+commu/talk/commu_AnswerList_7.kbd,35,0x38A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,0,0x0,11,まかせておけ！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,1,0x1A,11,いい心がけだ。,That's the spirit.
+commu/talk/commu_AnswerList_8.kbd,2,0x34,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_8.kbd,3,0x52,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,4,0x6C,8,まかせて！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,5,0x80,11,いい心がけね。,Nice attitude.
+commu/talk/commu_AnswerList_8.kbd,6,0x9A,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_8.kbd,7,0xBA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,8,0xD4,8,まかせて！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,9,0xE8,11,いい心がけね。,Nice attitude.
+commu/talk/commu_AnswerList_8.kbd,10,0x102,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_8.kbd,11,0x122,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,12,0x13C,11,まかせておけ！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,13,0x156,11,いい心がけだ。,That's the spirit.
+commu/talk/commu_AnswerList_8.kbd,14,0x170,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_8.kbd,15,0x18E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,16,0x1A8,11,まかせておけ！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,17,0x1C2,11,いい心がけだ。,That's the spirit.
+commu/talk/commu_AnswerList_8.kbd,18,0x1DC,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_8.kbd,19,0x1FA,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,20,0x214,13,まかせておいて！,You can count on me!
+commu/talk/commu_AnswerList_8.kbd,21,0x232,11,いい心がけね。,Nice attitude.
+commu/talk/commu_AnswerList_8.kbd,22,0x24C,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_8.kbd,23,0x26C,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,24,0x286,8,まかせて！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,25,0x29A,8,すごいな。,"Whoa, impressive."
+commu/talk/commu_AnswerList_8.kbd,26,0x2AE,10,必要ないよ。,You don't need to.
+commu/talk/commu_AnswerList_8.kbd,27,0x2C6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,28,0x2E0,11,まかせておけ！,Leave it to me!
+commu/talk/commu_AnswerList_8.kbd,29,0x2FA,11,いい心がけだ。,That's the spirit.
+commu/talk/commu_AnswerList_8.kbd,30,0x314,13,その必要はない。,No need for that.
+commu/talk/commu_AnswerList_8.kbd,31,0x332,11,・・・・・・。,......
+commu/talk/commu_AnswerList_8.kbd,32,0x34C,8,まかせて。,Count on me!
+commu/talk/commu_AnswerList_8.kbd,33,0x360,11,いい心がけね。,Nice attitude.
+commu/talk/commu_AnswerList_8.kbd,34,0x37A,14,その必要はないわ。,There's no need.
+commu/talk/commu_AnswerList_8.kbd,35,0x39A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,0,0x0,10,当たり前だ。,Obviously.
+commu/talk/commu_AnswerList_9.kbd,1,0x18,13,半分ぐらいはな。,Maybe half of it.
+commu/talk/commu_AnswerList_9.kbd,2,0x36,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_9.kbd,3,0x56,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,4,0x70,10,当たり前よ。,Of course.
+commu/talk/commu_AnswerList_9.kbd,5,0x88,11,半分ぐらいは。,"About half, maybe."
+commu/talk/commu_AnswerList_9.kbd,6,0xA2,14,そんなことないわ！,"No, that's not true!"
+commu/talk/commu_AnswerList_9.kbd,7,0xC2,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,8,0xDC,10,当たり前よ。,Of course.
+commu/talk/commu_AnswerList_9.kbd,9,0xF4,11,半分ぐらいは。,"About half, maybe."
+commu/talk/commu_AnswerList_9.kbd,10,0x10E,14,そんなことないわ！,"No, that's not true!"
+commu/talk/commu_AnswerList_9.kbd,11,0x12E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,12,0x148,10,当たり前だ。,Obviously.
+commu/talk/commu_AnswerList_9.kbd,13,0x160,13,半分ぐらいはな。,Maybe half of it.
+commu/talk/commu_AnswerList_9.kbd,14,0x17E,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_9.kbd,15,0x19E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,16,0x1B8,10,当たり前だ。,Obviously.
+commu/talk/commu_AnswerList_9.kbd,17,0x1D0,13,半分ぐらいはな。,Maybe half of it.
+commu/talk/commu_AnswerList_9.kbd,18,0x1EE,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_9.kbd,19,0x20E,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,20,0x228,10,当たり前よ。,Of course.
+commu/talk/commu_AnswerList_9.kbd,21,0x240,11,半分ぐらいは。,"About half, maybe."
+commu/talk/commu_AnswerList_9.kbd,22,0x25A,14,そんなことないわ！,"No, that's not true!"
+commu/talk/commu_AnswerList_9.kbd,23,0x27A,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,24,0x294,11,当たり前だよ。,"Duh, obviously!"
+commu/talk/commu_AnswerList_9.kbd,25,0x2AE,11,半分ぐらいは。,"About half, maybe."
+commu/talk/commu_AnswerList_9.kbd,26,0x2C8,13,そんなことない！,No way!
+commu/talk/commu_AnswerList_9.kbd,27,0x2E6,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,28,0x300,7,当然だ。,Naturally.
+commu/talk/commu_AnswerList_9.kbd,29,0x312,13,半分ぐらいはな。,Maybe half of it.
+commu/talk/commu_AnswerList_9.kbd,30,0x330,14,そんなことはない！,That's not true!
+commu/talk/commu_AnswerList_9.kbd,31,0x350,11,・・・・・・。,......
+commu/talk/commu_AnswerList_9.kbd,32,0x36A,10,当たり前よ。,Of course.
+commu/talk/commu_AnswerList_9.kbd,33,0x382,11,半分ぐらいは。,"About half, maybe."
+commu/talk/commu_AnswerList_9.kbd,34,0x39C,14,そんなことないわ！,"No, that's not true!"
+commu/talk/commu_AnswerList_9.kbd,35,0x3BC,11,・・・・・・。,......
+commu/talk/commu_talk0.kbd,0,0xE,37,力がみなぎるぜッ！\n早くオレに暴れさせやがれ～！！,Power's surging through me!\nHurry up and let me cut\nloose!!
+commu/talk/commu_talk1.kbd,0,0xE,25,うおぉぉぉ！邪魔だ！どきやがれ！,Graaaah! Outta my way!\nMove it!
+commu/talk/commu_talk10.kbd,0,0xE,45,力こそすべてだッ！\nこの力でオレは頂点にのしあがってみせる！,Strength is everything! I'll\nclaw my way to the top!
+commu/talk/commu_talk100.kbd,0,0xE,48,レベルが上がりました！\nオレ、役に立てるようにがんばりますから！,I leveled up! I'll work hard to\npull my weight!
+commu/talk/commu_talk10000.kbd,0,0xE,48,マスター、アンタはすっこんでろ！\nオレがひっぱっていってやるッ！,"Step aside, Master! I'll carry\nthis team myself!"
+commu/talk/commu_talk10001.kbd,0,0xE,31,オレの邪魔にならないようにしてろよなッ！,"Just stay out of my way, got\nit?!"
+commu/talk/commu_talk10002.kbd,0,0xE,26,なんだよ、もっと期待してくれよッ！,"Hey, show a little more faith\nin me!"
+commu/talk/commu_talk10003.kbd,0,0xE,26,ご、ごめん。調子にのりすぎてたぜ。,S-Sorry... Guess I got\ncarried away.
+commu/talk/commu_talk10004.kbd,0,0xE,17,もしかして…怒ってる？,Wait... are you mad?
+commu/talk/commu_talk10010.kbd,0,0xE,40,オレの力、正直言って、\n頼りにしてくれているんだろッ？,"Be honest—you really rely\non my strength, don't you?"
+commu/talk/commu_talk10011.kbd,0,0xE,29,そう、他のヤツなんてどうでもいいんだ！,Yeah! Who cares about the\nothers!
+commu/talk/commu_talk10012.kbd,0,0xE,23,どっちなのかハッキリしろよッ！,"Pick one already, dammit!"
+commu/talk/commu_talk10013.kbd,0,0xE,28,そうか、頼りにされるように頑張るぜ！,Right! I'll work hard so you\ncan count on me!
+commu/talk/commu_talk10014.kbd,0,0xE,17,なんだ、怒ってるのか？,"What, are you ticked off?"
+commu/talk/commu_talk10020.kbd,0,0xE,40,力こそすべて！\nマスターはそのこと、わかってるよなッ？,"Might makes right! You get\nthat much, right Master?"
+commu/talk/commu_talk10021.kbd,0,0xE,25,なんだか、いい加減な返事だなッ。,What kinda half-baked\nanswer is that?!
+commu/talk/commu_talk10022.kbd,0,0xE,26,本当はなにもわかってないんだろッ？,"You don't actually get it at\nall, do ya?!"
+commu/talk/commu_talk10023.kbd,0,0xE,23,そうか、もっと大切なものが…。,Wait... there's something\nmore important...?
+commu/talk/commu_talk10024.kbd,0,0xE,20,すべて知ってるって顔だな。,"Look at you, acting like you\nknow it all."
+commu/talk/commu_talk10030.kbd,0,0xE,30,腹が減ったぜ。\nさっさと町に帰ろうぜッ！,I'm starving! Let's head back\nto town already!
+commu/talk/commu_talk10031.kbd,0,0xE,28,何でもワガママ聞いてくれるんだなッ。,"Wait, you'll really indulge all\nmy whims?"
+commu/talk/commu_talk10032.kbd,0,0xE,26,フン、決断力のないマスターだなッ！,"Tch, what an indecisive\nMaster!"
+commu/talk/commu_talk10033.kbd,0,0xE,23,…ゴメン。おわびにコレやるよ。,"...Sorry. Here, take this to\nmake up."
+commu/talk/commu_talk10034.kbd,0,0xE,28,やっぱり、休んだら先に進もうか…ね。,"Guess we'll rest up first,\nthen push on..."
+commu/talk/commu_talk10040.kbd,0,0xE,55,さっきのバトルでイカしたアイテムを\n拾ったけど、これはオレのものだよなッ？,"Snagged a sweet item last\nfight. It's mine to keep,\nright?"
+commu/talk/commu_talk10041.kbd,0,0xE,16,フン、ありがとよッ！,"Heh, thanks!"
+commu/talk/commu_talk10042.kbd,0,0xE,28,悩むんだったら、やっぱりオレのだッ！,"If you're hesitating, I'm\nkeeping it!"
+commu/talk/commu_talk10043.kbd,0,0xE,23,お、おう、やっぱりコレやるよ。,"O-Oh, fine—I'll give it to you\nafter all."
+commu/talk/commu_talk10044.kbd,0,0xE,20,ありがたくもらっておくよ。,Don't mind if I do!
+commu/talk/commu_talk10050.kbd,0,0xE,58,マスター、オレって活躍できてるかなッ？\n自分の力に疑問を持つことがあるんだよ。,"Hey Master, am I pulling my\nweight? Sometimes I doubt\nmy own strength."
+commu/talk/commu_talk10051.kbd,0,0xE,25,そうか、安心したよ！コレやるよ。,"Yeah? Whew, that's a relief!\nHere!"
+commu/talk/commu_talk10052.kbd,0,0xE,19,もっと力をつけていくよ。,"I'll keep getting stronger,\nwatch me."
+commu/talk/commu_talk10053.kbd,0,0xE,19,そうか…。そうなのか…。,I see... So that's how it is...
+commu/talk/commu_talk10054.kbd,0,0xE,8,無言…か。,"Silent treatment, huh..."
+commu/talk/commu_talk10060.kbd,0,0xE,51,なんかオレ、最近自信を失っているんだ。\nオレって本当に強いのかな…。,Lately I've been losing\nconfidence... Am I actually\nstrong at all?
+commu/talk/commu_talk10061.kbd,0,0xE,19,元気でたよ。コレやるよ！,Cheered me right up! Take\nthis!
+commu/talk/commu_talk10062.kbd,0,0xE,20,そうか、もっとがんばるよ。,"Right, I'll just try harder!"
+commu/talk/commu_talk10063.kbd,0,0xE,25,そ、そうなのか…。落ち込むぜ…。,"O-Oh, really...? Well that\nblows..."
+commu/talk/commu_talk10064.kbd,0,0xE,23,なんだよ？なにか言ってくれよ！,"Hey! Say something, man!"
+commu/talk/commu_talk10070.kbd,0,0xE,43,力があふれ出してくるぜッ！\nマスター、一発ブン殴らせろッ！,"I'm bursting with power!\nMaster, let me slug you\nonce!"
+commu/talk/commu_talk10071.kbd,0,0xE,20,さぁ、歯をくいしばりなッ！,"Alright, grit your teeth!"
+commu/talk/commu_talk10072.kbd,0,0xE,25,オレは力加減できないタチでねッ。,"I'm not good at holding\nback, y'know!"
+commu/talk/commu_talk10073.kbd,0,0xE,23,今日は不機嫌なんだな。ゴメン。,"In a bad mood today, huh?\nMy bad."
+commu/talk/commu_talk10074.kbd,0,0xE,29,そんな目でオレを見るな。コレやるから！,Quit staring at me like that!\nHere!
+commu/talk/commu_talk10080.kbd,0,0xE,43,戦いのコツ、教えてくれよ。\nオレ、もっと強くなりたいんだ。,"Teach me some battle tricks,\nMaster. I wanna get way\nstronger."
+commu/talk/commu_talk10081.kbd,0,0xE,22,マスターは自信があるんだな。,"Sure got plenty of\nconfidence, Master."
+commu/talk/commu_talk10082.kbd,0,0xE,14,おう、がんばるよ！,Yeah! I'll give it my all!
+commu/talk/commu_talk10083.kbd,0,0xE,25,まさか、コツを知らない…のかッ？,Wait... you don't know any\ntricks?!
+commu/talk/commu_talk10084.kbd,0,0xE,8,無言かよ！,Silent treatment?!
+commu/talk/commu_talk10090.kbd,0,0xE,52,ほかのヤツらの役に立ててるかな？\nオレのマスターとして、どう思ってる？,"Am I helping the others out\nokay? What do you think, as\nmy Master?"
+commu/talk/commu_talk10091.kbd,0,0xE,19,ありがとう、元気でたよ。,"Thanks, I feel way better\nnow."
+commu/talk/commu_talk10092.kbd,0,0xE,20,そうか。それならよかった。,Gotcha. Glad to hear it.
+commu/talk/commu_talk10093.kbd,0,0xE,26,はっきり言ってもらってよかったよ。,Glad you gave it to me\nstraight.
+commu/talk/commu_talk10094.kbd,0,0xE,11,それが答えか。,So that's your answer.
+commu/talk/commu_talk101.kbd,0,0xE,25,マスターのためにコレをあげます！,"Here, Master—take this!"
+commu/talk/commu_talk10100.kbd,0,0xE,40,常に精進すること。\nさすれば道は開けるというものです。,"Through constant discipline,\nthe path will surely open."
+commu/talk/commu_talk10101.kbd,0,0xE,23,なっ…バカなことでしょうか…。,Wh-What... Is it truly\nfoolish...?
+commu/talk/commu_talk10102.kbd,0,0xE,29,たしかにヒラメキも大切かもしれません。,"Inspiration does have its\nplace, true."
+commu/talk/commu_talk10103.kbd,0,0xE,22,ええ、決意を新たにしました。,"Yes, my resolve is renewed."
+commu/talk/commu_talk10104.kbd,0,0xE,29,マスターは背中で語るタイプなのですね。,"You speak through your\nactions, Master."
+commu/talk/commu_talk10110.kbd,0,0xE,48,精神統一をもってすれば、\n炎もまた涼しいものになるのでしょうか？,"With enough focus, can\neven raging flames feel\ncool?"
+commu/talk/commu_talk10111.kbd,0,0xE,25,なるほど、迷いの霧が晴れました。,I see. The fog of doubt has\nlifted.
+commu/talk/commu_talk10112.kbd,0,0xE,20,マスターもわかりませんか。,"Even you don't know,\nMaster?"
+commu/talk/commu_talk10113.kbd,0,0xE,23,そうですか。私にはなんとも…。,Is that so... I'm not sure\nmyself.
+commu/talk/commu_talk10114.kbd,0,0xE,23,真剣に考えていただいてますね。,Thank you for considering it\nseriously.
+commu/talk/commu_talk10120.kbd,0,0xE,42,不覚にも今の戦いで手傷を負いましたが…\nなんのこれしき！,I was careless and took a\nwound... Nothing I can't\nhandle!
+commu/talk/commu_talk10121.kbd,0,0xE,17,ええ…がんばります…。,Yes... I'll do my best.
+commu/talk/commu_talk10122.kbd,0,0xE,29,傷が悪化しないように手当しておきます。,I'll tend to it so it doesn't\nworsen.
+commu/talk/commu_talk10123.kbd,0,0xE,29,なるほど、命を大切に、というのですね。,True—I must value my own\nlife.
+commu/talk/commu_talk10124.kbd,0,0xE,25,マスターは見守っていてください。,"Please watch over me,\nMaster."
+commu/talk/commu_talk10130.kbd,0,0xE,48,誇りとは、なにものにも代えがたい、\n一番の宝物だと思いませんか？,Isn't pride the one treasure\nnothing can ever replace?
+commu/talk/commu_talk10131.kbd,0,0xE,26,私も誇りのために生きているのです。,I too live for my pride.
+commu/talk/commu_talk10132.kbd,0,0xE,23,ほかにもなにかあるのですね…。,So there are other things\nbesides...
+commu/talk/commu_talk10133.kbd,0,0xE,28,命より大切なことがあると思うのです。,Some things matter more\nthan life.
+commu/talk/commu_talk10134.kbd,0,0xE,20,マスターもわかりませんか。,"Even you don't know,\nMaster?"
+commu/talk/commu_talk10140.kbd,0,0xE,48,私も時として、暴れたくなるのです。\nぜひ、ここで手合せ願いたい！,Even I feel the urge to cut\nloose sometimes. Spar with\nme right here!
+commu/talk/commu_talk10141.kbd,0,0xE,28,いや、試させていただいただけですよ。,"Haha, I was only testing you."
+commu/talk/commu_talk10142.kbd,0,0xE,31,私らしくありませんでしたね。すみません。,How unlike me. My\napologies.
+commu/talk/commu_talk10143.kbd,0,0xE,16,冗談ですよ。ハハハ。,Just a joke! Hahaha.
+commu/talk/commu_talk10144.kbd,0,0xE,26,マスターからは気力を感じませんな。,I sense no fighting spirit\nfrom you.
+commu/talk/commu_talk10150.kbd,0,0xE,34,輝かしい勝利です！\nすべてマスターのお力です！,"A glorious victory! All thanks\nto your leadership, Master!"
+commu/talk/commu_talk10151.kbd,0,0xE,23,いつも自信にあふれていますね。,Ever brimming with\nconfidence.
+commu/talk/commu_talk10152.kbd,0,0xE,22,我々も微力ながらお供します。,I'll gladly lend my humble\nstrength.
+commu/talk/commu_talk10153.kbd,0,0xE,23,なんと謙虚な方なのでしょうか。,How remarkably humble of\nyou.
+commu/talk/commu_talk10154.kbd,0,0xE,13,無反応ですか…。,"No response, I see..."
+commu/talk/commu_talk10160.kbd,0,0xE,55,いま、考えています。戦いにおいて、\n相手に対する敬意は必要なのでしょうか？,"I've been wondering: in\nbattle, do we owe our foes\nrespect?"
+commu/talk/commu_talk10161.kbd,0,0xE,25,なるほど、迷いの霧が晴れました。,I see. The fog of doubt has\nlifted.
+commu/talk/commu_talk10162.kbd,0,0xE,28,相手にもよる、ということでしょうか。,"Depends on the foe, I\nsuppose."
+commu/talk/commu_talk10163.kbd,0,0xE,26,それではケモノとかわりないのでは？,Then aren't we no better\nthan beasts?
+commu/talk/commu_talk10164.kbd,0,0xE,23,自分に問え、ということですね。,"Ask myself, you mean?"
+commu/talk/commu_talk10170.kbd,0,0xE,46,敵のタイプにあった戦い、\nこれこそが勝利の道だと思うのですが。,Adapting to each enemy\ntype— isn't that the surest\npath to victory?
+commu/talk/commu_talk10171.kbd,0,0xE,25,そう、幼子でもわかることですな。,"Indeed, even a child knows\nas much."
+commu/talk/commu_talk10172.kbd,0,0xE,16,む…ほかになにが！？,Hmm... What else is there?!
+commu/talk/commu_talk10173.kbd,0,0xE,25,その熱さですか！私も見習わねば。,"Passion, you say! I must\nlearn from you."
+commu/talk/commu_talk10174.kbd,0,0xE,22,答えをお持ちでないのですね。,"You have no answer either,\nthen."
+commu/talk/commu_talk10180.kbd,0,0xE,48,私はこれまで、死に場所を探していた\nような気がします。私など…。,Lately I feel like I've just\nbeen looking for a place to\ndie...
+commu/talk/commu_talk10181.kbd,0,0xE,26,すみませんでした！目が覚めました。,Forgive me! You woke me\nright up.
+commu/talk/commu_talk10182.kbd,0,0xE,16,ハハハ、冗談ですよ！,"Hahaha, only joking!"
+commu/talk/commu_talk10183.kbd,0,0xE,13,冷たいのですね。,How cold of you.
+commu/talk/commu_talk10184.kbd,0,0xE,26,悪い冗談でした。申し訳ありません。,A poor joke. My apologies.
+commu/talk/commu_talk10190.kbd,0,0xE,49,私の実力では足らないのです！\nなにかが決定的に不足しているのです！,My skills aren't enough!\nSomething vital is missing!
+commu/talk/commu_talk10191.kbd,0,0xE,22,今後も技をみがいていきます。,I'll keep honing my\ntechnique.
+commu/talk/commu_talk10192.kbd,0,0xE,25,そうですね。もっと考えてみます。,Right. I'll think it over more.
+commu/talk/commu_talk10193.kbd,0,0xE,22,いいえ、不足しているのです。,No—something is definitely\nlacking.
+commu/talk/commu_talk10194.kbd,0,0xE,29,そうだ、その冷静さが不足していました！,Aha! Composure! That's\nwhat I lacked!
+commu/talk/commu_talk102.kbd,0,0xE,22,はい、ありがとうございます！,"Yes, thank you!"
+commu/talk/commu_talk10200.kbd,0,0xE,37,なんか、へんなところだよね？\nなんだかコワイな…。,"This place feels kinda\nweird... Sorta spooky, isn't\nit?"
+commu/talk/commu_talk10201.kbd,0,0xE,14,バカにしないでよ！,"Hey, don't laugh at me!"
+commu/talk/commu_talk10202.kbd,0,0xE,26,ウ、ウソだよ！こわくなんかないよ！,I-I'm lying! I'm not scared at\nall!
+commu/talk/commu_talk10203.kbd,0,0xE,14,マスターもわかる？,"You feel it too, Master?"
+commu/talk/commu_talk10204.kbd,0,0xE,23,マスターもコワイの？一緒だね！,"You're scared too, Master?\nSame!"
+commu/talk/commu_talk10210.kbd,0,0xE,28,ちょっとまって！\nおいていかないで～！,"Hey, wait up! Don't leave me\nbehind~!"
+commu/talk/commu_talk10211.kbd,0,0xE,20,アッカンベー！ウソだよ～！,Bleeeh! Just kidding~!
+commu/talk/commu_talk10212.kbd,0,0xE,29,待って、待って！せっかちなんだから…。,"Wait, wait! You're so\nimpatient..."
+commu/talk/commu_talk10213.kbd,0,0xE,26,ウトウトしていたのが悪かったよー！,My bad for nodding off!
+commu/talk/commu_talk10214.kbd,0,0xE,19,あー、やっとおいついた！,"Phew, finally caught up!"
+commu/talk/commu_talk10220.kbd,0,0xE,40,うーんっと、えーっと、\nちょっといいにくいんだけど…。,"U-Umm, well... It's kinda hard\nto say, but..."
+commu/talk/commu_talk10221.kbd,0,0xE,19,ヤダ。やっぱり言わない！,Nope! Changed my mind!
+commu/talk/commu_talk10222.kbd,0,0xE,25,食べた薬草が歯に挟まっているよ？,You've got an herb stuck in\nyour teeth!
+commu/talk/commu_talk10223.kbd,0,0xE,19,…話すこと忘れちゃった！,...Forgot what I was gonna\nsay!
+commu/talk/commu_talk10224.kbd,0,0xE,25,そんなに真剣だと恥ずかしいな…。,"When you stare that\nseriously, I get shy..."
+commu/talk/commu_talk10230.kbd,0,0xE,37,ねー、なにかおもしろそうなアイテム、\nちょうだい？,"Hey, gimme something fun!\nPlease?"
+commu/talk/commu_talk10231.kbd,0,0xE,22,また今度でいいから、頂戴ね。,Later's fine too—don't\nforget!
+commu/talk/commu_talk10232.kbd,0,0xE,28,やっぱりいいや。自分で見つけるから。,"Never mind, I'll find\nsomething myself!"
+commu/talk/commu_talk10233.kbd,0,0xE,19,そんなに怒らなくても…。,"Jeez, no need to get mad..."
+commu/talk/commu_talk10234.kbd,0,0xE,19,やっぱりコレをあげるよ。,"Actually, here—you can have\nthis!"
+commu/talk/commu_talk10240.kbd,0,0xE,45,みんなに弱いってバカにされるんだ！\nそんなことないでしょ！？,"Everyone teases me for\nbeing weak! That's not true,\nright?!"
+commu/talk/commu_talk10241.kbd,0,0xE,28,エヘヘ、恥ずかしいな！コレあげるよ！,"Hehehe, you're making me\nblush! Here!"
+commu/talk/commu_talk10242.kbd,0,0xE,23,ホント、マスターは適当だなー。,"Geez, you're so\nhalf-hearted, Master."
+commu/talk/commu_talk10243.kbd,0,0xE,25,ショック…。もっと頑張らなきゃ。,Aw man... Gotta try harder.
+commu/talk/commu_talk10244.kbd,0,0xE,19,自分で考えろっていうの？,You want me to figure it out\nmyself?
+commu/talk/commu_talk10250.kbd,0,0xE,40,もっともっと遊んでくれないと、\nここから動くのヤダ！！,"Play with me more, or I'm not\nbudging an inch!!"
+commu/talk/commu_talk10251.kbd,0,0xE,23,エヘヘ、マスターは甘いんだね！,"Hehehe, you're such a\nsoftie, Master!"
+commu/talk/commu_talk10252.kbd,0,0xE,29,困った？言ってみただけ！さぁ、行こう！,Gotcha? Just kidding! Let's\ngo!
+commu/talk/commu_talk10253.kbd,0,0xE,11,冷たいなぁ…。,So cold...
+commu/talk/commu_talk10254.kbd,0,0xE,19,わかったよ、悪かったよ。,"Okay, okay, my bad!"
+commu/talk/commu_talk10260.kbd,0,0xE,40,ねー、もうかなり強くなったよね！\nマスターはどう思う？,"Hey, I've gotten way\nstronger, right? What do you\nthink, Master?"
+commu/talk/commu_talk10261.kbd,0,0xE,25,マスターってこの程度でいいんだ。,"Oh, that's good enough for\nyou?"
+commu/talk/commu_talk10262.kbd,0,0xE,29,わかった、もっとがんばればいいんだね？,"Okay, so I just need to try\nharder!"
+commu/talk/commu_talk10263.kbd,0,0xE,17,…そんなによわいかな？,...Am I really that weak?
+commu/talk/commu_talk10264.kbd,0,0xE,28,んー、イイセンいってるってことかな！,"Hmm, guess I'm doing pretty\ndecent!"
+commu/talk/commu_talk10270.kbd,0,0xE,46,なんだか、さっきのバトルで\n頑張りすぎちゃった。眠ってもいい？,I went all out in that last\nfight... Can I take a nap?
+commu/talk/commu_talk10271.kbd,0,0xE,28,ありがと。やさしいからコレあげるね！,"Thanks! You're so nice, take\nthis!"
+commu/talk/commu_talk10273.kbd,0,0xE,23,そうだよね。もうねむくないよ。,Right! I'm not sleepy\nanymore!
+commu/talk/commu_talk10274.kbd,0,0xE,26,マスターって、厳しいよね、いつも。,"You're always so strict,\nMaster."
+commu/talk/commu_talk10280.kbd,0,0xE,39,ねえ、ねえ、とっておきのヒミツ、\n教えてあげようか？,"Hey, hey, wanna hear a\nsuper special secret?"
+commu/talk/commu_talk10281.kbd,0,0xE,22,ウソでしたー！教えないよー！,Psych! Not telling~!
+commu/talk/commu_talk10282.kbd,0,0xE,31,ヒミツはヒミツにしておくのがいいもんね！,"Secrets are best kept\nsecret, right?"
+commu/talk/commu_talk10283.kbd,0,0xE,19,あれ？興味がないのかな？,Huh? Not interested?
+commu/talk/commu_talk10284.kbd,0,0xE,23,そんなにテレなくてもいいのに！,No need to act all shy!
+commu/talk/commu_talk10290.kbd,0,0xE,33,もう、疲れちゃった。\nちょっと休んでもいい？,"Ugh, I'm beat... Can we rest\na little?"
+commu/talk/commu_talk10291.kbd,0,0xE,28,ありがと。やさしいからコレあげるね！,"Thanks! You're so nice, take\nthis!"
+commu/talk/commu_talk10292.kbd,0,0xE,14,おやすみなさーい！,Nighty-night~!
+commu/talk/commu_talk10293.kbd,0,0xE,26,そうだよね。もう子供じゃないんだ！,Right! I'm not a little kid\nanymore!
+commu/talk/commu_talk10294.kbd,0,0xE,16,き、厳しいんだね…。,S-So strict...
+commu/talk/commu_talk103.kbd,0,0xE,25,では、そこそこ役に立つように…。,"Alright, I'll try to be\nsomewhat useful..."
+commu/talk/commu_talk10300.kbd,0,0xE,37,マスターの強さに憧れます！\nオレも強くなれますか？,"I really admire your strength,\nMaster! Can I get that\nstrong too?"
+commu/talk/commu_talk10301.kbd,0,0xE,20,あ、ありがとうございます！,Th-Thank you!
+commu/talk/commu_talk10302.kbd,0,0xE,23,半分…それでもいいです、オレ。,Halfway? I'll take that!
+commu/talk/commu_talk10303.kbd,0,0xE,22,そうですか、ガッカリです…。,Oh... That's disappointing...
+commu/talk/commu_talk10304.kbd,0,0xE,22,え？にらめっこで勝負ですか？,Huh? Are we having a\nstaring contest?
+commu/talk/commu_talk10310.kbd,0,0xE,42,このまま永遠に戦い続けなければ\nいけないのでしょうか…。,Are we gonna have to keep\nfighting like this forever...?
+commu/talk/commu_talk10311.kbd,0,0xE,17,え…そうなんですか…。,Oh... Is that how it is...?
+commu/talk/commu_talk10312.kbd,0,0xE,25,自分たち次第、ってことですかね！,"Guess it's all up to us, then!"
+commu/talk/commu_talk10313.kbd,0,0xE,28,そうですよね、きっと！コレあげます。,"Yeah, I'm sure of it! Here,\ntake this."
+commu/talk/commu_talk10314.kbd,0,0xE,25,未来のことはわからないですよね。,Nobody knows what the\nfuture holds.
+commu/talk/commu_talk10320.kbd,0,0xE,51,さっきのマスターの攻撃、しびれました！\n今度あの技、教えてください！,"That move earlier was\nawesome, Master! Teach me\nhow to do it sometime!"
+commu/talk/commu_talk10321.kbd,0,0xE,13,お願いしますね！,I'm counting on you!
+commu/talk/commu_talk10322.kbd,0,0xE,28,ハハハ、ちょっと興奮しちゃいました！,"Haha, guess I got a bit too\nhyped!"
+commu/talk/commu_talk10323.kbd,0,0xE,25,まだオレには早かった…ですかね？,"Too early for me yet, huh...?"
+commu/talk/commu_talk10324.kbd,0,0xE,25,コレは…背中を見て学べ、ですね！,Ah—watch and learn from\nyour back!
+commu/talk/commu_talk10330.kbd,0,0xE,30,次も勝利しましょう！\nこの命に代えても！,Let's win the next one too!\nEven if it costs me my life!
+commu/talk/commu_talk10331.kbd,0,0xE,26,クールですね。時々怖くなりますよ。,You're so cool... kinda scary\nsometimes.
+commu/talk/commu_talk10332.kbd,0,0xE,23,命も大切にしなきゃ、ですかね。,"Right, I should value my life\ntoo."
+commu/talk/commu_talk10333.kbd,0,0xE,17,命が一番大切ですよね！,Life really does come first!
+commu/talk/commu_talk10334.kbd,0,0xE,28,ちょっと大げさに言いすぎましたかね？,"Oops, did I get a bit too\ndramatic?"
+commu/talk/commu_talk10340.kbd,0,0xE,44,ええっと、ちょっと言いにくいんですが。\nどうしようかな…。\n,"Umm, this is kinda awkward\nto say. What should I do..."
+commu/talk/commu_talk10341.kbd,0,0xE,23,オレ…やっぱり恥ずかしいです！,"I... Never mind, it's too\nembarrassing!"
+commu/talk/commu_talk10342.kbd,0,0xE,25,オレ…どこまでもついていきます！,"I'll... follow you anywhere,\nMaster!"
+commu/talk/commu_talk10343.kbd,0,0xE,29,オ…レ…ど…、やっぱり恥ずかしいです！,"I-I'll... ugh, too\nembarrassing!"
+commu/talk/commu_talk10344.kbd,0,0xE,26,そ、そんなに見つめないでください！,P-Please don't stare like\nthat!
+commu/talk/commu_talk10350.kbd,0,0xE,46,マスターとはいつか勝負をつけるときが\n来るかもしれませんね…。,"Maybe someday you and I\nwill have to settle who's\nstronger, Master..."
+commu/talk/commu_talk10351.kbd,0,0xE,29,ウソウソ、冗談ですって！顔が怖いです。,"Whoa, just kidding! Your\nface is scary!"
+commu/talk/commu_talk10352.kbd,0,0xE,17,言ってみただけですよ。,Just throwing it out there!
+commu/talk/commu_talk10353.kbd,0,0xE,25,ずっとオレのマスターですもんね！,"You'll always be my Master,\nafter all!"
+commu/talk/commu_talk10354.kbd,0,0xE,23,いつか来ますかね…そんな時が。,I wonder... if that day will\never come.
+commu/talk/commu_talk10360.kbd,0,0xE,52,どうでしょうか、オレの戦いぶり。\nマスターの役に立てているでしょうか？,"How'd I do out there,\nMaster? Am I actually\nhelping?"
+commu/talk/commu_talk10361.kbd,0,0xE,28,きょ、恐縮です！コレ、差し上げます！,I-I'm honored! Please take\nthis!
+commu/talk/commu_talk10362.kbd,0,0xE,17,もっとがんばりますね！,I'll work even harder!
+commu/talk/commu_talk10363.kbd,0,0xE,17,え…そうなんですか…。,Oh... Is that how it is...?
+commu/talk/commu_talk10364.kbd,0,0xE,26,語らずとも、目を見ればわかります。,No words needed—I see it in\nyour eyes.
+commu/talk/commu_talk10370.kbd,0,0xE,48,戦いのあとって油断しちゃいますよね。\nマスターも油断しますよね？,"Easy to let your guard down\nafter a fight, huh? You too,\nMaster?"
+commu/talk/commu_talk10371.kbd,0,0xE,26,やはりそうですよね。共感できます。,Thought so! Glad we're on\nthe same page.
+commu/talk/commu_talk10372.kbd,0,0xE,19,時と場合によりますよね。,"Depends on the time and\nplace, true."
+commu/talk/commu_talk10373.kbd,0,0xE,26,そういえば、近寄りがたい殺気が…。,"Whoa, getting a scary vibe\nhere..."
+commu/talk/commu_talk10374.kbd,0,0xE,23,いま、ボーっとしてましたよね？,"Hey, were you spacing out\njust now?"
+commu/talk/commu_talk10380.kbd,0,0xE,33,ここでひと区切り、\n少し休んでいきませんか？,Good stopping point—wanna\ntake a quick breather?
+commu/talk/commu_talk10381.kbd,0,0xE,14,そうこなくっちゃ！,Now you're talking!
+commu/talk/commu_talk10382.kbd,0,0xE,19,がっちり休みましょうよ！,Let's get some solid rest!
+commu/talk/commu_talk10383.kbd,0,0xE,29,頑張っているマスターにコレをあげます！,Here's a little gift for\nworking hard!
+commu/talk/commu_talk10384.kbd,0,0xE,25,静かに回復を待っているのですか？,Just quietly waiting to\nrecover?
+commu/talk/commu_talk10390.kbd,0,0xE,48,マスター、もっとオレを強くしてください！\n必ず期待に応えますよ！,"Make me stronger, Master! I\nwon't let you down!"
+commu/talk/commu_talk10391.kbd,0,0xE,28,はい！今後ともよろしくお願いします。,Yes! Looking forward to\nworking with you!
+commu/talk/commu_talk10392.kbd,0,0xE,26,一層頑張ります！見ていてください！,I'll push even harder! Watch\nme!
+commu/talk/commu_talk10393.kbd,0,0xE,28,いいえ、もっと強くなりたいんです…。,"No, I really want to get\nstronger..."
+commu/talk/commu_talk10394.kbd,0,0xE,22,暖かく見守っていてください！,Please keep watching over\nme!
+commu/talk/commu_talk104.kbd,0,0xE,26,マスター、なんだか冷たいですね…。,Master... you're kinda cold\ntoday...
+commu/talk/commu_talk10400.kbd,0,0xE,20,あのぅ…わたし…えっと…。,Umm... I... well...
+commu/talk/commu_talk10401.kbd,0,0xE,20,は、はい、ごめんなさい…。,"Y-Yes, I'm sorry..."
+commu/talk/commu_talk10402.kbd,0,0xE,23,あまり急かさないでください…。,Please don't rush me...
+commu/talk/commu_talk10403.kbd,0,0xE,22,はい、ありがとうございます。,"Yes, thank you."
+commu/talk/commu_talk10404.kbd,0,0xE,29,静かに聞いてくれるんですね。素敵です。,You listen so quietly. That's\nnice.
+commu/talk/commu_talk10410.kbd,0,0xE,31,生きてるのって、\nむなしいと思いませんか？,Don't you ever feel like...\nbeing alive is kind of empty?
+commu/talk/commu_talk10411.kbd,0,0xE,22,そうですよね。むなしいです。,Right? It really feels empty.
+commu/talk/commu_talk10412.kbd,0,0xE,26,心境が変わる時はくるのでしょうか。,I wonder if I'll ever feel\ndifferently.
+commu/talk/commu_talk10413.kbd,0,0xE,29,私、まちがっていたかも。コレあげます。,"Maybe I was wrong. Here,\ntake this."
+commu/talk/commu_talk10414.kbd,0,0xE,22,マスターは思慮深いんですね。,"You're very thoughtful,\nMaster."
+commu/talk/commu_talk10420.kbd,0,0xE,49,さっきは言いませんでしたが、\n今はあまり戦いたくない気分なんです。,"I didn't say it earlier, but... I\ndon't really feel like fighting\nnow."
+commu/talk/commu_talk10421.kbd,0,0xE,22,ありがとう、わかってくれて。,Thanks for understanding.
+commu/talk/commu_talk10422.kbd,0,0xE,29,どうすればいいか、私にはわかりません。,I don't know what I'm\nsupposed to do.
+commu/talk/commu_talk10423.kbd,0,0xE,16,マスター、コワイ…。,"Master, you're scary..."
+commu/talk/commu_talk10424.kbd,0,0xE,26,マスターも同じ気持ち…なんですか？,Do you feel... the same way?
+commu/talk/commu_talk10430.kbd,0,0xE,31,あんまりがんばらなくても…\nいいですよね？,I don't have to push myself\ntoo hard... right?
+commu/talk/commu_talk10431.kbd,0,0xE,20,わかってくれてありがとう。,Thank you for\nunderstanding.
+commu/talk/commu_talk10432.kbd,0,0xE,19,少しはがんばりますね…。,"I'll try a little bit, at least..."
+commu/talk/commu_talk10433.kbd,0,0xE,16,マスター、コワイ…。,"Master, you're scary..."
+commu/talk/commu_talk10434.kbd,0,0xE,26,マスターもよくわからないんですか？,"You don't really know either,\nMaster?"
+commu/talk/commu_talk10440.kbd,0,0xE,52,マスターさんはいろいろ戦略を考えて、\n戦ってるんですよね。すごいです！,"You think up all kinds of\nstrategies before fighting,\nright? Amazing!"
+commu/talk/commu_talk10441.kbd,0,0xE,25,すごいです！コレ使ってください。,You're amazing! Please use\nthis.
+commu/talk/commu_talk10442.kbd,0,0xE,25,いったい、どちらなのでしょうか？,"Which one is it, really?"
+commu/talk/commu_talk10443.kbd,0,0xE,28,なにも考えていないなんて、不安です。,Not thinking at all makes me\nnervous.
+commu/talk/commu_talk10444.kbd,0,0xE,20,いまも考えているんですね！,You're still strategizing right\nnow!
+commu/talk/commu_talk10450.kbd,0,0xE,57,ごめんなさい。さっきのバトルでは怖くて…\nちょっとふるえてしまっていました。,Sorry... I got scared in that\nfight and started shaking a\nlittle.
+commu/talk/commu_talk10451.kbd,0,0xE,22,そ、そんなに怒らなくても…。,Y-You don't have to get\nmad...
+commu/talk/commu_talk10452.kbd,0,0xE,19,気がつかなかったですか？,You didn't notice?
+commu/talk/commu_talk10453.kbd,0,0xE,23,私、もっとがんばりますから…！,"I'll try harder, I promise...!"
+commu/talk/commu_talk10454.kbd,0,0xE,26,ゆるしてくれるんですね。うれしい。,You forgive me? That makes\nme happy.
+commu/talk/commu_talk10460.kbd,0,0xE,51,私、ちょっとおとなしくしてますね。\nみんなの邪魔にならないように…。,I'll try to stay quiet and out\nof everyone's way...
+commu/talk/commu_talk10461.kbd,0,0xE,23,やっぱり邪魔だったんですね…。,So I really was in the way...
+commu/talk/commu_talk10462.kbd,0,0xE,31,では、ほどほどにおとなしくしていますね。,"Okay, I'll stay reasonably\nquiet."
+commu/talk/commu_talk10463.kbd,0,0xE,29,邪魔にはなってないんですね。よかった。,I'm not a bother? Thank\ngoodness.
+commu/talk/commu_talk10464.kbd,0,0xE,11,怒って…ます？,Are you... mad at me?
+commu/talk/commu_talk10470.kbd,0,0xE,51,マスターさん、私がんばりますから！\n…私のこと、見ていてくださいね！,"I'll do my best, Master!\n...Please keep watching me!"
+commu/talk/commu_talk10471.kbd,0,0xE,22,ありがとう、コレあげますね。,"Thank you! Here, take this."
+commu/talk/commu_talk10472.kbd,0,0xE,17,見てるのイヤ…ですか？,Do you hate... watching me?
+commu/talk/commu_talk10473.kbd,0,0xE,23,ちょっとコワイです、マスター。,"You're a bit scary, Master."
+commu/talk/commu_talk10474.kbd,0,0xE,25,静かに見守られると安心できます。,Knowing you're watching\ncalms me.
+commu/talk/commu_talk10480.kbd,0,0xE,42,もうイヤです、戦いなんて！\nもっとのんびり暮らしたい…。,I'm so tired of fighting! I just\nwant a peaceful life...
+commu/talk/commu_talk10481.kbd,0,0xE,19,では、早く帰りましょう。,Then let's hurry home.
+commu/talk/commu_talk10482.kbd,0,0xE,19,どちら、なのでしょうか？,Which one is it?
+commu/talk/commu_talk10483.kbd,0,0xE,20,この冒険も大切ですものね。,"This adventure matters too,\nright?"
+commu/talk/commu_talk10484.kbd,0,0xE,23,取り乱しました。ごめんなさい！,Lost my cool there. Sorry!
+commu/talk/commu_talk10490.kbd,0,0xE,33,マスターさんの横、\nなんだか落ち着きます…。,"Being next to you, Master...\nfeels weirdly calming."
+commu/talk/commu_talk10491.kbd,0,0xE,17,そんな言い方、ヒドイ！,That's so mean!
+commu/talk/commu_talk10492.kbd,0,0xE,22,え…マスターは違うんですか？,Huh... You don't feel the\nsame?
+commu/talk/commu_talk10493.kbd,0,0xE,13,ええ、そうです。,"Yes, that's right."
+commu/talk/commu_talk10494.kbd,0,0xE,23,マスターも同じ気持ちですよね？,"You feel the same way,\nright?"
+commu/talk/commu_talk10500.kbd,0,0xE,40,うっふん。なんだかこの場所、\nロマンチックじゃな～い？,Mmm~ Doesn't this spot feel\nkinda romantic~?
+commu/talk/commu_talk10501.kbd,0,0xE,29,もっとロマンチックな場所を探しましょ！,Let's go find somewhere\neven nicer!
+commu/talk/commu_talk10502.kbd,0,0xE,23,マスターは、そうでもないのね。,"Not your thing, I take it?"
+commu/talk/commu_talk10503.kbd,0,0xE,22,そのクールなところ、好きよ。,I like that cool side of you.
+commu/talk/commu_talk10504.kbd,0,0xE,25,急に黙っちゃって…どうしたのよ？,Going quiet all of a sudden?\nWhat's up?
+commu/talk/commu_talk10510.kbd,0,0xE,46,なんだかここ、暑くない？\n……え？ちょっと！どこ見てるのよ～！,Is it getting hot in here...?\n...Hey! Where are you\nlooking~?!
+commu/talk/commu_talk10511.kbd,0,0xE,23,正直だから許すわ。コレあげる。,I'll forgive your honesty.\nHere!
+commu/talk/commu_talk10512.kbd,0,0xE,17,フフフ、冗談よ、冗談。,"Hehe, just teasing, just\nteasing!"
+commu/talk/commu_talk10513.kbd,0,0xE,23,そんなに怒らなくても…冗談よ。,Don't get mad... I was only\njoking.
+commu/talk/commu_talk10514.kbd,0,0xE,22,え？なんで無言で見てるの！？,Hey! Why are you staring\nsilently?!
+commu/talk/commu_talk10520.kbd,0,0xE,43,いやだわ～、ツメが割れちゃった。\nもぉ～、こんなのイヤ！！,"Ugh, I chipped a nail!\nSeriously, I hate this!!"
+commu/talk/commu_talk10521.kbd,0,0xE,26,わかってくれるのはマスターだけよ。,"Only you get me, Master."
+commu/talk/commu_talk10522.kbd,0,0xE,25,もっとキレイに勝てばいいのよね！,Guess I just gotta win more\nstylishly!
+commu/talk/commu_talk10523.kbd,0,0xE,28,キズは勲章ってこと？どうかしてるわ。,Scars are medals? Are you\ncrazy?
+commu/talk/commu_talk10524.kbd,0,0xE,23,じっと見ないでよ、コワイから！,"Stop staring, you're\ncreeping me out!"
+commu/talk/commu_talk10530.kbd,0,0xE,39,あ～、いまのバトルのせいで、\n変なところにアザが…。,"Ugh, that last fight left a\nbruise in a super awkward\nspot..."
+commu/talk/commu_talk10531.kbd,0,0xE,26,わかってくれるのはマスターだけよ。,"Only you get me, Master."
+commu/talk/commu_talk10532.kbd,0,0xE,25,もっとキレイに勝てばいいのよね！,Guess I just gotta win more\nstylishly!
+commu/talk/commu_talk10533.kbd,0,0xE,28,アザは勲章ってこと？どうかしてるわ。,Bruises are medals? Are you\ncrazy?
+commu/talk/commu_talk10534.kbd,0,0xE,23,じっと見ないでよ、コワイから！,"Stop staring, you're\ncreeping me out!"
+commu/talk/commu_talk10540.kbd,0,0xE,36,マスターは強いわ。\nアタシ、強い人って大好きよ。,"You're strong, Master. I\nreally dig strong people."
+commu/talk/commu_talk10541.kbd,0,0xE,29,うっふん。気が合うから、コレあげるわ。,"Mmm, we click well. Here,\ntake this."
+commu/talk/commu_talk10542.kbd,0,0xE,28,アタシも認められるようにがんばるわ！,I'll work hard so you notice\nme too!
+commu/talk/commu_talk10543.kbd,0,0xE,23,どうしてそういうこと言うの…。,Why would you say\nsomething like that...
+commu/talk/commu_talk10544.kbd,0,0xE,23,反応ないのってつまらないわね。,No reaction at all? Boring.
+commu/talk/commu_talk10550.kbd,0,0xE,34,アタシの美しさ、\n誰にも負けないと思うでしょ？,"My beauty is totally\nunmatched, don't you think?"
+commu/talk/commu_talk10551.kbd,0,0xE,23,なによ！マスターなんてキライ！,"What?! I hate you, Master!"
+commu/talk/commu_talk10552.kbd,0,0xE,29,いい加減、アタシの美しさを認めなさい！,Just admit I'm gorgeous\nalready!
+commu/talk/commu_talk10553.kbd,0,0xE,31,フフフ、わかればいいのよ。コレあげるわ。,"Hehe, glad you get it! Here!"
+commu/talk/commu_talk10554.kbd,0,0xE,23,考えこむほどのことじゃないわ。,Not something you need to\noverthink.
+commu/talk/commu_talk10560.kbd,0,0xE,37,ねぇ、マスター、アタシのヒミツ、\n知りたくな～い？,"Hey Master, wanna know a\nlittle secret about me~?"
+commu/talk/commu_talk10561.kbd,0,0xE,25,フフフ、アタシに興味津々なのね！,"Hehe, dying to know about\nme, huh!"
+commu/talk/commu_talk10562.kbd,0,0xE,10,アラ、残念。,"Oh, what a shame."
+commu/talk/commu_talk10563.kbd,0,0xE,23,もぅ、ホントは興味あるくせに。,"Oh please, you're curious\ndeep down."
+commu/talk/commu_talk10564.kbd,0,0xE,14,興味ないのかしら？,"Not interested, huh?"
+commu/talk/commu_talk10570.kbd,0,0xE,40,ちょっと、つかれちゃったわ～。\nここで休んでいかない？,"Phew, I'm getting kinda\ntired~ Wanna take a break\nhere?"
+commu/talk/commu_talk10571.kbd,0,0xE,26,マスターもあまりタフじゃないのね。,Guess you don't have much\nstamina.
+commu/talk/commu_talk10572.kbd,0,0xE,26,ありがとう、ほんの少しだけだから。,"Thanks, just for a tiny bit."
+commu/talk/commu_talk10573.kbd,0,0xE,26,アラ、ステキ！タフでクールなのね！,"Ooh, nice! Tough and cool!"
+commu/talk/commu_talk10574.kbd,0,0xE,28,マスターも話せないほどつかれてるの？,Are you too beat to even\ntalk?
+commu/talk/commu_talk10580.kbd,0,0xE,46,うっふん。アタシってキレイでしょ？\n自分でも惚れ惚れするわ～！,Mmm~ Aren't I gorgeous? I\neven swoon over myself~!
+commu/talk/commu_talk10581.kbd,0,0xE,20,そんな言い方ないじゃない！,No need to be so rude!
+commu/talk/commu_talk10582.kbd,0,0xE,28,アタシの魅力、よくわかってないのね。,Guess you don't appreciate\nmy charm.
+commu/talk/commu_talk10583.kbd,0,0xE,23,素直ね。ご褒美にコレあげるわ。,So honest! Here's a little\nreward.
+commu/talk/commu_talk10584.kbd,0,0xE,20,アタシに見とれているのね。,"Lost in my beauty, are you?"
+commu/talk/commu_talk10590.kbd,0,0xE,52,マスター、もっと仲良くしましょ？\nほら、そんなに恥ずかしがらないで…。,"Let's get a little closer,\nMaster~ Come on, don't be\nshy..."
+commu/talk/commu_talk10591.kbd,0,0xE,25,恥ずかしがらないとつまらないわ。,No fun if you don't get\nflustered!
+commu/talk/commu_talk10592.kbd,0,0xE,29,あまり気のりしていないみたいじゃない。,"Not really in the mood, huh?"
+commu/talk/commu_talk10593.kbd,0,0xE,26,やっぱりマスターってクールなのね！,"You really are Mr. Cool,\nMaster!"
+commu/talk/commu_talk10594.kbd,0,0xE,20,アタシに見とれているのね。,"Lost in my beauty, are you?"
+commu/talk/commu_talk10600.kbd,0,0xE,31,戦いが呼んでるのさ！\n早く…早く戦わせて！,Battle's calling my name!\nHurry... let me fight already!
+commu/talk/commu_talk10601.kbd,0,0xE,23,理解があるマスターで助かるわ！,"So glad you get me, Master!"
+commu/talk/commu_talk10602.kbd,0,0xE,25,はぁ、はぁ、早く戦わせてよね…。,Huff... huff... let me fight!
+commu/talk/commu_talk10603.kbd,0,0xE,28,マスターが相手をしてくれるのかしら？,"Are you gonna spar with me,\nMaster?"
+commu/talk/commu_talk10604.kbd,0,0xE,26,もう我慢できないの！先に行くわよ！,Can't wait anymore! Going\non ahead!
+commu/talk/commu_talk10610.kbd,0,0xE,46,誰かといっしょになって戦うより、\nひとりで暴れたいのっ！ダメ？,"Instead of teaming up, I\nwanna rampage solo! Can I?"
+commu/talk/commu_talk10611.kbd,0,0xE,23,ごめん。叱られて目が覚めたわ。,Sorry. Needed that scolding.
+commu/talk/commu_talk10612.kbd,0,0xE,25,アタシはそういうタイプなのよね。,That's just how I roll.
+commu/talk/commu_talk10613.kbd,0,0xE,13,気のない返事ね。,Pretty half-hearted reply.
+commu/talk/commu_talk10614.kbd,0,0xE,29,そういうことだから、よく考えておいて。,"Just keep it in mind, okay?"
+commu/talk/commu_talk10620.kbd,0,0xE,39,暴れたい…暴れたい…！\nもっと暴れなきゃならないの！,Gotta cut loose... gotta\nfight! I need MORE action!
+commu/talk/commu_talk10621.kbd,0,0xE,26,じゃあ、早く何とかしてちょうだい！,Then do something about it\nfast!
+commu/talk/commu_talk10622.kbd,0,0xE,26,暴れるべきところを見極めなきゃね。,"Right, gotta pick the right\nmoment."
+commu/talk/commu_talk10623.kbd,0,0xE,26,暴れるだけじゃ、頭悪そうだものね。,"True, mindless brawling\nlooks dumb."
+commu/talk/commu_talk10624.kbd,0,0xE,22,さっきからどうして無言なの？,Why've you been quiet this\nwhole time?
+commu/talk/commu_talk10630.kbd,0,0xE,54,たまにはアタシも泣きたい日があるのよ。\nマスターの胸で泣いていいかな…。,"Even I have days I wanna\ncry... Can I cry on your\nshoulder, Master?"
+commu/talk/commu_talk10631.kbd,0,0xE,28,ありがとう、マスター！コレあげるわ。,"Thanks, Master! Here, take\nthis."
+commu/talk/commu_talk10632.kbd,0,0xE,17,困ってるのね？冗談よ。,"Flustered? Relax, I was\nkidding."
+commu/talk/commu_talk10633.kbd,0,0xE,29,そうね、マスターを頼ったのがバカよね。,"Right, stupid of me to lean\non you."
+commu/talk/commu_talk10634.kbd,0,0xE,11,ありがとう…。,Thank you...
+commu/talk/commu_talk10640.kbd,0,0xE,49,このアタシの力、マスターの下にいるなんて\nもったいないと思わない？,Don't you think my power's\nwasted under someone like\nyou?
+commu/talk/commu_talk10641.kbd,0,0xE,28,マスターはちゃんとわかっているわね！,Glad you understand!
+commu/talk/commu_talk10642.kbd,0,0xE,22,アタシって使い方次第なのよ？,It all depends on how you\nuse me!
+commu/talk/commu_talk10643.kbd,0,0xE,14,なに慌ててるのよ。,What are you panicking for?
+commu/talk/commu_talk10644.kbd,0,0xE,26,ほかのマスターに移してちょうだい。,Assign me to another Master\nthen.
+commu/talk/commu_talk10650.kbd,0,0xE,33,血が騒ぐ…\nマスターは邪魔だ、そこどいてっ！,"My blood's boiling... Outta\nmy way, Master!"
+commu/talk/commu_talk10651.kbd,0,0xE,17,ものわかりがいいわね。,Glad you're quick on the\nuptake!
+commu/talk/commu_talk10652.kbd,0,0xE,23,…ええ、ちょっとどうかしてた。,"...Yeah, I lost my head a bit."
+commu/talk/commu_talk10653.kbd,0,0xE,14,威圧しても無駄よ！,Trying to intimidate me won't\nwork!
+commu/talk/commu_talk10654.kbd,0,0xE,19,フン。どかないつもりね。,"Hmph. Not budging, huh?"
+commu/talk/commu_talk10660.kbd,0,0xE,42,聞こえるでしょ？\n次の戦いがアタシたちを呼んでいるわ！？,Hear that?! The next fight is\ncalling out to us!
+commu/talk/commu_talk10661.kbd,0,0xE,23,アタシのこと、バカにするのね！,"Hey, don't mock me!"
+commu/talk/commu_talk10662.kbd,0,0xE,29,ええ、そうよ。もっと耳を澄ましなさい。,Right! Listen closer!
+commu/talk/commu_talk10663.kbd,0,0xE,28,マスターもわかるのね。コレあげるわ。,"You hear it too, huh? Here!"
+commu/talk/commu_talk10664.kbd,0,0xE,23,ちゃんと耳を澄ましているのね。,"Listening closely, I see."
+commu/talk/commu_talk10670.kbd,0,0xE,37,まだまだよ…。\nまだアタシの興奮は収まらないわっ！,Not yet... My adrenaline's\nstill pumping like crazy!
+commu/talk/commu_talk10671.kbd,0,0xE,20,早く次の敵を探しましょう！,Let's go find the next\nenemy!
+commu/talk/commu_talk10672.kbd,0,0xE,28,ええ、少し落ち着いたわ。ありがとう。,"Yeah, cooled down a bit.\nThanks."
+commu/talk/commu_talk10673.kbd,0,0xE,16,怖い顔しても無駄よ！,Glaring at me won't work!
+commu/talk/commu_talk10674.kbd,0,0xE,20,ちょっと！無視しないでよ！,Hey! Don't ignore me!
+commu/talk/commu_talk10680.kbd,0,0xE,37,マスターのこと…\nホントはいつも頼りにしてるのよ？,"You know... deep down, I\nreally do rely on you,\nMaster?"
+commu/talk/commu_talk10681.kbd,0,0xE,26,マスター、もしかしてあきれてるの？,"Wait, are you exasperated\nwith me?"
+commu/talk/commu_talk10682.kbd,0,0xE,14,気のない返事ね…。,Kind of a lukewarm reply...
+commu/talk/commu_talk10683.kbd,0,0xE,28,そうね、マスターに頼り過ぎなのかも。,Maybe I lean on you too\nmuch.
+commu/talk/commu_talk10684.kbd,0,0xE,25,その慌てないところが頼もしいわ。,I like how nothing rattles\nyou.
+commu/talk/commu_talk10690.kbd,0,0xE,37,マスターってホントに強いの？\n一度、勝負してみる？,"Are you actually strong,\nMaster? Wanna test it out\nright now?"
+commu/talk/commu_talk10691.kbd,0,0xE,26,強気なところはいいわ！コレあげる。,Love that confidence! Here!
+commu/talk/commu_talk10692.kbd,0,0xE,16,はっきりしないのね。,So wishy-washy.
+commu/talk/commu_talk10693.kbd,0,0xE,23,怒った？でも本当に疑問なのよ。,"Mad? Hey, it's a fair\nquestion!"
+commu/talk/commu_talk10694.kbd,0,0xE,26,そのにらむ目はただ者じゃないわね。,That glare means you're no\npushover.
+commu/talk/commu_talk10700.kbd,0,0xE,37,おつかれさま、マスター！\nちょっと休んでいこうか！,"Good work, Master! Wanna\ntake a quick break?"
+commu/talk/commu_talk10701.kbd,0,0xE,25,マスターはまだまだ元気なんだね！,"Whoa, still full of energy!"
+commu/talk/commu_talk10702.kbd,0,0xE,25,だよね。ただ言ってみただけだよ！,Right? I was just saying!
+commu/talk/commu_talk10703.kbd,0,0xE,28,冗談だったのに。マスターってヘタレ！,Only kidding! You're such a\nwimp!
+commu/talk/commu_talk10704.kbd,0,0xE,26,ウソウソ。まだぜんぜん元気だもん！,Psych! I'm still raring to go!
+commu/talk/commu_talk10710.kbd,0,0xE,36,ちょっと疲れちゃったみたい。\nここで休んでいい？,Getting a little tired here...\nMind if we rest?
+commu/talk/commu_talk10711.kbd,0,0xE,28,マスターってちょっと疲れやすくない？,Do you always tire out this\nfast?
+commu/talk/commu_talk10712.kbd,0,0xE,17,冗談だよ。先に進もう。,Just kidding! Onward!
+commu/talk/commu_talk10713.kbd,0,0xE,28,マスターが元気なら、休んでられない！,"If you're pumped, no time to\nrest!"
+commu/talk/commu_talk10714.kbd,0,0xE,26,休むの？休まないの？どっちにする？,Resting or not? Pick one!
+commu/talk/commu_talk10720.kbd,0,0xE,33,休んでる場合じゃないよ！\nさぁ、つぎにいこ！,"No time for breaks! Come\non, let's keep moving!"
+commu/talk/commu_talk10721.kbd,0,0xE,28,マスターとは気が合うね！コレあげる！,"We totally click, Master!\nHere!"
+commu/talk/commu_talk10722.kbd,0,0xE,28,まだ休んでいたいの？しかたないなー。,"Still wanna rest? Oh,\nalright..."
+commu/talk/commu_talk10723.kbd,0,0xE,20,マスターは怠け者なんだね。,"You're such a lazybones,\nMaster!"
+commu/talk/commu_talk10724.kbd,0,0xE,19,あれ？ちゃんと起きてる？,Huh? Are you even awake?
+commu/talk/commu_talk10730.kbd,0,0xE,42,なんかウズウズする！\nいっしょにこのフロア、一周しよう！,I'm getting antsy! Let's do a\nlap around this floor!
+commu/talk/commu_talk10731.kbd,0,0xE,20,エヘ！さぁ、しゅっぱーつ！,Hehe! Let's roll~!
+commu/talk/commu_talk10732.kbd,0,0xE,28,今じゃなくて、次のフロアでもいいよ。,"Next floor's fine too, I guess."
+commu/talk/commu_talk10733.kbd,0,0xE,25,マスターって、運動が嫌いだよね。,"You really hate exercise,\nhuh?"
+commu/talk/commu_talk10734.kbd,0,0xE,16,さぁ、ついてきてね！,"Come on, try to keep up!"
+commu/talk/commu_talk10740.kbd,0,0xE,37,ちょっと息あがってない？\nホントにだらしないなー！,"Out of breath already?\nSeriously, get in shape!"
+commu/talk/commu_talk10741.kbd,0,0xE,26,ワタシなんて、まだまだ元気だよっ！,I've still got tons of energy!
+commu/talk/commu_talk10742.kbd,0,0xE,25,いっしょにトレーニングしようね！,Let's train together\nsometime!
+commu/talk/commu_talk10743.kbd,0,0xE,20,ムキになって、格好悪いや。,"Getting defensive looks\nlame, y'know."
+commu/talk/commu_talk10744.kbd,0,0xE,28,あ、もう呼吸が整ってるね。すごいや！,"Oh, caught your breath fast!\nNice!"
+commu/talk/commu_talk10750.kbd,0,0xE,28,まだまだ元気だよ！\nどんどん進もうよ！,Still going strong! Let's keep\npushing forward!
+commu/talk/commu_talk10751.kbd,0,0xE,31,さぁ、コレあげるから、ドンドンいこうっ！,"Here, take this and let's roll!"
+commu/talk/commu_talk10752.kbd,0,0xE,16,まだこれからでしょ！,We're just getting started!
+commu/talk/commu_talk10753.kbd,0,0xE,28,え？今日はここまで？ガッカリだよ…。,Huh? Done for today?\nBummer...
+commu/talk/commu_talk10754.kbd,0,0xE,29,マスターって、文句も言わず歩くんだね！,You sure walk without\ncomplaining!
+commu/talk/commu_talk10760.kbd,0,0xE,45,マスター！もっとワタシがんばるから、\nじゃんじゃん使ってね！,"Master! I'm gonna try even\nharder, so put me to work!"
+commu/talk/commu_talk10761.kbd,0,0xE,28,うん、がんばるねっ！コレ受け取って！,"Yeah, I'll crush it! Take this!"
+commu/talk/commu_talk10762.kbd,0,0xE,29,あまり期待されてない…の？ま、いっか！,"Not expecting much, huh?\nOh well!"
+commu/talk/commu_talk10763.kbd,0,0xE,19,甘えてなんかいないって！,I'm not fishing for\ncompliments!
+commu/talk/commu_talk10764.kbd,0,0xE,28,その調子でじっくり考えておいてねっ！,Keep thinking it over just like\nthat!
+commu/talk/commu_talk10770.kbd,0,0xE,40,ワタシがんばってるよ！\nさっきの活躍、見ていてくれた？,I'm giving it my all! Did you\nsee how well I did?
+commu/talk/commu_talk10771.kbd,0,0xE,17,エヘヘ、照れちゃうな！,"Hehehe, you're making me\nblush!"
+commu/talk/commu_talk10772.kbd,0,0xE,19,うん、もっとがんばるよ。,"Yeah, I'll try even harder!"
+commu/talk/commu_talk10773.kbd,0,0xE,19,ええ～、ショックだよ～。,Ehhh?! Total shock~!
+commu/talk/commu_talk10774.kbd,0,0xE,20,これからも見守っていてね！,Keep cheering me on!
+commu/talk/commu_talk10780.kbd,0,0xE,51,ワタシ、もっと動けるようになりたい！\nマスター、練習相手になってよ！,"I wanna get faster on my\nfeet! Spar with me, Master!"
+commu/talk/commu_talk10781.kbd,0,0xE,28,わーい！コレあげるから、絶対だよっ！,Yay! Take this—it's a\npromise!
+commu/talk/commu_talk10782.kbd,0,0xE,22,ちょっと、気のない返事かな。,Kinda half-hearted reply\nthere...
+commu/talk/commu_talk10783.kbd,0,0xE,25,別に甘えている訳じゃないのに…。,I'm not trying to be needy...
+commu/talk/commu_talk10784.kbd,0,0xE,14,ハハハ、約束だよ！,"Hahaha, it's a promise!"
+commu/talk/commu_talk10790.kbd,0,0xE,36,アイテム拾ったんだけど、\nマスターにあげようか？,"Found an item! Want it,\nMaster?"
+commu/talk/commu_talk10791.kbd,0,0xE,28,なによ！当たり前ってことないでしょ。,Hey! Don't just expect it for\nfree!
+commu/talk/commu_talk10792.kbd,0,0xE,23,コレ、半分にはできないみたい。,Can't really split this in half...
+commu/talk/commu_talk10793.kbd,0,0xE,28,そうかな？じゃあ、ワタシがもらうね。,Think so? Then I'm keeping\nit!
+commu/talk/commu_talk10794.kbd,0,0xE,13,はい、どうぞ！！,Here you go!!
+commu/talk/commu_talk11.kbd,0,0xE,29,だろ？オレのサンドバッグになりやがれ！,Right?! Now be my punching\nbag!
+commu/talk/commu_talk110.kbd,0,0xE,45,レベルアップです！\nさっそく次の敵を探して戦いましょうよ！！,Leveled up! Let's go find the\nnext fight!!
+commu/talk/commu_talk111.kbd,0,0xE,26,そうです、ガンガンいきましょう！！,Yes! Let's keep\nsteamrolling!
+commu/talk/commu_talk112.kbd,0,0xE,16,え？どうしてですか？,Huh? Why not?
+commu/talk/commu_talk113.kbd,0,0xE,22,アレ？…ご機嫌ナナメですか？,Uh oh... in a bad mood?
+commu/talk/commu_talk114.kbd,0,0xE,26,黙って俺についてこい！…ですかね！,"'Shut up and follow me,'\nhuh?!"
+commu/talk/commu_talk12.kbd,0,0xE,26,どっちなんだよ、はっきりしろよッ！,Which is it?! Speak up!
+commu/talk/commu_talk120.kbd,0,0xE,40,レベルアップしました…。\n私、なんとか頑張っています！,I leveled up... Doing my best\nto hang in there!
+commu/talk/commu_talk121.kbd,0,0xE,28,甘い言葉って、どうも信じられません。,I have a hard time trusting\nsweet talk.
+commu/talk/commu_talk122.kbd,0,0xE,25,アドバイスはそれだけなんですか？,Is that all your advice?
+commu/talk/commu_talk123.kbd,0,0xE,31,フフ、そうですね。調子にのっていたかも。,"Heh, fair. Maybe I got cocky."
+commu/talk/commu_talk124.kbd,0,0xE,29,いつも見守ってくれるマスターにこれを！,For always watching over\nme—here!
+commu/talk/commu_talk13.kbd,0,0xE,25,力は万能じゃないってことなのか。,"So strength isn't everything,\nhuh."
+commu/talk/commu_talk130.kbd,0,0xE,34,レベルアップです…。\n私、やっていけそうです！,Leveled up... Think I can\nactually pull this off!
+commu/talk/commu_talk131.kbd,0,0xE,28,本当にそう思っているのでしょうか…。,Do you really mean that...?
+commu/talk/commu_talk132.kbd,0,0xE,25,マスターって、厳しいんですね…。,"You're pretty strict, Master..."
+commu/talk/commu_talk133.kbd,0,0xE,28,はい！油断はするな、ってことですね。,Yes! Never let my guard\ndown!
+commu/talk/commu_talk134.kbd,0,0xE,25,静かなマスターって、いいですね。,"I like how quiet you are,\nMaster."
+commu/talk/commu_talk14.kbd,0,0xE,28,マスターは黙ってオレの活躍を見てな！,Just sit back and watch me\nshine!
+commu/talk/commu_talk140.kbd,0,0xE,45,レベルアップ…した…かも。\n私、少しはマシになったのかしら？,Think I... leveled up? Am I a\ntiny bit better now?
+commu/talk/commu_talk141.kbd,0,0xE,11,そうですね…。,I suppose so...
+commu/talk/commu_talk142.kbd,0,0xE,28,あのぅ…やっぱりダメなんでしょうか？,Umm... am I still no good?
+commu/talk/commu_talk143.kbd,0,0xE,28,足りていないですよね。コレあげます。,"Not enough yet, huh. Here,\ntake this."
+commu/talk/commu_talk144.kbd,0,0xE,29,そんなに見ないでください！恥ずかしい！,Please don't stare! It's\nembarrassing!
+commu/talk/commu_talk150.kbd,0,0xE,48,アタシ、レベルアップしたわ！\nこれで美しさにも磨きがかかるわよ！,I leveled up! Now I'm even\nmore dazzling!
+commu/talk/commu_talk151.kbd,0,0xE,22,素直なマスターって、好きよ！,Love an honest Master!
+commu/talk/commu_talk152.kbd,0,0xE,17,なによ、その言い方…。,What's with that tone...
+commu/talk/commu_talk153.kbd,0,0xE,20,アタシの魅力は常に頂点よ！,My charm is always at its\npeak!
+commu/talk/commu_talk154.kbd,0,0xE,20,なによ？なにか言いたいの？,What? Got something to\nsay?
+commu/talk/commu_talk160.kbd,0,0xE,43,レベルアップしたわよ！\n…変な筋肉つくの好きじゃないのに。,"Leveled up! ...Not a fan of\nbulky muscle, though."
+commu/talk/commu_talk161.kbd,0,0xE,23,マスターは理解してくれるのね。,"Glad you understand,\nMaster."
+commu/talk/commu_talk162.kbd,0,0xE,25,そうなの。もどかしいところよね。,Right? It's such a dilemma.
+commu/talk/commu_talk163.kbd,0,0xE,28,たくましいアタシも魅力的ってことね？,Wait—muscular me is hot\ntoo?
+commu/talk/commu_talk164.kbd,0,0xE,26,じろじろ見ないでよ。恥ずかしいわ。,"Stop staring, you're making\nme blush!"
+commu/talk/commu_talk170.kbd,0,0xE,33,レベルアップしたわ！\nなんだか身体が熱いの！,"Leveled up! Ooh, my body's\nburning up!"
+commu/talk/commu_talk171.kbd,0,0xE,23,気分がいいから、コレあげるわ。,"Feeling great, so take this!"
+commu/talk/commu_talk172.kbd,0,0xE,13,…え？それだけ？,...Huh? That's it?
+commu/talk/commu_talk173.kbd,0,0xE,29,うっふん。そのクールなところ、好きよ。,Mmm~ I like how cool you\nstay.
+commu/talk/commu_talk174.kbd,0,0xE,28,どうしたの？もしかして、あきれてる？,What's wrong? Speechless?
+commu/talk/commu_talk180.kbd,0,0xE,42,レベルアップで力がみなぎるわっ！\n早くこの力を試したい！,Leveled up and surging with\npower! Let me test it out\nright now!
+commu/talk/commu_talk181.kbd,0,0xE,20,ええ、まかせてちょうだい！,"Yes, leave it to me!"
+commu/talk/commu_talk182.kbd,0,0xE,23,早くしないと敵が逃げちゃうわ！,"Hurry, or the enemies'll get\naway!"
+commu/talk/commu_talk183.kbd,0,0xE,20,え！？…わ、わかりました。,"Huh?! ...O-Okay, got it."
+commu/talk/commu_talk184.kbd,0,0xE,13,え…なんで無視？,Hey... why ignore me?
+commu/talk/commu_talk190.kbd,0,0xE,30,レベルアップよ！\n早く暴れまわりたいわ！,Level up! I wanna go wreck\nstuff right now!
+commu/talk/commu_talk191.kbd,0,0xE,29,じっとしていられない！もう行きましょ！,Can't sit still! Let's move!
+commu/talk/commu_talk192.kbd,0,0xE,29,う、うん。わかったわ…。ごめんなさい。,"Y-Yeah, got it... Sorry."
+commu/talk/commu_talk193.kbd,0,0xE,20,なによ！文句でもあるの！？,What?! Got a problem with\nthat?!
+commu/talk/commu_talk194.kbd,0,0xE,29,なにをのんびりしてるのよ！行きましょ！,Why are we dawdling?! Let's\ngo!
+commu/talk/commu_talk2.kbd,0,0xE,10,お、おう…。,O-Oh...
+commu/talk/commu_talk20.kbd,0,0xE,37,レベルアーップ！！\nオレの時代がやってきたぁ～！！,LEVEL UP!! My time has\nfinally come~!!
+commu/talk/commu_talk200.kbd,0,0xE,39,レベルアップしたわよ！\n記念にご褒美チョーダイよ！！,I leveled up! Gimme a reward\nto celebrate!!
+commu/talk/commu_talk201.kbd,0,0xE,20,冗談よ。逆にコレあげるわ。,"Kidding! Here, you take this!"
+commu/talk/commu_talk202.kbd,0,0xE,23,あいまいな返事しかできないの？,Can't you give a straight\nanswer?
+commu/talk/commu_talk203.kbd,0,0xE,17,え！？…わかりました。,"Huh?! ...Alright, fine."
+commu/talk/commu_talk204.kbd,0,0xE,28,なにも持ってないの？ただのケチなの？,Got nothing? Or just stingy?
+commu/talk/commu_talk21.kbd,0,0xE,26,つまり、オレがボスってことだなッ！,"So basically, I'm the boss\nnow!"
+commu/talk/commu_talk210.kbd,0,0xE,36,レベルアップしたよ！\nこの調子でがんばろうねっ！,Leveled up! Let's keep this\nmomentum going!
+commu/talk/commu_talk211.kbd,0,0xE,26,ありがと！いっしょにがんばろうね！,Thanks! Let's crush it\ntogether!
+commu/talk/commu_talk212.kbd,0,0xE,31,がんばってるつもりなんだけどな、ワタシ。,"I am trying my best, y'know..."
+commu/talk/commu_talk213.kbd,0,0xE,29,エヘへ、いつもワタシはこの調子だから。,"Hehe, I'm always like this!"
+commu/talk/commu_talk214.kbd,0,0xE,11,レッツゴー！！,Let's gooo!!
+commu/talk/commu_talk22.kbd,0,0xE,26,なんだとっ！オレが間違ってるって？,What?! Saying I'm wrong?!
+commu/talk/commu_talk220.kbd,0,0xE,39,やった、レベルアップだ！\n今日も元気にがんばるよっ！,"Woohoo, level up! Feeling\npumped today!"
+commu/talk/commu_talk221.kbd,0,0xE,22,マスターも元気にいこうねっ！,"Stay pumped too, Master!"
+commu/talk/commu_talk222.kbd,0,0xE,22,うん、ほどほどにがんばるよ。,"Yeah, I'll pace myself."
+commu/talk/commu_talk223.kbd,0,0xE,22,え？なんで？ガッカリだよ…。,"Huh? Why? Aw, bummer..."
+commu/talk/commu_talk224.kbd,0,0xE,16,さぁ～がんばるぞー！,Alright~ time to shine!
+commu/talk/commu_talk23.kbd,0,0xE,29,え、そうかな？まだオレの時代じゃない？,"Oh, really? Not my turn yet?"
+commu/talk/commu_talk230.kbd,0,0xE,40,レベルが上がったよ！\nみんな、これからもよろしくねっ！,"I leveled up! Count on me,\neveryone!"
+commu/talk/commu_talk231.kbd,0,0xE,13,うん、よろしく！,"Yeah, you got it!"
+commu/talk/commu_talk232.kbd,0,0xE,26,ちょっとハリキリ過ぎちゃったかな？,"Oops, got a little\noverexcited?"
+commu/talk/commu_talk233.kbd,0,0xE,22,コワ～イ！どうしちゃったの？,Scary~! What's gotten into\nyou?
+commu/talk/commu_talk234.kbd,0,0xE,23,元気ないね。コレで元気出して！,Looking down! Cheer up\nwith this!
+commu/talk/commu_talk24.kbd,0,0xE,26,へへっ。黙ってオレに任せとけって！,Heh! Leave it all to me!
+commu/talk/commu_talk3.kbd,0,0xE,31,怖い顔するなよ。オレも興奮しすぎてたよ。,Quit glaring! I got a bit\ncarried away.
+commu/talk/commu_talk30.kbd,0,0xE,42,またひとつ強くなりました。\nこれもマスターのおかげです。,"Stronger once again. All\nthanks to you, Master."
+commu/talk/commu_talk31.kbd,0,0xE,19,はい、役割を全うします。,"Yes, I'll fulfill my duty."
+commu/talk/commu_talk32.kbd,0,0xE,23,いいえ、マスターのおかげです。,"No, it's all thanks to you."
+commu/talk/commu_talk33.kbd,0,0xE,31,ご謙遜を。マスターは謙譲の徳をお持ちだ。,Such modesty—a true virtue.
+commu/talk/commu_talk34.kbd,0,0xE,28,反応が返ってこないと寂しいものです。,Silence feels a bit lonely...
+commu/talk/commu_talk4.kbd,0,0xE,28,ゴメン、つい野生の血がさわいでヨ…。,"Sorry, wild blood got the\nbest of me."
+commu/talk/commu_talk40.kbd,0,0xE,52,レベルアップです。近いうちに、\nマスターを越えてしまうかもしれません。,"Leveled up. At this rate, I\nmight surpass you soon,\nMaster."
+commu/talk/commu_talk41.kbd,0,0xE,25,そのようなマスターでは不安です。,That doesn't inspire\nconfidence...
+commu/talk/commu_talk42.kbd,0,0xE,29,ほんの冗談です。コレでお許しください。,Just a joke! Please take this.
+commu/talk/commu_talk43.kbd,0,0xE,22,そんなにムキにならずとも…。,No need to get so worked\nup...
+commu/talk/commu_talk44.kbd,0,0xE,19,多くを語らないのですね。,"A person of few words, I\nsee."
+commu/talk/commu_talk50.kbd,0,0xE,48,レベルアップしてまた手に入れました。\nマスターを守り続ける力を。,"Leveled up—gaining more\npower to keep protecting\nyou, Master."
+commu/talk/commu_talk5000.kbd,0,0xE,45,ここでもなんだか暴れたくなってきたぜ…。\nなあ、いいだろッ？,"Getting itchy to brawl even\nhere... Hey, can I?!"
+commu/talk/commu_talk5001.kbd,0,0xE,31,ウオオオオ！それならそこをどきやがれッ！,Raaagh! Then outta my way!
+commu/talk/commu_talk5002.kbd,0,0xE,29,町で暴れたらヤバいもんな。我慢するよ。,"Yeah, brawling in town's bad\nnews. I'll hold back."
+commu/talk/commu_talk5003.kbd,0,0xE,31,我慢するよ。マスターはすぐ怒るんだから。,I'll behave. You're quick to\nsnap.
+commu/talk/commu_talk5004.kbd,0,0xE,25,そうか、暴れていいってことかッ？,"Wait, you're saying I CAN\nbrawl?!"
+commu/talk/commu_talk5010.kbd,0,0xE,40,休む時間がもったいないぜ！\nさっさと迷宮に行こうぜッ！,Resting's a waste of time!\nBack to the dungeon\nalready!
+commu/talk/commu_talk5011.kbd,0,0xE,28,マスターもオレもせっかちなんだよな。,"Guess we're both impatient,\nhuh?"
+commu/talk/commu_talk5012.kbd,0,0xE,28,優柔不断なんだな。ハッキリしろよッ！,So indecisive! Pick a lane!
+commu/talk/commu_talk5013.kbd,0,0xE,29,休みも大切か…いいだろう、コレやるよ！,"Rest matters too, eh? Fair.\nHere!"
+commu/talk/commu_talk5014.kbd,0,0xE,19,むぐっ…無言の圧力か…。,Guh... silent pressure...
+commu/talk/commu_talk5020.kbd,0,0xE,42,マスター、オレとにらめっこしようぜ！\nなぁ、いいだろッ？,"Staring contest, Master!\nCome on, let's do it!"
+commu/talk/commu_talk5021.kbd,0,0xE,28,さぁ、勝負だっ！オレは負けねぇぜッ！,"Alright, it's on! I ain't losing!"
+commu/talk/commu_talk5022.kbd,0,0xE,23,ああ、オレも暇じゃないからな。,"Yeah, I'm a busy guy too."
+commu/talk/commu_talk5023.kbd,0,0xE,29,わかったよ！マスターはゆとりがないな！,"Fine! Zero chill, Master!"
+commu/talk/commu_talk5024.kbd,0,0xE,26,グフッ、オレの負けだ。コレやるよ。,"Gah, I lost! Here, take it."
+commu/talk/commu_talk5030.kbd,0,0xE,19,オオオオオオオオオ…！？,Gwoooooooooh...!?
+commu/talk/commu_talk5031.kbd,0,0xE,26,オオオ…オレ、お嫁さんがほしい…。,I... I want a bride...
+commu/talk/commu_talk5032.kbd,0,0xE,29,オ…お腹痛い。腐ったもの食べたかも…。,Ugh... stomachache. Ate\nsomething bad?
+commu/talk/commu_talk5033.kbd,0,0xE,25,オオオ…オレは気が短いんだよッ！,"I... I've got a short fuse,\nokay?!"
+commu/talk/commu_talk5034.kbd,0,0xE,23,オレが怖くて声も出ないのかッ？,Too scared of me to speak?!
+commu/talk/commu_talk5040.kbd,0,0xE,39,外の世界の天気がいいと、\n迷宮に戻りたくなくなるな。,"When the weather's this nice\noutside, who wants to go\nback underground?"
+commu/talk/commu_talk5041.kbd,0,0xE,29,オレにもそんな時があるさ。コレやるよ。,Even I have days like that.\nHere!
+commu/talk/commu_talk5042.kbd,0,0xE,28,だが、戦いがオレを待っているからな！,"Still, battle's waiting for me!"
+commu/talk/commu_talk5043.kbd,0,0xE,29,誰もオレの心を理解してくれないんだよ。,Nobody ever understands\nhow I feel.
+commu/talk/commu_talk5044.kbd,0,0xE,20,フン、意外って顔してるな。,"Hmph, looking surprised\nthere."
+commu/talk/commu_talk5050.kbd,0,0xE,43,町はやはり落ち着きますね。\n迷宮での戦いがウソのようです。,Town sure is peaceful.\nDungeon fights feel like a\nbad dream.
+commu/talk/commu_talk5051.kbd,0,0xE,25,この平和が長く続くといいですね。,Hope this peace lasts a long\ntime.
+commu/talk/commu_talk5052.kbd,0,0xE,29,む…まさか、この町にもすでに異変が！？,Hm?! Don't tell me trouble's\nhit town?!
+commu/talk/commu_talk5053.kbd,0,0xE,25,迷宮の戦いもまた現実ですからね。,"True, dungeon battles are\nreal too."
+commu/talk/commu_talk5054.kbd,0,0xE,23,おお、ひと時の休息中でしたか！,"Ah, taking a brief breather?"
+commu/talk/commu_talk5060.kbd,0,0xE,61,戦士たる者、たとえ平和な場所であっても、\n決して気を抜いてはいけないと思うのです。,"A true warrior never drops\ntheir guard, even in peaceful\ntimes."
+commu/talk/commu_talk5061.kbd,0,0xE,29,ああ、緊張し過ぎて、疲れ果てました…。,Ugh... stayed so tense I'm\nwiped...
+commu/talk/commu_talk5062.kbd,0,0xE,26,休暇の過ごし方は人それぞれですね。,To each their own on\nvacation.
+commu/talk/commu_talk5063.kbd,0,0xE,28,なるほど！メリハリが大切なのですね！,Aha! Balance really is key!
+commu/talk/commu_talk5064.kbd,0,0xE,25,マスターの緊張も伝わってきます。,"I can feel your tension too,\nMaster."
+commu/talk/commu_talk5070.kbd,0,0xE,51,心の迷いは剣に表れるというもの。\nマスターには、心の迷いを感じます。,"Doubt in the heart shows in\nthe blade. I sense hesitation\nin you, Master."
+commu/talk/commu_talk5071.kbd,0,0xE,23,迷いは一切ないというのですね？,"Not a shred of doubt, you\nsay?"
+commu/talk/commu_talk5072.kbd,0,0xE,31,ええ。コレをなにかの助けにしてください。,Sure. Take this—hope it\nhelps.
+commu/talk/commu_talk5073.kbd,0,0xE,26,弱点を素直に認めることも大切です。,Admitting flaws takes\ncourage too.
+commu/talk/commu_talk5074.kbd,0,0xE,25,会話も迷ってらっしゃいますね…。,Hesitating even in\nconversation...
+commu/talk/commu_talk5080.kbd,0,0xE,57,私の活躍、見ていただけているでしょうか？\n時々、疑問に思うときがあるのです。,Do you actually watch how I\nfight? Sometimes I wonder...
+commu/talk/commu_talk5081.kbd,0,0xE,29,これは失礼致しました。お詫びにコレを。,Forgive my presumption.\nTake this.
+commu/talk/commu_talk5082.kbd,0,0xE,26,私など…半分見ていただければ十分。,Half an eye on me is plenty...
+commu/talk/commu_talk5083.kbd,0,0xE,23,なんと…見ている暇などないと？,What... no time to watch\nme?!
+commu/talk/commu_talk5084.kbd,0,0xE,29,黙って見守っていてくれているのですね。,"Watching quietly all along, I\nsee."
+commu/talk/commu_talk5090.kbd,0,0xE,49,沈黙は金、という言葉がありますが、\n果たしてそれは真理でしょうか？,They say silence is golden...\nIs there truth in that?
+commu/talk/commu_talk5091.kbd,0,0xE,29,同感です。沈黙は己との会話と言えます。,Agreed. Silence is dialogue\nwith oneself.
+commu/talk/commu_talk5092.kbd,0,0xE,31,ふむ。時と場合による、ということですね。,"Hmm. Depends on the\nmoment, true."
+commu/talk/commu_talk5093.kbd,0,0xE,28,戦士は黙って自分の仕事をすべきかと。,A warrior should simply do\ntheir job in silence.
+commu/talk/commu_talk5094.kbd,0,0xE,25,おお！私もその沈黙を見習います。,Ah! I'll learn from your poise.
+commu/talk/commu_talk51.kbd,0,0xE,17,共に突き進みましょう！,Let's press onward\ntogether!
+commu/talk/commu_talk5100.kbd,0,0xE,42,ねえ、新しいアイテム買ってよ。\nがんばってるご褒美にさ！,"Hey, buy me a cool new\nitem! As a reward for\nworking hard!"
+commu/talk/commu_talk5101.kbd,0,0xE,19,やった！考えておいてね。,Yay! Think about it!
+commu/talk/commu_talk5102.kbd,0,0xE,19,前向きに考えておいてね！,"Think positively, okay!"
+commu/talk/commu_talk5103.kbd,0,0xE,20,コワイなあ。怒らないでよ！,Scary! Don't get mad!
+commu/talk/commu_talk5104.kbd,0,0xE,31,早くも何を買うか考えてくれているんだね！,Already picking out what to\nbuy me?
+commu/talk/commu_talk5110.kbd,0,0xE,54,うーんと、マスターに話があるんだ。\n話しにくいことだけど、聞いてくれる？,"Umm, gotta tell you\nsomething... It's kinda\nawkward—will you listen?"
+commu/talk/commu_talk5111.kbd,0,0xE,28,なんかコワイから、やっぱり言わない！,"You look scary, never mind!"
+commu/talk/commu_talk5112.kbd,0,0xE,29,やっぱり、笑われるからやめておこう…。,"You'll just laugh at me, so\npass..."
+commu/talk/commu_talk5113.kbd,0,0xE,29,昨日、オネショしちゃった！恥ずかしい！,I wet the bed last night!\nEmbarrassing!
+commu/talk/commu_talk5114.kbd,0,0xE,28,そんなに構えられると話しにくいよー。,Hard to talk when you're so\ntense!
+commu/talk/commu_talk5120.kbd,0,0xE,48,装備を整えるのは冒険の基本だよね。\nだから僕にもなにか買ってよ！,Good gear's key to\nadventuring! So buy me\nsomething too!
+commu/talk/commu_talk5121.kbd,0,0xE,25,何を買ってくれるの？ウソでしょ？,"Wait, what'll you buy?!\nReally?!"
+commu/talk/commu_talk5122.kbd,0,0xE,29,エヘ、褒められちゃった！コレあげるね。,"Hehe, got praised! Here,\ntake this!"
+commu/talk/commu_talk5123.kbd,0,0xE,23,コワイなあ。言い方が厳しいよ！,Scary... That sounded so\nharsh!
+commu/talk/commu_talk5124.kbd,0,0xE,25,何をくれるか、考えているんだね？,Thinking about what to get\nme?
+commu/talk/commu_talk5130.kbd,0,0xE,40,この町のお気に入りの遊び場、\n特別に教えてあげようか？,Wanna know my favorite\nhangout spot in town? Just\nbetween us!
+commu/talk/commu_talk5131.kbd,0,0xE,26,倉庫の裏でかくれんぼできるんだよ！,Behind the warehouse is\nawesome for hide-and-seek!
+commu/talk/commu_talk5132.kbd,0,0xE,22,別に遠慮しなくてもいいのに。,No need to hold back!
+commu/talk/commu_talk5133.kbd,0,0xE,13,冷たいんだね…。,So cold...
+commu/talk/commu_talk5134.kbd,0,0xE,22,マスターの遊び場も教えてね？,Tell me your hangout spot\ntoo!
+commu/talk/commu_talk5140.kbd,0,0xE,37,久しぶりだね！\nもしかして存在を忘れていたでしょ？,Long time no see! Don't tell\nme you forgot about me?!
+commu/talk/commu_talk5141.kbd,0,0xE,19,もう、しょうがないなあ。,"Geez, you're hopeless!"
+commu/talk/commu_talk5142.kbd,0,0xE,29,そう？ありがとう！コレ、感謝のしるし。,Really? Thanks! Here's a\nthank-you!
+commu/talk/commu_talk5143.kbd,0,0xE,29,もう！そんなに怒らなくてもいいじゃん！,Hey! No need to get mad!
+commu/talk/commu_talk5144.kbd,0,0xE,19,アレ？図星ってコトかな？,Huh? Hit the nail on the\nhead?
+commu/talk/commu_talk5150.kbd,0,0xE,33,いつ来ても町はいいですね。\n心が安らぎます。,Town's always so nice. Puts\nthe mind right at ease.
+commu/talk/commu_talk5151.kbd,0,0xE,11,そうですよね。,Right?
+commu/talk/commu_talk5152.kbd,0,0xE,26,迷宮の瘴気もここまではきませんよ。,Dungeon miasma can't\nreach us here.
+commu/talk/commu_talk5153.kbd,0,0xE,19,この景色のどこに不満が？,What's not to love about this\nview?
+commu/talk/commu_talk5154.kbd,0,0xE,26,さっそく、リラックスされてますね。,"Already kicking back, I see."
+commu/talk/commu_talk5160.kbd,0,0xE,36,町に帰ってこられて、\nマスターはうれしいですか？,"Glad to be back in town,\nMaster?"
+commu/talk/commu_talk5161.kbd,0,0xE,29,気が合うマスターにコレをあげましょう。,We're on the same\nwavelength. Here!
+commu/talk/commu_talk5162.kbd,0,0xE,23,平和過ぎて調子が狂いますかね？,Too peaceful—throwing off\nyour groove?
+commu/talk/commu_talk5163.kbd,0,0xE,19,戦いが好きなんですね…。,"You really love fighting,\nhuh..."
+commu/talk/commu_talk5164.kbd,0,0xE,26,うれしさをかみしめているのですね。,"Savoring the relief silently, I\nsee."
+commu/talk/commu_talk5170.kbd,0,0xE,55,町の中でぐらいは、冒険のことは忘れて、\nのんびりと過ごしてもいいですよね？,"While we're in town, we can\nforget the grind and relax,\nright?"
+commu/talk/commu_talk5171.kbd,0,0xE,29,常に緊張して過ごさなくてはダメですか？,Do we really have to stay\ntense 24/7?
+commu/talk/commu_talk5172.kbd,0,0xE,23,その方が気分転換になりますよ。,It's a much better change of\npace.
+commu/talk/commu_talk5173.kbd,0,0xE,14,はい、そうですよ！,"Yes, exactly!"
+commu/talk/commu_talk5174.kbd,0,0xE,31,さすが！もうリラックスしているんですね！,"Nice! Already relaxed, I see!"
+commu/talk/commu_talk5180.kbd,0,0xE,51,武器の手入れをしておきますよ。\nちょっと武器を貸してもらえませんか？,I'll polish your weapon for\nyou. Mind lending it for a\nsec?
+commu/talk/commu_talk5181.kbd,0,0xE,28,任せてください！コレさしあげますね。,"Leave it to me! Also, take\nthis!"
+commu/talk/commu_talk5182.kbd,0,0xE,19,無理にとはいいませんよ。,No pressure if you'd rather\nnot.
+commu/talk/commu_talk5183.kbd,0,0xE,20,別に盗んだりしませんって！,"Hey, I'm not gonna steal it!"
+commu/talk/commu_talk5184.kbd,0,0xE,29,急に攻撃してきたりしないでくださいね？,Please don't suddenly swing\nat me...
+commu/talk/commu_talk5190.kbd,0,0xE,33,この町で楽しく過ごすコツ、\n教えましょうか？,Want a tip for enjoying your\ntime in town?
+commu/talk/commu_talk5191.kbd,0,0xE,26,町の人たちと仲良くすることですよ。,Make friends with the\ntownsfolk!
+commu/talk/commu_talk5192.kbd,0,0xE,22,もっと楽しくいきましょうよ！,"Come on, have a little fun!"
+commu/talk/commu_talk5193.kbd,0,0xE,22,今日はやたら無愛想ですね…。,"Awfully grumpy today, aren't\nwe..."
+commu/talk/commu_talk5194.kbd,0,0xE,25,もう知ってる、って顔してますね。,"Already know that, huh?"
+commu/talk/commu_talk52.kbd,0,0xE,26,はい、また次のレベルをめざします！,"Yes, aiming for the next\nlevel!"
+commu/talk/commu_talk5200.kbd,0,0xE,52,町では、私たちフォロワーの編成を、\nしっかりとやっておいてくださいね。,Make sure you organize our\nFollower lineup while we're\nin town.
+commu/talk/commu_talk5201.kbd,0,0xE,29,ええ！備えあれば憂いなし、ですからね。,Yes! Better safe than sorry.
+commu/talk/commu_talk5202.kbd,0,0xE,22,あまり気が進まないのですか？,Not really feeling up to it?
+commu/talk/commu_talk5203.kbd,0,0xE,29,それがマスターの責任ではないのですか？,Isn't that your job as\nMaster?
+commu/talk/commu_talk5204.kbd,0,0xE,26,もう編成を考え始めているのですね。,"Already planning the\nformation, huh?"
+commu/talk/commu_talk5210.kbd,0,0xE,51,…私、うるさい人は嫌いです。\nマスターも、もちろん同じ考えですよね？,"...I hate loud people. You\nagree, right Master?"
+commu/talk/commu_talk5211.kbd,0,0xE,19,よかった。安心しました。,Good. That's a relief.
+commu/talk/commu_talk5212.kbd,0,0xE,26,まぁ、考えは人それぞれですものね。,"Well, to each their own, I\nguess."
+commu/talk/commu_talk5213.kbd,0,0xE,28,どんな個性も認めるということですね。,"Every quirk has its place,\nhuh?"
+commu/talk/commu_talk5214.kbd,0,0xE,23,マスターは静かだから好きです。,"I like how quiet you are,\nMaster."
+commu/talk/commu_talk5220.kbd,0,0xE,54,私を編成からはずしてください。\n自信がないから、じっとしていたいのです。,Please take me off the\nteam... I'm too nervous—let\nme stay put.
+commu/talk/commu_talk5221.kbd,0,0xE,29,マスターの役に立てなくてごめんなさい。,Sorry I'm not more useful...
+commu/talk/commu_talk5222.kbd,0,0xE,29,やっぱり…がんばります！コレをどうぞ。,No... I'll try! Please take this.
+commu/talk/commu_talk5223.kbd,0,0xE,26,コワイ…あまり怒らないでください。,Scary... please don't yell at\nme.
+commu/talk/commu_talk5224.kbd,0,0xE,23,どうか、考えておいてください。,Please... think about it.
+commu/talk/commu_talk5230.kbd,0,0xE,40,宿屋で静かに過ごすことが、\n私の一番の楽しみなんです。,Quietly chilling at the inn is\nmy favorite thing in the\nworld.
+commu/talk/commu_talk5231.kbd,0,0xE,26,ヒ、ヒドイ…そんなこと言うなんて！,Th-That's so mean to say!
+commu/talk/commu_talk5232.kbd,0,0xE,16,ええ、そうなんです。,"Yes, it really is."
+commu/talk/commu_talk5233.kbd,0,0xE,26,少し休んだらまた旅立ちましょうね！,"Once we rest, let's head\nback out!"
+commu/talk/commu_talk5234.kbd,0,0xE,22,マスターはいつも静かですね。,You're always so calm and\nquiet.
+commu/talk/commu_talk5240.kbd,0,0xE,52,明るいところって私、苦手なんです。\n実は迷宮の中があっているのかも…。,Bright places aren't really\nmy thing. Maybe dungeons\nsuit me better...
+commu/talk/commu_talk5241.kbd,0,0xE,29,やはりわかっていますね！コレをどうぞ。,You get me! Please take\nthis.
+commu/talk/commu_talk5242.kbd,0,0xE,23,うーん、どちらなんでしょうか？,"Hmm, which one is it?"
+commu/talk/commu_talk5243.kbd,0,0xE,29,町は町なりに良いところもありますよね。,"Town has its own charms\ntoo, true."
+commu/talk/commu_talk5244.kbd,0,0xE,26,相変わらず、マスターは静かですね。,"Quiet as ever, Master."
+commu/talk/commu_talk5250.kbd,0,0xE,55,うっふん。アタシ、同じ種族の男たちに、\nよく美人だって褒められるのよね～！,Mmm~ Guys from my clan\nalways tell me how gorgeous\nI am~!
+commu/talk/commu_talk5251.kbd,0,0xE,19,まあ、当然なんだけどね！,"Well, obviously~!"
+commu/talk/commu_talk5252.kbd,0,0xE,29,マスターの美的センスはわからないわね。,"I just don't get your taste,\nMaster."
+commu/talk/commu_talk5253.kbd,0,0xE,31,失礼ね！こんな美人はなかなかいないわよ。,Excuse me?! Beauties like\nme are rare!
+commu/talk/commu_talk5254.kbd,0,0xE,29,うっふん。見つめ過ぎよ…コレあげるわ。,"Mmm, staring too hard~\nHere!"
+commu/talk/commu_talk5260.kbd,0,0xE,55,せっかく町に戻ってきたんだから、\nショッピングに付き合ってよ！さぁ、早く！,"Since we're back in town,\ntake me shopping! Come on,\nhurry!"
+commu/talk/commu_talk5261.kbd,0,0xE,28,疲れているのに、アタシには甘いのね！,"Tired, yet still spoiling me~?"
+commu/talk/commu_talk5262.kbd,0,0xE,26,休むのが先？…それも一理あるわね。,"Rest first? ...Okay, fair point."
+commu/talk/commu_talk5263.kbd,0,0xE,25,怒らないでよ。血管が切れるわよ。,Don't snap—you'll pop a\nvein.
+commu/talk/commu_talk5264.kbd,0,0xE,29,そう、女のコのワガママは尊重しなきゃ。,"Yep, always indulge a lady's\nwhims."
+commu/talk/commu_talk5270.kbd,0,0xE,55,マスター、ご機嫌いかがかしら～？\n天気もいいし、アタシとお散歩でもしない？,"How's the mood, Master~?\nNice day—wanna take a\nstroll?"
+commu/talk/commu_talk5271.kbd,0,0xE,17,そうと決まれば出発ね！,Then it's settled! Let's go!
+commu/talk/commu_talk5272.kbd,0,0xE,25,そうね、ショッピングもいいわね！,"Ooh, shopping sounds lovely\ntoo!"
+commu/talk/commu_talk5273.kbd,0,0xE,17,冷たいのね、マスター。,"How cold, Master."
+commu/talk/commu_talk5274.kbd,0,0xE,25,するの？しないの？どっちなのよ？,Are we going or not? Pick\none!
+commu/talk/commu_talk5280.kbd,0,0xE,48,アタシの美容の秘訣、知りたくない？\nもちろん、タダではダメよ～。,"Wanna know my beauty\nsecret? Not for free,\nthough~"
+commu/talk/commu_talk5281.kbd,0,0xE,29,無理しないことよ。当然、バトルでもね！,Never overdo it! In battle\ntoo!
+commu/talk/commu_talk5282.kbd,0,0xE,25,もっとアタシに興味を持ってよね！,Show a little more interest in\nme!
+commu/talk/commu_talk5283.kbd,0,0xE,11,そう…残念ね。,Oh... what a shame.
+commu/talk/commu_talk5284.kbd,0,0xE,17,む…無視しないでよぉ！,D-Don't ignore me!
+commu/talk/commu_talk5290.kbd,0,0xE,55,アタシ、オシャレは大切にしているの。\nだからマスターもアドバイスしてね～。,"Fashion matters to me,\ny'know~ Give me some style\ntips, Master!"
+commu/talk/commu_talk5291.kbd,0,0xE,31,よく見たらマスターのセンスはイマイチね。,"Looking closer, your style is\nmid."
+commu/talk/commu_talk5292.kbd,0,0xE,20,うっふん。テレちゃうわ～。,Mmm~ You're making me\nblush~
+commu/talk/commu_talk5293.kbd,0,0xE,29,もう十分キレイってこと？コレあげるわ！,Already gorgeous enough?\nHere!
+commu/talk/commu_talk5294.kbd,0,0xE,22,黙っていたらわからないわよ。,Staying quiet doesn't help!
+commu/talk/commu_talk53.kbd,0,0xE,28,まずは自分の身を守ることからですね。,Protecting myself comes\nfirst.
+commu/talk/commu_talk5300.kbd,0,0xE,48,なんだかムシャクシャするわね！\nこの町でひと暴れしたくなったわ！,"Ugh, I'm so ticked off!\nWanna wreck something in\ntown!"
+commu/talk/commu_talk5301.kbd,0,0xE,31,ダメじゃない、マスターは止める役でしょ？,"Hey, aren't you supposed to\nstop me?"
+commu/talk/commu_talk5302.kbd,0,0xE,23,ええ、今日はやめておくけどね。,"Fine, I'll hold off today."
+commu/talk/commu_talk5303.kbd,0,0xE,20,迷宮でたっぷり暴れるわ！！,I'll cut loose in the\ndungeon!!
+commu/talk/commu_talk5304.kbd,0,0xE,26,黙認してくれるの？今日はやめるわ。,"Letting it slide? Alright, I'll\npass."
+commu/talk/commu_talk5310.kbd,0,0xE,37,アタシって強いでしょ！？\n強さの秘訣知りたくない？,"I'm pretty strong, right?!\nWanna know my secret?"
+commu/talk/commu_talk5311.kbd,0,0xE,26,好き嫌いなく食べること。わかった？,Eat everything on your plate.\nGot it?
+commu/talk/commu_talk5312.kbd,0,0xE,29,もっと興味を持ってよ！コレあげるから！,"Show some interest! Here,\ntake this!"
+commu/talk/commu_talk5313.kbd,0,0xE,14,興味なしってこと？,"Zero interest, huh?"
+commu/talk/commu_talk5314.kbd,0,0xE,23,迷ってるの？素直じゃないのね！,Hesitating? Just be honest!
+commu/talk/commu_talk5320.kbd,0,0xE,45,アタシ、気分が高まるアイテム持ってるの。\nマスターも欲しい？,"Got an item that lifts your\nspirits. Want it, Master?"
+commu/talk/commu_talk5321.kbd,0,0xE,19,アラ、ずうずうしいのね。,"My, quite bold of you."
+commu/talk/commu_talk5322.kbd,0,0xE,19,半分になんてできないわ。,Can't exactly split it in half.
+commu/talk/commu_talk5323.kbd,0,0xE,31,また強がって。そういうところいいかもね。,Acting tough again. Kinda\ncute.
+commu/talk/commu_talk5324.kbd,0,0xE,31,じっと見ないで！はい、コレでいいでしょ。,"Quit staring! Fine, take it!"
+commu/talk/commu_talk5330.kbd,0,0xE,46,マスター。いざという時には、\nアタシの盾になってくれるわよね？,"Master, when things get\ndicey, you'll be my shield,\nright?"
+commu/talk/commu_talk5331.kbd,0,0xE,28,アラ、案外やさしいのね！見直したわ。,"Oh, surprisingly sweet! Good\npoints."
+commu/talk/commu_talk5332.kbd,0,0xE,20,ギブ＆テイクってところね。,"Give and take, right?"
+commu/talk/commu_talk5333.kbd,0,0xE,28,なによ！アタシばかり盾にするのね！？,What?! Only I have to take\nhits?!
+commu/talk/commu_talk5334.kbd,0,0xE,26,うーん、なにを考えているのかしら？,"Hmm, what's going on in\nyour head?"
+commu/talk/commu_talk5340.kbd,0,0xE,57,マスターが町でゆっくりするおかげで、\nアタシの筋力が落ちちゃったじゃないの！,You lounged in town so long\nthat my muscles are turning\nto mush!
+commu/talk/commu_talk5341.kbd,0,0xE,23,マスターはわかってくれるのね。,"Glad you get it, Master!"
+commu/talk/commu_talk5342.kbd,0,0xE,17,早く迷宮で鍛えなきゃ！,Gotta hit the dungeon and\ntrain!
+commu/talk/commu_talk5343.kbd,0,0xE,26,アタシはもっとすごかったんだから。,"I used to be way stronger,\ny'know."
+commu/talk/commu_talk5344.kbd,0,0xE,28,ショックよ。なにも言ってくれないの？,Shocked! Nothing to say at\nall?
+commu/talk/commu_talk5350.kbd,0,0xE,40,久しぶりの町だぁー！\n…ちょっと買い物して来てもいい？,Back in town at last~! ...Can\nI go shopping for a bit?
+commu/talk/commu_talk5351.kbd,0,0xE,28,やったー！マスターにはコレあげるね！,Yay! Here's a present for\nyou!
+commu/talk/commu_talk5352.kbd,0,0xE,14,うん、ありがとう！,"Yeah, thanks!"
+commu/talk/commu_talk5353.kbd,0,0xE,26,マスターは乙女心がわからないのね！,You don't understand a\ngirl's heart!
+commu/talk/commu_talk5354.kbd,0,0xE,28,それはいいってことよね！ありがとう。,"That's a yes, right? Thanks!"
+commu/talk/commu_talk5360.kbd,0,0xE,51,お金が湧き出す泉があったらいいのに！\nそしたら、きっとみんな幸せよ！,Wish there was a fountain of\nGold! Everyone'd be so\nhappy!
+commu/talk/commu_talk5361.kbd,0,0xE,16,いいアイデアでしょ？,"Great idea, right?"
+commu/talk/commu_talk5362.kbd,0,0xE,28,うん、ありえないのはわかってるけど。,"Yeah, I know it's\nimpossible..."
+commu/talk/commu_talk5363.kbd,0,0xE,26,そっか！誰も働かなくなるかもね…。,"Oh! True, nobody'd ever\nwork..."
+commu/talk/commu_talk5364.kbd,0,0xE,14,そうでもないかな？,"Maybe not, huh?"
+commu/talk/commu_talk5370.kbd,0,0xE,46,ちょっと町を一周してきていい？\n動き足りない気がしているんだ！,Can I run a lap around town?\nFeel like I haven't moved\nenough!
+commu/talk/commu_talk5371.kbd,0,0xE,17,じゃあ、いってきます！,"Alright, off I go!"
+commu/talk/commu_talk5372.kbd,0,0xE,26,町では身体を休めた方がいいのかな？,Should we rest while in\ntown?
+commu/talk/commu_talk5373.kbd,0,0xE,23,え、なんかシャクにさわった！？,"Whoa, did I strike a nerve?!"
+commu/talk/commu_talk5374.kbd,0,0xE,28,じっとしてると、身体がさびちゃうよ！,Sitting still makes you rusty!
+commu/talk/commu_talk5380.kbd,0,0xE,46,やっぱり青空の下はサイコーだね！\nいつも迷宮ばかりなんだから。,Blue skies are the best!\nWe're always stuck in\ndungeons.
+commu/talk/commu_talk5381.kbd,0,0xE,14,わかればよろしい！,Glad you agree!
+commu/talk/commu_talk5382.kbd,0,0xE,25,うん、迷宮も嫌いじゃないけどね！,"Well, dungeons aren't all\nbad!"
+commu/talk/commu_talk5383.kbd,0,0xE,22,わー、逆にキレられちゃった！,"Whoa, snapped right back at\nme!"
+commu/talk/commu_talk5384.kbd,0,0xE,29,いま、マスターも深呼吸してるんでしょ？,"Taking a deep breath too,\nMaster?"
+commu/talk/commu_talk5390.kbd,0,0xE,49,トレーニングに付き合ってよ！\nやっぱり、普段の運動って大切でしょ！,"Train with me, Master! Daily\nexercise is super important!"
+commu/talk/commu_talk5391.kbd,0,0xE,20,ありがとう！がんばろうね。,Thanks! Let's do our best!
+commu/talk/commu_talk5392.kbd,0,0xE,28,フフフ、うれしいから、コレあげるわ！,"Hehe, I'm so happy—take\nthis!"
+commu/talk/commu_talk5393.kbd,0,0xE,26,もう！…元気がないとモテないぞっ！,Come on! Low energy isn't\ncute!
+commu/talk/commu_talk5394.kbd,0,0xE,29,そうそう、口を動かすよりも身体を、ね！,Actions speak louder than\nwords!
+commu/talk/commu_talk54.kbd,0,0xE,22,守られるまでもない…とでも？,"No need for protection,\nhuh?"
+commu/talk/commu_talk60.kbd,0,0xE,31,レベルアップしたよ！\nねぇ、すごいでしょ！,"I leveled up! Pretty\nawesome, right?!"
+commu/talk/commu_talk61.kbd,0,0xE,28,本当にうれしいの？よくわかんないや。,Are you actually happy?\nHard to tell.
+commu/talk/commu_talk62.kbd,0,0xE,14,うん、がんばるよ！,"Yeah, I'll keep at it!"
+commu/talk/commu_talk63.kbd,0,0xE,20,調子になんてのってないよ！,I'm not getting cocky!
+commu/talk/commu_talk64.kbd,0,0xE,25,驚いているんだね！コレあげるよ！,"Surprised, aren't you? Here!"
+commu/talk/commu_talk70.kbd,0,0xE,45,またひとつレベルアップしちゃった！\nついてきなよ、マスター！,"Leveled up again! Try to\nkeep up, Master!"
+commu/talk/commu_talk71.kbd,0,0xE,29,なんだか、あまりそう思ってないみたい。,Doesn't look like you think\nso...
+commu/talk/commu_talk72.kbd,0,0xE,20,やっぱりまだダメなのかな。,"Still not good enough, huh?"
+commu/talk/commu_talk73.kbd,0,0xE,22,そんなにマジにならないでよ。,"Hey, don't take it so\nseriously!"
+commu/talk/commu_talk74.kbd,0,0xE,25,アレ？機嫌なおしてよ！ゴメンね！,"Aw, cheer up! My bad!"
+commu/talk/commu_talk80.kbd,0,0xE,33,レベルアップしたよ！\nこれからもよろしくね！,I leveled up! Let's keep\nrocking it!
+commu/talk/commu_talk81.kbd,0,0xE,28,マスターも、もっとしっかりしてよ～。,"Tighten up a bit too, Master~"
+commu/talk/commu_talk82.kbd,0,0xE,17,うん、任せておいてよ！,"Yeah, leave it to me!"
+commu/talk/commu_talk83.kbd,0,0xE,29,そんな言い方しなくても…しょんぼり…。,"Ouch, no need to be so\nblunt..."
+commu/talk/commu_talk84.kbd,0,0xE,10,あ、うん…。,"O-Oh, okay..."
+commu/talk/commu_talk90.kbd,0,0xE,42,レベルアップしました！\nまたいっしょにがんばりましょう！,I leveled up! Let's keep\nworking hard together!
+commu/talk/commu_talk91.kbd,0,0xE,20,さぁ、先に進みましょうか。,"Well, ready to keep moving?"
+commu/talk/commu_talk92.kbd,0,0xE,25,はい、さらなる高みを目指します！,Yes! Aiming even higher!
+commu/talk/commu_talk93.kbd,0,0xE,25,いっしょにがんばりましょうよ～。,"Come on, let's do this\ntogether~"
+commu/talk/commu_talk94.kbd,0,0xE,22,マスター？聞いてますかぁ～？,Master? Hello? Are you\nlistening~?
