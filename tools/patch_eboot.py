@@ -31,7 +31,7 @@ REPLACEMENTS = {
     0x243904: "Astaroth",
     0x243914: "Vepar",
     0x243924: "Archangel Zodias",
-    0x243940: "Demon Lord Deatholx",
+    0x243940: "Deatholx",
     0x24395C: "Dark Knight",
     0x243968: "Goddess Clunea",
     0x243984: "Divine Envoy",
@@ -110,19 +110,38 @@ def patch_eboot(in_path: Path, out_path: Path) -> int:
     else:
         raise ValueError(f"Unexpected instruction at 0x{VWF_FILE_OFFSET:X}: 0x{cur_word:08X}")
 
-    # Nameplate X-Centering Patch (vaddr 0x05CF3C..0x05CF68, file 0x05CFDC..0x05D008)
-    # Original assumed 3-byte JP UTF-8 chars: offset = (8 - strlen/3) * 7
-    # Patched for EN VWF ASCII bytes:         offset = (14 - strlen) * 3
+    # NPC Nameplate VWF-Aware X-Centering Patch (vaddr 0x05CF3C..0x05CF74, 0 PRX reloc collisions)
+    # Formula: offset = (13 - strlen) * 4 + 4 * count(c in {'i','I','j','J','l','L'})
     np_file_off = 0x05CF3C + 0xA0  # 0x05CFDC
     if struct.unpack_from("<I", eb, np_file_off)[0] == 0x3C035555:  # lui v1, 0x5555
-        struct.pack_into("<I", eb, np_file_off + 0x00, 0x2403000E)  # addiu v1, zero, 16
-        struct.pack_into("<I", eb, np_file_off + 0x04, 0x00621023)  # subu  v0, v1, v0   (14 - strlen)
-        struct.pack_into("<I", eb, np_file_off + 0x08, 0x00028040)  # sll   s0, v0, 1    (*2)
-        struct.pack_into("<I", eb, np_file_off + 0x0C, 0x02028021)  # addu  s0, s0, v0   (*3)
-        # Keep +0x10 (addiu a1, sp, 8) and +0x14 (addiu a0, s2, 13516) untouched!
-        for nop_off in (0x18, 0x1C, 0x20, 0x24, 0x28, 0x2C):
-            struct.pack_into("<I", eb, np_file_off + nop_off, 0x00000000)  # nop
-        print("[NAMEPLATE] Patched 0x05CF3C: centered EN speaker names via (14 - strlen) * 3!")
+        npc_words = {
+            0x00: 0x2403000D,  # addiu v1, zero, 13
+            0x04: 0x00621023,  # subu  v0, v1, v0
+            0x08: 0x00028080,  # sll   s0, v0, 2
+            0x0C: 0x34095800,  # ori   t1, zero, 0x5800 (bitmask for i/I/j/J/l/L)
+            0x10: 0x27A50008,  # addiu a1, sp, 8
+            # +0x14 (0x05CF50) untouched (relocated: addiu a0, s2, 13516)
+            0x18: 0x90A30000,  # lbu   v1, 0(a1)
+            0x1C: 0x00695006,  # srlv  t2, t1, v1
+            0x20: 0x314A0004,  # andi  t2, t2, 4
+            0x24: 0x020A8021,  # addu  s0, s0, t2
+            0x28: 0x1460FFFB,  # bne   v1, zero, -5 (loop to +0x18)
+            0x2C: 0x24A50001,  # addiu a1, a1, 1
+            # +0x30 (0x05CF6C) & +0x34 (0x05CF70) untouched
+            0x38: 0x27A50008,  # addiu a1, sp, 8 (restore delay slot)
+        }
+        for rel_off, word in npc_words.items():
+            struct.pack_into("<I", eb, np_file_off + rel_off, word)
+        print("[NAMEPLATE] Patched 0x05CF3C: VWF-aware EN NPC nameplate centering!")
+
+    # Party Nameplate X-Centering Patch (vaddr 0x05CB60, file 0x05CC00): (15 - strlen) * 4
+    pt_file_off = 0x05CB60 + 0xA0
+    if struct.unpack_from("<I", eb, pt_file_off)[0] == 0x3C035555:
+        struct.pack_into("<I", eb, pt_file_off + 0x00, 0x2403000F)  # addiu v1, zero, 15
+        struct.pack_into("<I", eb, pt_file_off + 0x04, 0x00621023)  # subu  v0, v1, v0
+        struct.pack_into("<I", eb, pt_file_off + 0x08, 0x00028080)  # sll   s0, v0, 2
+        struct.pack_into("<I", eb, pt_file_off + 0x0C, 0x00000000)  # nop
+        print("[NAMEPLATE] Patched 0x05CB60: EN party nameplate centering ((15 - strlen) * 4)!")
     patched = 0
     for off, new_s in REPLACEMENTS.items():
         z = eb.find(b"\x00", off)

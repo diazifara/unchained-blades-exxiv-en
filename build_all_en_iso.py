@@ -73,6 +73,8 @@ if not INPUT_ISO_DIR.exists() and (BASE_DIR.parent / "input_iso").exists():
 ORIG_TUT_SIZES = [1168, 660, 1248, 1222, 294, 1886]
 EN_TUT_SIZES = [944, 510, 764, 902, 268, 1344]
 
+CACHED_VIDEOS_DIR = BASE_DIR / "cached_videos_en"
+
 TARGET_PMFS = [
         "title.pmf",
     "ending_1.pmf",
@@ -289,31 +291,79 @@ def patch_cpk_and_data(out_root: Path, yacpk: Path) -> tuple[int, int, int]:
     return kbd_replaced, tex_cpk_count, tex_loose_count
 
 
-def patch_videos(out_root: Path, ffmpeg_path: Path | None, bitrate: str, font_size: int) -> int:
-    """Hardsub & remux 6 .pmf cutscenes in output_iso/PSP_GAME/USRDIR/data/movie/."""
+def backup_existing_patched_videos(src_root: Path, out_root: Path) -> int:
+    """Auto-save already-subtitled .pmf cutscenes from output_iso/ into cached_videos_en/ before cleaning output_iso/."""
+    src_mov = src_root / "PSP_GAME" / "USRDIR" / "data" / "movie"
+    out_mov = out_root / "PSP_GAME" / "USRDIR" / "data" / "movie"
+    if not out_mov.is_dir():
+        return 0
+    saved = 0
+    for pmf_name in TARGET_PMFS:
+        out_f = out_mov / pmf_name
+        src_f = src_mov / pmf_name
+        cache_f = CACHED_VIDEOS_DIR / pmf_name
+        if not out_f.exists() or cache_f.exists():
+            continue
+        # If size differs from original JP .pmf, it is already an English-subtitled video
+        if not src_f.exists() or out_f.stat().st_size != src_f.stat().st_size:
+            CACHED_VIDEOS_DIR.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(out_f, cache_f)
+            saved += 1
+    if saved:
+        print(f"[CACHE] Saved {saved} existing subtitled .pmf video(s) into cached_videos_en/ (won't re-encode).")
+    return saved
+
+
+def restore_cached_videos(out_root: Path) -> int:
+    """Instantly copy already-subtitled .pmf videos from cached_videos_en/ into output_iso/."""
+    movie_dir = out_root / "PSP_GAME" / "USRDIR" / "data" / "movie"
+    if not movie_dir.is_dir() or not CACHED_VIDEOS_DIR.is_dir():
+        return 0
+    restored = 0
+    for pmf_name in TARGET_PMFS:
+        cache_f = CACHED_VIDEOS_DIR / pmf_name
+        if cache_f.exists():
+            shutil.copy2(cache_f, movie_dir / pmf_name)
+            restored += 1
+    if restored:
+        print(f"[5/5] Restored {restored}/{len(TARGET_PMFS)} subtitled .pmf video(s) from cached_videos_en/ (instant, no re-encode!).")
+    return restored
+
+
+def patch_videos(out_root: Path, ffmpeg_path: Path | None, bitrate: str, font_size: int, force_video: bool = False) -> int:
+    """Hardsub & remux .pmf cutscenes, reusing cached_videos_en/ whenever available."""
     movie_dir = out_root / "PSP_GAME" / "USRDIR" / "data" / "movie"
     if not movie_dir.is_dir():
         print(f"[WARN] movie/ directory not found at {movie_dir}, skipping video patch.")
         return 0
 
+    print(f"[5/5] Patching .pmf cutscene videos (bitrate={bitrate}, font={font_size})...")
+    patched = 0
+    need_ffmpeg = []
+    for pmf_name in TARGET_PMFS:
+        cache_f = CACHED_VIDEOS_DIR / pmf_name
+        if not force_video and cache_f.exists():
+            shutil.copy2(cache_f, movie_dir / pmf_name)
+            sz_mb = cache_f.stat().st_size / (1024 * 1024)
+            print(f"  [CACHED] {pmf_name} ({sz_mb:.2f} MB) copied from cached_videos_en/ (skipped re-encode)")
+            patched += 1
+        else:
+            need_ffmpeg.append(pmf_name)
+
+    if not need_ffmpeg:
+        return patched
+
     if not ffmpeg_path:
         print("[WARN] ffmpeg not found in tools/ or PATH!")
-        print("       Video .pmf patching skipped (text, UI textures, & PARAM.SFO still succeeded).")
+        print("       Remaining video .pmf patching skipped (text, UI textures, & PARAM.SFO still succeeded).")
         print("       Place ffmpeg.exe in tools/ and run again with --only-video.")
-        return 0
+        return patched
 
     sys.path.insert(0, str(TOOLS_DIR))
     import pmf_sub_muxer  # noqa: E402
+    CACHED_VIDEOS_DIR.mkdir(parents=True, exist_ok=True)
 
-    print(f"[5/5] Patching .pmf cutscene videos (bitrate={bitrate}, font={font_size})...")
-    patched = 0
-    for pmf_name in TARGET_PMFS:
-        srt_check = SUB_DIR / (Path(pmf_name).stem + ".srt")
-        pre_check = PATCH_DIR / "prebuilt_movies" / pmf_name
-        if pre_check.exists() and not srt_check.exists():
-            print(f"  [OK] {pmf_name} already injected from prebuilt_movies/ (clean single-sub).")
-            patched += 1
-            continue
+    for pmf_name in need_ffmpeg:
         pmf_file = movie_dir / pmf_name
         srt_file = SUB_DIR / (Path(pmf_name).stem + ".srt")
         if not pmf_file.exists():
@@ -334,10 +384,10 @@ def patch_videos(out_root: Path, ffmpeg_path: Path | None, bitrate: str, font_si
             ffmpeg_bin=str(ffmpeg_path),
         )
         tmp_out.replace(pmf_file)
-        print(f"     [OK] {pmf_name} ({sz / (1024*1024):.2f} MB, {frames} frames, {auds} ATRAC3+ packets)")
+        shutil.copy2(pmf_file, CACHED_VIDEOS_DIR / pmf_name)
+        print(f"     [OK] {pmf_name} ({sz / (1024*1024):.2f} MB, {frames} frames, {auds} ATRAC3+ packets) [saved to cache]")
         patched += 1
     return patched
-
 
 def main():
     ap = argparse.ArgumentParser(
@@ -345,6 +395,7 @@ def main():
     )
     ap.add_argument("--skip-video", action="store_true", help="Skip .pmf video hardsubbing & remuxing")
     ap.add_argument("--only-video", action="store_true", help="Only re-patch .pmf videos in output_iso/")
+    ap.add_argument("--force-video", action="store_true", help="Force re-encoding .pmf videos even if cached")
     ap.add_argument("--bitrate", default="768k", help="PMF video bitrate (default: 768k)")
     ap.add_argument("--font-size", type=int, default=18, help="Subtitle font size (default: 18)")
     ap.add_argument("--keep-work", action="store_true", help="Keep temporary _work_unpacked_cpk/ folder")
@@ -354,7 +405,7 @@ def main():
     args = ap.parse_args()
 
     print("=" * 72)
-    print("  Unchained Blades Exxiv (PSP) — ALL-IN-ONE English ISO Patcher [v1.0.0]")
+    print("  Unchained Blades Exxiv (PSP) — ALL-IN-ONE English ISO Patcher [v1.0.1]")
     print("=" * 72)
 
     ffmpeg_path = find_tool(["ffmpeg.exe", "ffmpeg"])
@@ -373,7 +424,7 @@ def main():
                 if (src_mov / pmf_name).exists():
                     shutil.copy2(src_mov / pmf_name, dst_mov / pmf_name)
             print("[OK] Restored clean original .pmf files from input_iso/ (prevents double subtitles).")
-        vid_cnt = patch_videos(out_root, ffmpeg_path, args.bitrate, args.font_size)
+        vid_cnt = patch_videos(out_root, ffmpeg_path, args.bitrate, args.font_size, force_video=True)
         print(f"\n[DONE] Patched {vid_cnt} .pmf video(s) in output_iso/.")
         return
 
@@ -397,6 +448,7 @@ def main():
     print(f"[OK] YACpkTool   : {yacpk}")
     print(f"[OK] ffmpeg      : {ffmpeg_path if ffmpeg_path else 'NOT FOUND (videos will be skipped)'}")
 
+    backup_existing_patched_videos(src_root, OUTPUT_ISO_DIR)
     copy_iso_tree(src_root, OUTPUT_ISO_DIR)
     patch_param_sfo(OUTPUT_ISO_DIR)
     eboot_ok, icon_ok, ch_cnt, pre_cnt = patch_extra_assets(OUTPUT_ISO_DIR)
@@ -404,9 +456,11 @@ def main():
 
     vid_cnt = 0
     if args.skip_video:
-        print("[5/5] Video .pmf patching skipped (--skip-video).")
+        vid_cnt = restore_cached_videos(OUTPUT_ISO_DIR)
+        if vid_cnt == 0:
+            print("[5/5] Video .pmf patching skipped (--skip-video; no cached videos yet).")
     else:
-        vid_cnt = patch_videos(OUTPUT_ISO_DIR, ffmpeg_path, args.bitrate, args.font_size)
+        vid_cnt = patch_videos(OUTPUT_ISO_DIR, ffmpeg_path, args.bitrate, args.font_size, force_video=args.force_video)
 
     if not args.keep_work and WORK_CPK.exists():
         shutil.rmtree(WORK_CPK)
