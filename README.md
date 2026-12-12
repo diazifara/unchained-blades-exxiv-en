@@ -2,7 +2,7 @@
 
 *UnchainBlades EXXiV • PSP (`NPJH-50648`) • Aligned with XSEED's Unchained Blades glossary*
 
-![Release v1.0.1](https://img.shields.io/badge/Release-v1.0.1-f5bd4d?style=for-the-badge&labelColor=141a2b)
+![Release v1.0.2](https://img.shields.io/badge/Release-v1.0.2-f5bd4d?style=for-the-badge&labelColor=141a2b)
 ![Platform PSP](https://img.shields.io/badge/Platform-PSP%20%28NPJH--50648%29-4da3ff?style=for-the-badge&labelColor=141a2b)
 ![PPSSPP Vulkan](https://img.shields.io/badge/PPSSPP-Default%20Vulkan-3ee09c?style=for-the-badge&labelColor=141a2b)
 ![License MIT](https://img.shields.io/badge/Tools%20%26%20Text-MIT-a875ff?style=for-the-badge&labelColor=141a2b)
@@ -32,7 +32,7 @@ Complete Japanese-to-English fan localization and engine patch for FuRyu's PSP d
 
 </details>
 
-## Translation Progress (`v1.0.1`)
+## Translation Progress (`v1.0.2`)
 
 | Component | Scope | Completion |
 | :--- | :--- | :---: |
@@ -57,7 +57,7 @@ Complete Japanese-to-English fan localization and engine patch for FuRyu's PSP d
 ## How to Apply
 
 1. Dump your own legal Japanese UMD of **Unchained Blades Exxiv (`NPJH-50648`)** to an `.iso`.
-2. Download `UnchainedBladesExxiv_EN_v1.0.1.xdelta` from [GitHub Releases](https://github.com/diazifara/unchained-blades-exxiv-en/releases).
+2. Download `UnchainedBladesExxiv_EN_v1.0.2.xdelta` from [GitHub Releases](https://github.com/diazifara/unchained-blades-exxiv-en/releases).
 3. Apply the patch with **Delta Patcher** (Apply patch mode), **xdelta UI**, or `APPLY_XDELTA_PATCH.bat`.
 4. Play on **PPSSPP v1.20.4+** with default Vulkan settings.
 

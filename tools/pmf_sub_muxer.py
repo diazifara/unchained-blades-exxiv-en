@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """
-Unchained Blades Exxiv - PSP .PMF (PSMF0015/0014) Subtitle Hardsub & Remuxer
+Unchained Blades Exxiv - PSP .PMF (PSMF0015/0014) Subtitle Hardsub & Remuxer (v1.0.2)
+Real PSP Hardware (sceMpeg Media Engine) & PPSSPP Compatible!
 Requires: Python 3.8+ and ffmpeg on PATH (or passed via --ffmpeg).
 
 Workflow:
   1. Demuxes original .pmf -> raw .h264 video + original 0xBD ATRAC3+ audio PES packets (lossless)
-  2. Burns .srt/.ass subtitles into video via ffmpeg (PSP Main@L2.1, 480x272, 29.97fps, no B-frames)
-  3. Remuxes hardsubbed H.264 + original 0xBD ATRAC3+ audio into a valid 2048-byte-aligned PSMF .pmf
+  2. Burns .srt/.ass subtitles (or re-encodes when --subtitle is omitted) via ffmpeg:
+     PSP Main@L2.1, 480x272, 29.97fps, weightp=0, bf=0, refs=1, repeat-headers=1, aud=1, no-info=1
+  3. Strips non-Sony SEI NALs, normalizes 4-byte Annex-B start codes, places 0xBB+0xBF init PES
+     strictly in Sector 0 (0x800), and remuxes into a valid 2048-byte-aligned PSMF .pmf.
 """
 
 import argparse
@@ -37,10 +40,10 @@ def parse_pts(pes_header: bytes):
     return pts
 
 
-def encode_pts(pts: int) -> bytes:
-    """Encode 33-bit PTS into 5-byte PES PTS field."""
+def encode_pts(pts: int, prefix_bits: int = 0x20) -> bytes:
+    """Encode 33-bit PTS/DTS into 5-byte PES timestamp field."""
     pts &= 0x1FFFFFFFF
-    b0 = 0x21 | (((pts >> 30) & 0x07) << 1)
+    b0 = prefix_bits | 0x01 | (((pts >> 30) & 0x07) << 1)
     b1 = (pts >> 22) & 0xFF
     b2 = 0x01 | (((pts >> 15) & 0x7F) << 1)
     b3 = (pts >> 7) & 0xFF
@@ -65,10 +68,14 @@ def make_pack_header(scr_ticks: int) -> bytes:
     return b"\x00\x00\x01\xba" + bytes([b4, b5, b6, b7, b8, b9, b10, b11, b12, b13])
 
 
-def make_pes_packet(sid: int, payload: bytes, pts, pad_to: int) -> bytes:
+def make_pes_packet(sid: int, payload: bytes, pts, pad_to: int, include_dts: bool = False) -> bytes:
     """Build a PES packet padded to `pad_to` bytes using 0xBE padding stream if needed."""
     if pts is not None:
-        opt_hdr = bytes([0x80, 0x80, 0x05]) + encode_pts(pts)
+        if include_dts:
+            # PTS + DTS (both equal when bf=0, matches Sony UMD Stream Composer 0xE0 video packets)
+            opt_hdr = bytes([0x80, 0xC0, 0x0A]) + encode_pts(pts, 0x30) + encode_pts(pts, 0x10)
+        else:
+            opt_hdr = bytes([0x80, 0x80, 0x05]) + encode_pts(pts, 0x20)
     else:
         opt_hdr = bytes([0x80, 0x00, 0x00])
 
@@ -83,7 +90,15 @@ def make_pes_packet(sid: int, payload: bytes, pts, pad_to: int) -> bytes:
         pes += b"\x00\x00\x01\xbe" + struct.pack(">H", pad_len) + (b"\xff" * pad_len)
     elif rem > 0:
         if pts is not None:
-            opt_hdr = bytes([0x80, 0x80, 0x05 + rem]) + encode_pts(pts) + (b"\xff" * rem)
+            if include_dts:
+                opt_hdr = (
+                    bytes([0x80, 0xC0, 0x0A + rem])
+                    + encode_pts(pts, 0x30)
+                    + encode_pts(pts, 0x10)
+                    + (b"\xff" * rem)
+                )
+            else:
+                opt_hdr = bytes([0x80, 0x80, 0x05 + rem]) + encode_pts(pts, 0x20) + (b"\xff" * rem)
         else:
             opt_hdr = bytes([0x80, 0x00, rem]) + (b"\xff" * rem)
         pes_len = len(opt_hdr) + len(payload)
@@ -126,7 +141,7 @@ def demux_pmf(pmf_path: str):
             end = p + 6 + plen
             if end > SECTOR_SIZE:
                 break
-            if sid in (0xBB, 0xBF) and pos == stream_off:
+            if sid in (0xBB, 0xBF) and not init_pes:
                 sector_init += sec[p:end]
             elif sid == 0xE0:
                 hdr_len = sec[p + 8]
@@ -140,7 +155,7 @@ def demux_pmf(pmf_path: str):
                 payload = sec[p + 9 + hdr_len : end]
                 audio_packets.append((last_audio_pts, pts, len(audio_packets), payload))
             p = end
-        if sector_init:
+        if sector_init and not init_pes:
             init_pes = sector_init
         pos += SECTOR_SIZE
 
@@ -148,7 +163,7 @@ def demux_pmf(pmf_path: str):
 
 
 def split_h264_access_units(h264_bytes: bytes):
-    """Split Annex B H.264 stream into per-frame access units."""
+    """Split Annex B H.264 stream into per-frame access units, stripping SEI (type 6) and normalizing 4-byte start codes."""
     nals = []
     i = 0
     n = len(h264_bytes)
@@ -167,8 +182,15 @@ def split_h264_access_units(h264_bytes: bytes):
 
     for idx, (s, sc_len) in enumerate(starts):
         e = starts[idx + 1][0] if idx + 1 < len(starts) else n
-        nal_type = h264_bytes[s + sc_len] & 0x1F
-        nals.append((nal_type, h264_bytes[s:e]))
+        nal_body = h264_bytes[s + sc_len : e]
+        if not nal_body:
+            continue
+        nal_type = nal_body[0] & 0x1F
+        # Strip SEI (type 6, e.g. x264 info banner) for clean real-PSP sceMpeg hardware decoding
+        if nal_type == 6:
+            continue
+        # Normalize to 4-byte Annex-B start code (00 00 00 01)
+        nals.append((nal_type, b"\x00\x00\x00\x01" + nal_body))
 
     aus = []
     cur = []
@@ -178,7 +200,7 @@ def split_h264_access_units(h264_bytes: bytes):
             aus.append(b"".join(cur))
             cur = [nal_data]
             has_slice = False
-        elif nal_type in (7, 8, 6) and has_slice:
+        elif nal_type in (7, 8) and has_slice:
             aus.append(b"".join(cur))
             cur = [nal_data]
             has_slice = False
@@ -198,7 +220,7 @@ def split_h264_access_units(h264_bytes: bytes):
 
 def remux_pmf(
     orig_pmf: str,
-    srt_path: str,
+    srt_path: str | None,
     out_pmf: str,
     bitrate: str = "768k",
     font_size: int = 18,
@@ -212,12 +234,6 @@ def remux_pmf(
         with open(raw_h264, "wb") as f:
             f.write(orig_h264)
 
-        srt_esc = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
-        vf = (
-            f"subtitles='{srt_esc}':force_style='FontName=Arial,FontSize={font_size},"
-            f"PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H80000000,"
-            f"BorderStyle=1,Outline=2,Shadow=1,MarginV=14'"
-        )
         cmd = [
             ffmpeg_bin,
             "-y",
@@ -225,8 +241,26 @@ def remux_pmf(
             "30000/1001",
             "-i",
             raw_h264,
-            "-vf",
-            vf,
+        ]
+        if srt_path:
+            srt_esc = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
+            vf = (
+                f"subtitles='{srt_esc}':force_style='FontName=Arial,FontSize={font_size},"
+                f"PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H80000000,"
+                f"BorderStyle=1,Outline=2,Shadow=1,MarginV=14'"
+            )
+            cmd += ["-vf", vf]
+
+        # Real PSP Hardware Media Engine (sceMpeg) compliant H.264 Main@L2.1:
+        # CRITICAL: weightp=0 (real PSP ME fails with black screen on weightp=1/2!),
+        # bframes=0, ref=1, 8x8dct=0, b-pyramid=none, repeat-headers=1, aud=1, no-info=1, slices=1
+        x264_params = (
+            "weightp=0:b-pyramid=none:8x8dct=0:cabac=1:ref=1:"
+            "keyint=30:min-keyint=30:scenecut=0:repeat-headers=1:"
+            "aud=1:annexb=1:no-info=1:slices=1:sliced-threads=0:"
+            "vbv-maxrate=1500:vbv-bufsize=1500"
+        )
+        cmd += [
             "-c:v",
             "libx264",
             "-profile:v",
@@ -247,8 +281,8 @@ def remux_pmf(
             "1500k",
             "-bufsize",
             "1500k",
-            "-aud",
-            "1",
+            "-x264-params",
+            x264_params,
             "-an",
             "-f",
             "h264",
@@ -272,26 +306,45 @@ def remux_pmf(
     events.sort(key=lambda x: (x[0], x[1], x[2]))
 
     sectors = []
-    first_sector = True
+    # Guarantee 0xBB + 0xBF Sony PSMF init packet is ALWAYS in Sector 0 (0x800)!
+    # If the very first event is audio (whose payload may fill a full sector), emit a dedicated
+    # Sector 0 carrying init_pes + 0xBE padding so audio never overflows and init_pes is always at 0x800.
+    init_emitted = False
+    if init_pes and events and events[0][1] == 1:
+        pack_hdr = make_pack_header(events[0][0])
+        rem = SECTOR_SIZE - len(pack_hdr) - len(init_pes)
+        if rem >= 6:
+            pad_len = rem - 6
+            pad = b"\x00\x00\x01\xbe" + struct.pack(">H", pad_len) + (b"\xff" * pad_len)
+        else:
+            pad = b"\x00" * rem
+        sectors.append(pack_hdr + init_pes + pad)
+        init_emitted = True
+
     for sort_pts, kind, _seq, write_pts, payload in events:
         if kind == 1:
             pack_hdr = make_pack_header(sort_pts)
             avail = SECTOR_SIZE - len(pack_hdr)
-            pes = make_pes_packet(0xBD, payload, write_pts, avail)
+            pes = make_pes_packet(0xBD, payload, write_pts, avail, include_dts=False)
             sectors.append(pack_hdr + pes)
         else:
             offset = 0
             first_chunk = True
             while offset < len(payload):
                 pack_hdr = make_pack_header(sort_pts)
-                prefix = init_pes if first_sector else b""
-                first_sector = False
+                prefix = init_pes if (init_pes and not init_emitted) else b""
+                init_emitted = True
                 avail = SECTOR_SIZE - len(pack_hdr) - len(prefix)
-                pes_hdr_len = 14 if first_chunk else 9
+                # 19 bytes when PTS+DTS (9 + 10), 9 bytes when neither
+                pes_hdr_len = 19 if first_chunk else 9
                 max_data = avail - pes_hdr_len
                 chunk = payload[offset : offset + max_data]
                 pes = make_pes_packet(
-                    0xE0, chunk, write_pts if first_chunk else None, avail
+                    0xE0,
+                    chunk,
+                    write_pts if first_chunk else None,
+                    avail,
+                    include_dts=first_chunk,
                 )
                 sectors.append(pack_hdr + prefix + pes)
                 offset += len(chunk)
@@ -313,9 +366,9 @@ def remux_pmf(
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Hardsub & remux PSP .PMF cutscene")
+    ap = argparse.ArgumentParser(description="Hardsub & remux PSP .PMF cutscene (Real PSP & PPSSPP compliant)")
     ap.add_argument("input_pmf", help="Path to original .pmf")
-    ap.add_argument("subtitle", help="Path to .srt or .ass subtitle file")
+    ap.add_argument("subtitle", nargs="?", default=None, help="Optional path to .srt or .ass subtitle file")
     ap.add_argument("output_pmf", help="Path to output .pmf")
     ap.add_argument("--bitrate", default="768k", help="Video bitrate (default: 768k)")
     ap.add_argument("--font-size", type=int, default=18, help="Subtitle font size (default: 18)")

@@ -2,6 +2,12 @@
 
 All notable changes to the **Unchained Blades Exxiv (PSP) English Fan Translation** are documented in this file.
 
+## [1.0.2] - 2026-12-12
+
+### Fixed
+- **Real PSP Hardware FMV Black Screen (`tools/pmf_sub_muxer.py`)**: Fixed the black screen during chapter title movies and hardsubbed cutscenes on real PSP hardware (Media Engine / `sceMpeg` decoder) caused by `libx264` defaulting to `weightp=2`. Updated the encoder profile to strict real-PSP `Main@L2.1` (`weightp=0`, `refs=1`, `bf=0`, `slices=1`, `repeat-headers=1`, non-Sony SEI stripped, and `0xBB`+`0xBF` init packet pinned to Sector 0) and rebuilt all 13 patched `.pmf` videos (`title_chapter0.pmf`–`title_chapter7.pmf`, `title.pmf`, `ending_1.pmf`–`ending_4.pmf`) *(needs testing from real hardware users)*.
+- **Cutscene Video Rebuild Flag (`build_all_en_iso.py`)**: Ensured `--force-video` cleanly overrides `--skip-video` and refreshes `cached_videos_en/` instead of reusing older cached videos.
+
 ## \[1.0.1\] - 2026-12-06
 
 ### Fixed

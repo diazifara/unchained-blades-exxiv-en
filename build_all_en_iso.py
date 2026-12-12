@@ -405,7 +405,7 @@ def main():
     args = ap.parse_args()
 
     print("=" * 72)
-    print("  Unchained Blades Exxiv (PSP) — ALL-IN-ONE English ISO Patcher [v1.0.1]")
+    print("  Unchained Blades Exxiv (PSP) — ALL-IN-ONE English ISO Patcher [v1.0.2]")
     print("=" * 72)
 
     ffmpeg_path = find_tool(["ffmpeg.exe", "ffmpeg"])
@@ -448,14 +448,15 @@ def main():
     print(f"[OK] YACpkTool   : {yacpk}")
     print(f"[OK] ffmpeg      : {ffmpeg_path if ffmpeg_path else 'NOT FOUND (videos will be skipped)'}")
 
-    backup_existing_patched_videos(src_root, OUTPUT_ISO_DIR)
+    if not args.force_video:
+        backup_existing_patched_videos(src_root, OUTPUT_ISO_DIR)
     copy_iso_tree(src_root, OUTPUT_ISO_DIR)
     patch_param_sfo(OUTPUT_ISO_DIR)
     eboot_ok, icon_ok, ch_cnt, pre_cnt = patch_extra_assets(OUTPUT_ISO_DIR)
     kbd_cnt, tex_cpk, tex_loose = patch_cpk_and_data(OUTPUT_ISO_DIR, yacpk)
 
     vid_cnt = 0
-    if args.skip_video:
+    if args.skip_video and not args.force_video:
         vid_cnt = restore_cached_videos(OUTPUT_ISO_DIR)
         if vid_cnt == 0:
             print("[5/5] Video .pmf patching skipped (--skip-video; no cached videos yet).")
